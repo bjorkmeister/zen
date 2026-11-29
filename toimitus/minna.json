@@ -1972,6 +1972,168 @@
     "critique": "Karsi toistuvaa aistillisuuden ja hidastamisen teemallista hehkutusta luodaksesi tiiviimmän ja särmikkäämmän yleisvaikutelman.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 18,
+   "slot": "2026-11-29T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-11-29T06:39",
+   "model": "gemini-3.8-flash",
+   "seconds": 102,
+   "tokens": {
+    "in": 14334,
+    "out": 2056,
+    "thinking": 7554
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 4,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 5,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 3,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 4,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 6,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 8,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 6,
+    "tyyli/The Guardian": 1,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Talvipukeutuminen kääntyy suojaaviin luonnonmateriaaleihin",
+     "item_title": "Even Meghan Markle Can’t Resist Winter’s Hottest Coat Trend",
+     "url": "https://www.vogue.com/article/even-meghan-markle-winters-hottest-coat-trend-2026-11-28",
+     "why": "Nostaa esiin materiaalituntuman ja laadun kaupallisen krumeluurin sijaan.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Kaura vahvistaa talvi-ihon luonnollista suojaa",
+     "item_title": "8 Reasons to Eat More Oatmeal",
+     "url": "https://www.vogue.com/article/oatmeal-benefits",
+     "why": "Keskittyy tutkittuun, lempeään raaka-aineeseen alennuskampanjoiden sijaan.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Kattaus muuttuu yhteisölliseksi taideteokseksi Somersetissa",
+     "item_title": "Designers come together for a ‘dinner party’ exhibition in Somerset",
+     "url": "https://www.wallpaper.com/design-interiors/design-events/designer-supper-club-bruton-somerset",
+     "why": "Esittelee korkealuokkaista käsityötä ja esineiden suhdetta arjen kokoontumisiin.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Vuosisatainen puutyöperinne elää tynnyrintekijän käsissä",
+     "item_title": "Reviving the dying craft of bucket making: ‘Life wouldn’t be the same without coopering’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/reviving-the-dying-craft-of-bucket-making-australia",
+     "why": "Kertoo katoavan käsityötaidon vaalimisesta ja esineiden pitkästä elinkaaresta.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Pistelaskusta luopuminen tekee tilaa läsnäololle",
+     "item_title": "How to Let Go of Holiday Resentment",
+     "url": "https://www.nytimes.com/2026/11/27/well/holiday-resentment-family-fights.html",
+     "why": "Tarjoaa konkreettisen, psykologisesti perustellun näkökulman juhla-ajan sosiaaliseen kuormitukseen.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Riisipuuro saa syvyyttä taatelista ja pähkinästä",
+     "item_title": "Puuro | Näin teet samettisen riisipuuron ja ihanan taatelikinuskin",
+     "url": "https://www.hs.fi/ruoka/art-2000012418141.html",
+     "why": "Paikallinen, sesonkiin sopiva ja huolellinen tulkinta klassisesta ruokalajista.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Leif Ove Andsnes riisuu Griegin sentimentaalisuudesta",
+     "item_title": "Konserttiarvio | Griegin pianokonsertto kasvoi sävel­karkista luonnon­voimaksi",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012401744.html",
+     "why": "Arvostetun pohjoismaisen pianistin kirkas ja voimakas tulkinta klassikkoteoksesta.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Ehrensvärd-museo",
+     "title": "Rokokoointeriööri avaa joulunvieton Suomenlinnassa",
+     "item_title": "Joulu Ehrensvärd-museolla",
+     "url": "https://suomenlinnatours.com/tekemista-suomenlinnassa/ehrensvard-museo/",
+     "why": "Ainutlaatuinen miljöö ja ajaton interiööriestetiikka merellisessä ympäristössä.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 7,
+    "freshness": 10,
+    "cliches": [
+     "herätä uudelleen eloon"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Lähdemateriaalin luentaa on tarkennettava, sillä kaurauutisen ihonhoitoväitteet eivät perustu kaurapuuron syömistä käsittelevään lähteeseen, ja lisäksi marraskuussa ei ole 29. päivänä sunnuntaita.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

@@ -1598,6 +1598,121 @@
     "critique": "Mukana tulisi olla vähintään yksi kotimaahan tai Pohjoismaihin suoraan kytkeytyvä uutisaihe, jotta numero ei jäisi maantieteellisesti liian etäiseksi suomalaiselle lukijalle.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 24,
+   "slot": "2026-11-29T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-11-29T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 148,
+   "tokens": {
+    "in": 7006,
+    "out": 1705,
+    "thinking": 12840
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 6,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 3,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 6,
+    "talous/Financial Times": 9,
+    "tekniikka/Ars Technica": 2,
+    "tekniikka/Hacker News": 10,
+    "tekniikka/Vierityspalkki": 2
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Haittaohjelmia piilotettiin avoimiin kielimalleihin Hugging Facessa",
+     "item_title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "why": "Tapaus paljastaa tekoälykehityksen toimitusketjuriskin konkreettisemmin kuin yksittäiset laitearviot, vanhemmat tapaustutkimukset tai alustojen pienet ominaisuusmuutokset.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Kiina rakentaa valtakunnallisen reaaliaikaisen sähkömarkkinan",
+     "item_title": "China’s green energy trading revolution",
+     "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+     "why": "Maailman suurimman energiankuluttajan sähkömarkkinan rakennemuutos vaikuttaa pääomiin ja teollisuuteen syvemmin kuin yksittäiset suhdanneluvut tai kauppaneuvottelut.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Centre Pompidoun kokoelma- ja näyttelykeskus valmistui Massyyn",
+     "item_title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
+     "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+     "why": "Kansallisen taidelaitoksen seudullinen laajennus on rakenteellisesti painavampi aihe kuin yksityisasunnot, hotellisisustukset tai lahjalistat, ja London Museum käsiteltiin jo aiemmin.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Vaikuttajamarkkinointi siirtää mainonnan vallan ja riskit yksilöille",
+     "item_title": "Under the influence: how creator marketing upended advertising",
+     "url": "https://www.theguardian.com/media/2026/nov/28/influencer-marketing-advertising-brands-millions-followers-social-media",
+     "why": "Mainosmarkkinan rakenteellinen siirtymä kohti henkilövetoista jakelua on merkittävämpi ilmiö kuin yksittäiset muistelmat, henkilöhaastattelut tai dokumenttikohu.",
+     "considered": 3,
+     "available": 5
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Yleisön heittämät sadetakit viivästyttivät yliopistojalkapallon huippuottelua",
+     "item_title": "Oregon-Washington delayed by raining ponchos as Ducks fans protest pass interference calls",
+     "url": "https://www.nytimes.com/athletic/7819877/2026/11/28/oregon-fans-throw-ponchos-pi-calls-washington/",
+     "why": "Toistuvaksi ilmiöksi noussut katsomohäiriö kertoo ottelutapahtumien hallinnan murtumakohdasta enemmän kuin kierroksen ottelutulokset tai rutiininomaiset valmentajapotkut.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Urheilu-uutisen liittäminen mukaan tuntuu teennäiseltä kokonaisuuden abstraktiin ja järjestelmätasoiseen teemaan nähden, joten aihevalintaa voisi yhtenäistää tai rajata pois irralliset tapahtumauutiset.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
