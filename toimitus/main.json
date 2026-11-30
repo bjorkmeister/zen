@@ -1713,6 +1713,121 @@
     "critique": "Urheilu-uutisen liittäminen mukaan tuntuu teennäiseltä kokonaisuuden abstraktiin ja järjestelmätasoiseen teemaan nähden, joten aihevalintaa voisi yhtenäistää tai rajata pois irralliset tapahtumauutiset.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 25,
+   "slot": "2026-11-30T06:00",
+   "weather": "MET Norway",
+   "written": "2026-11-30T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 93,
+   "tokens": {
+    "in": 6323,
+    "out": 1749,
+    "thinking": 6633
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 3,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 4,
+    "media/The New Yorker": 1,
+    "talous/Bloomberg": 6,
+    "talous/Financial Times": 10,
+    "tekniikka/Ars Technica": 1,
+    "tekniikka/Hacker News": 10,
+    "tekniikka/Vierityspalkki": 1
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Yhdysvalloissa jäljitettiin lähes miljardin Nvidia-sirut Kiinaan",
+     "item_title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+     "why": "Suuren mittakaavan vientivalvonnan vuotaminen on rakenteellisesti merkittävämpi uutinen kuin yksittäiset haavoittuvuudet tai lähes kuukauden vanha harrasteprojektikatsaus.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Tekoäly jarruttaa pääomasijoituksia yhdysvaltalaisiin asianajotoimistoihin",
+     "item_title": "AI disruption prompts US law firms to delay private equity deals",
+     "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+     "why": "Uutinen paljastaa konkreettisesti, miten tekoäly alkaa muuttaa asiantuntija-alojen hinnoittelua ja pääoman ehtoja.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Hollantilainen uimakeskus verhoiltiin kierrätetyillä muovipaanuilla",
+     "item_title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
+     "url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
+     "why": "Julkisen infrastruktuurin materiaalivalinta on aineiston ainoa hanke, jolla on laajempaa merkitystä rakennusalan materiaalivirroille loma-asuntojen ja sisustuskatsausten sijaan.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannian hallitus harkitsee lupamaksua suoratoiston tilaajille",
+     "item_title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
+     "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+     "why": "Yleisradiorahoituksen mahdollinen kytkeminen kaupallisiin suoratoistotilauksiin merkitsee perustavaa muutosta eurooppalaisen mediapolitiikan rahoituslogiikkaan.",
+     "considered": 3,
+     "available": 5
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Italia voitti neljännen peräkkäisen Davis Cupinsa",
+     "item_title": "Italy beat Spain in doubles decider to lift Davis Cup",
+     "url": "https://www.bbc.co.uk/sport/tennis/videos/cxyvd83gr2lpo?at_medium=RSS&at_campaign=rss",
+     "why": "Neljäs peräkkäinen maajoukkuemestaruus kertoo kansallisen lajijärjestelmän syvyydestä enemmän kuin yksittäiset sarjakierrokset tai pelaajasopimukset.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Kokonaisuus on analyyttinen ja koherentti, mutta urheilu-uutisen kytkeminen laajempaan mittari- ja arvonluontiteemaan jää ohueksi verrattuna muihin uutisaiheisiin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

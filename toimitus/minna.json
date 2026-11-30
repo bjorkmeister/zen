@@ -2134,6 +2134,168 @@
     "critique": "Lähdemateriaalin luentaa on tarkennettava, sillä kaurauutisen ihonhoitoväitteet eivät perustu kaurapuuron syömistä käsittelevään lähteeseen, ja lisäksi marraskuussa ei ole 29. päivänä sunnuntaita.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 19,
+   "slot": "2026-11-30T06:00",
+   "weather": "MET Norway",
+   "written": "2026-11-30T06:37",
+   "model": "gemini-4-carbon",
+   "seconds": 180,
+   "tokens": {
+    "in": 14750,
+    "out": 2118,
+    "thinking": 12099
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 5,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 4,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 2,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 2,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 35,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 1,
+    "tyyli/Vogue": 9
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Sovitus-elokuvan smaragdinvihreä iltapuku saapuu huutokauppaan",
+     "item_title": "The Story Behind Keira Knightley’s Emerald-Green Slip Dress From ‘Atonement’",
+     "url": "https://www.vogue.com/article/keira-knightley-emerald-green-slip-dress-atonement",
+     "why": "Tunnetun elokuvapuvun leikkaus ja väri tarjoavat punaisen maton koosteita ja ostosaiheita kestävämmän näkökulman juhlapukeutumiseen.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Talven kynsiväreissä kohtaavat sula hopea ja savuinen punainen",
+     "item_title": "Selena Gomez Has a Manicure for Every Kind of Holiday Mood",
+     "url": "https://www.vogue.com/article/selena-gomez-has-a-manicure-for-every-kind-of-holiday-mood-2026-11-29",
+     "why": "Ainoa varsinainen kauneusilmiö alennusmyyntilistojen täyttämässä valikoimassa tarjoaa käyttökelpoisen sävyhavainnon talveen.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Puinen julkisivuristikko tulkitsee Centre Pompidoun perintöä uudelleen",
+     "item_title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
+     "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+     "why": "PCA-Streamin puurakenteinen tulkinta tunnetusta arkkitehtuuriperinnöstä yhdistää julkisen kulttuurirakentamisen ja kiinnostavan materiaalivalinnan.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Jatkuva elämän optimointi kaventaa tilaa huolettomalta ilolta",
+     "item_title": "Less sex, less clubbing, less entertaining – what happened to guilt-free pleasure? | Emma Beddington",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/less-sex-clubbing-entertaining-what-happened-to-guilt-free-pleasure",
+     "why": "Ajankohtainen puheenvuoro suorittamisen ja nautinnon suhteesta erottuu tarjousoppaiden ja kevyiden matkalistausten joukosta.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Käsin veistetty karuselli syntyi mielen rauhoittamisen tarpeesta",
+     "item_title": "It’s Safe to Cry on the Carousel of Happiness",
+     "url": "https://www.nytimes.com/2026/11/27/well/veterans-carousel-of-happiness-colorado.html",
+     "why": "Käsityön ja mielenrauhan yhteyttä kuvaava kertomus sopii aamuun paremmin kuin sairauksia ja päihteitä käsittelevät terveysuutiset.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Perhon ravintolakoulutuksen hakijamäärä kääntyi selvään kasvuun",
+     "item_title": "Ravintola-ala | Kokkikoulun hakijamäärä kasvoi – Leo, 17, haaveilee omasta huippu­ravintolasta",
+     "url": "https://www.hs.fi/ruoka/art-2000012393676.html",
+     "why": "Kotimainen uutinen helsinkiläisen ravintola-alan koulutuksen vetovoimasta menee paikallisuudessaan ulkomaisten joulureseptien edelle.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Psykologi Marja Saarenheimo kyseenalaistaa liiallisen muistihuolen",
+     "item_title": "Puheenvuoro | ”Huolehdimme muistista jo liikaakin”, sanoo psykologi Marja Saarenheimo",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012421910.html",
+     "why": "Saarenheimon punnittu puheenvuoro muistista ja unohtamisesta tarjoaa syvällisemmän ajatuksen kuin viikon televisio- tai konserttikoosteet.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Stoa",
+     "title": "Sonja Jokiniemen näyttämöteos tutkii itkuvirsiperinnettä Stoassa",
+     "item_title": "Tanssiteatteri Tsuumi & kulttuurikomppania Eloa: Arvo – Baltic Circle",
+     "url": "http://www.stoa.fi/fi/tapahtumat/event/474C4F106B0FC0516C457121C75CC736/Tanssiteatteri_Tsuumi_kulttuurikomppania_Eloa_Arvo",
+     "why": "Baltic Circle -festivaalin nykytaideteos erottuu taiteellisella kunnianhimollaan alkuviikon kirjasto- ja joululaulutilaisuuksista.",
+     "considered": 3,
+     "available": 35
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "kestää aikaa"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 0
+    },
+    "critique": "Karsi toimituksellisesta tekstistä toistuvat sävy- ja materiaaliselitykset, jotta kokonaisuuteen mahtuu enemmän yllättäviä ja analyyttisiä havaintoja.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
