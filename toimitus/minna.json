@@ -2296,6 +2296,170 @@
     "critique": "Karsi toimituksellisesta tekstistä toistuvat sävy- ja materiaaliselitykset, jotta kokonaisuuteen mahtuu enemmän yllättäviä ja analyyttisiä havaintoja.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 20,
+   "slot": "2026-12-01T06:00",
+   "weather": "MET Norway",
+   "written": "2026-12-01T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 167,
+   "tokens": {
+    "in": 15716,
+    "out": 2133,
+    "thinking": 8275
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 6,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 6,
+    "hyvinvointi/The New York Times": 6,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 1,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 6,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 6,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Käsin maalatut valokuvat tulkitsevat Valentino Garavanin laukun",
+     "item_title": "Valentino Garavani’s DeVain Bag Gets a Painterly Makeover",
+     "url": "https://www.anothermag.com/fashion-beauty/17663/valentino-devain-bag-holiday-campaign-eloise-labarbe-lafon",
+     "why": "Valitsin uutisen, koska se yhdistää muotitalon suunnittelijan ja kuvataiteilijan käsityön ilman punaisten mattojen tai alennusmyyntien hälyä.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Viininpunainen sävy asettuu talvimeikkiin kuulaana tai yhtenäisenä",
+     "item_title": "How To Wear The Burgundy Makeup Trend, As Seen On Celebrities",
+     "url": "https://www.vogue.com/article/burgundy-makeup-trend",
+     "why": "Ainoa varsinaiseen väri- ja meikki-ilmaisuun keskittyvä juttu keskellä verkkokauppojen alennusmyyntilistoja.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Herzog & de Meuron uudistaa alppihotellin Gstaadissa",
+     "item_title": "Herzog & de Meuron to reimagine a historic Alpine hotel above Gstaad",
+     "url": "https://www.wallpaper.com/travel/hotels/herzog-and-de-meuron-to-reimagine-a-historic-alpine-hotel-above-gstaad",
+     "why": "Herzog & de Meuronin pienimuotoinen alppihanke edustaa kestävää eurooppalaista rakennuskulttuuria paremmin kuin lahjalistat tai messuoppaat.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Kolmen julistekehyksen katugalleria muuttaa lontoolaista korttelia",
+     "item_title": "See the big picture: How one of London’s smallest art galleries is making an outsized impact",
+     "url": "https://monocle.com/culture/london-smallest-art-gallery-bloomsbury/",
+     "why": "Korttelimittakaavan taidehanke kertoo kaupunkielämän laadusta enemmän kuin matkailu- ja alennusmyyntivinkit.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Huonelämpötila vaikuttaa vireyteen ja nukahtamiseen eri tavoin",
+     "item_title": "Is it true that … warm rooms make you sleepy?",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/is-it-true-warm-rooms-make-you-sleepy",
+     "why": "Tutkimustietoon nojaava artikkeli sisälämpötilan ja unen yhteydestä on arjessa hyödyllinen ja vapaa terveyspelottelusta.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Hakaniemen Kim Cafe luottaa keittoihin ja patonkeihin",
+     "item_title": "Pikatesti | Koruttomaan ja edulliseen pikku­ravintolaan jopa jonotetaan Haka­niemessä",
+     "url": "https://www.hs.fi/ruoka/art-2000012397933.html",
+     "why": "Paikallinen helsinkiläinen ravintolauutinen menee suoraan ruoan ytimeen ja palvelee lukijan arkea lähietäisyydellä.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Nastja Säde Rönkkö toteuttaa ihmisten toiveita Turussa",
+     "item_title": "Taide | Taiteilija päivystää yli­opistolla kaksi vuotta toteuttamassa ihmisten toiveita",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012383110.html",
+     "why": "Kotimainen pitkäkestoinen performanssiteos on ajatuksellisesti painavin ja omaperäisin päivän kulttuuriaineistosta.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Soiva",
+     "title": "Romantiikka ja nykymusiikki kohtaavat Arabian kamarimusiikki-illassa",
+     "item_title": "Arabia soi: Kamarimusiikkikonsertti I",
+     "url": "https://www.metropolia.fi/fi/metropoliasta/ajankohtaista/tapahtumat/klassisen-musiikin-opiskelijafestivaali-arabia-soi-syksy-2026",
+     "why": "Huolella koottu kamarimusiikkiohjelma Helsingin Arabiassa sopii lukijan makuun paremmin kuin yhteislaulutilaisuudet tai lastentapahtumat.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 1,
+    "scope": -1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "keskellä pimeintä vuodenaikaa",
+     "omalla painollaan"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 5,
+     "north_america": 0,
+     "elsewhere": 0
+    },
+    "critique": "Tapahtumat-uutisen päivämäärää kannattaa tarkentaa kalenterin mukaiseksi, jotta viikonpäivä ja kuukauden päivä täsmäävät virheettömästi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

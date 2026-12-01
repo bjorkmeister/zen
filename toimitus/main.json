@@ -1828,6 +1828,123 @@
     "critique": "Kokonaisuus on analyyttinen ja koherentti, mutta urheilu-uutisen kytkeminen laajempaan mittari- ja arvonluontiteemaan jää ohueksi verrattuna muihin uutisaiheisiin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 26,
+   "slot": "2026-12-01T06:00",
+   "weather": "MET Norway",
+   "written": "2026-12-01T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 77,
+   "tokens": {
+    "in": 8316,
+    "out": 1510,
+    "thinking": 2238
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 2,
+    "media/The Guardian": 8,
+    "media/The New Yorker": 1,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 9,
+    "tekniikka/Vierityspalkki": 1
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Tekoälytulva kaatoi Steamin helmikuun pelitapahtuman",
+     "item_title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+     "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "why": "Konkreettinen käännekohta siinä, miten generatiivinen sisältö murtaa suurten digitaalisten jakelualustojen kuratoinnin.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Kiina rajoittaa kävelevien robottien vientiä",
+     "item_title": "China controls export of ‘legged’ robots with possible military use",
+     "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
+     "why": "Rakenteellisesti merkittävä vientikontrollin laajennus fyysisen tekoälyn ja robotiikan laitteistoketjuihin.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Lagos ja Aleksandria vajoavat YK:n ennusteita nopeammin",
+     "item_title": "Research reveals Lagos and Alexandria sinking faster than UN predictions",
+     "url": "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research/",
+     "why": "Muotoilu- ja arkkitehtuuriaineiston ainoa uutinen, jolla on laaja rakenteellinen vaikutus kaupunkisuunnittelun reunaehtoihin.",
+     "considered": 2,
+     "available": 18
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/Nieman Lab",
+     "source": "Nieman Lab",
+     "title": "Apple alkaa maksaa uutismedioille Siri-vastauksista",
+     "item_title": "Apple will pay publishers to feature news in Siri AI answers",
+     "url": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
+     "why": "Merkittävä tulonjakoon ja tekijänoikeusmarkkinaan vaikuttava avaus yhdeltä keskeisimmistä päätelaitealustoista.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Englannin cup-kilpailu kokeilee valmentajien videotarkistushaasteita",
+     "item_title": "VAR-style manager challenges set for EFL Trophy trial",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+     "why": "Institutionaalinen sääntökokeilu, joka muuttaa päätöksenteon ja valvonnan työnjakoa huippujalkapallossa.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Kytke syventävä esseemäinen pohdinta vielä suoremmin konkreettisiin esimerkkeihin myös muiden kuin pelkän pelitapahtuman ja jalkapallokokeilun kautta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
