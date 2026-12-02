@@ -2460,6 +2460,170 @@
     "critique": "Tapahtumat-uutisen päivämäärää kannattaa tarkentaa kalenterin mukaiseksi, jotta viikonpäivä ja kuukauden päivä täsmäävät virheettömästi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 21,
+   "slot": "2026-12-02T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-02T06:39",
+   "model": "gemini-3.8-flash",
+   "seconds": 40,
+   "tokens": {
+    "in": 15459,
+    "out": 2140,
+    "thinking": 3948
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 9,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 6,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 4,
+    "kauneus/Vogue": 6,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 9,
+    "ravintolat/The Guardian": 4,
+    "tapahtumat/Linked Events": 34,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Käsityön ja inhimillisen kosketuksen juhla",
+     "item_title": "The 2026 Fashion Awards Were a Celebration of Craft—and British Eccentricity",
+     "url": "https://www.vogue.com/article/the-fashion-awards-2026-london-report",
+     "why": "Artikkeli kiinnittää huomion vaatteen aineelliseen laatuun ja tekijyyteen pelkän punaisen maton spektaakkelin sijaan.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Kasvoöljy tuo lymfahierontaan oikean liu'un",
+     "item_title": "A Face Oil for Lymphatic Drainage Is the Secret to Sculpted Skin",
+     "url": "https://www.vogue.com/article/face-oil-for-lymphatic-drainage",
+     "why": "Konkreettinen ja perusteltu katsaus ihonhoitorituaaliin ja tekniikkaan, joka tukee talvi-ihon hyvinvointia.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Kellosepänverstas rakentui douglaskuusesta vanhaan varastoon",
+     "item_title": "Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop",
+     "url": "https://www.dezeen.com/2026/12/01/baillie-baillie-anordain-workshop/",
+     "why": "Upea esimerkki materiaalitarkasta arkkitehtuurista, jossa puutyö ja historiallinen rakennus palvelevat pieteetillä tehtyä käsityötä.",
+     "considered": 3,
+     "available": 29
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Kokonainen kala tekee juhlapöydästä rennon",
+     "item_title": "José Pizarro’s Christmas recipe for whole roast sea bass with saffron potatoes, oranges and green olives",
+     "url": "https://www.theguardian.com/food/2026/dec/01/roast-sea-bass-christmas-recipe-saffron-potatoes-oranges-green-olives-jose-pizarro",
+     "why": "Kaunis ruokaohje ja ajatus yhdessä syömisestä ilman turhaa hienostelua, soveltuu täydellisesti talvikauteen.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Yötaivaan tarkastelu palauttaa mittakaavan tajun",
+     "item_title": "How to appreciate the night sky",
+     "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
+     "why": "Pohdiskeleva, tieteeseen nojaava ja rauhoittava näkökulma pimeän vuodenajan hyödyntämiseen mielen lepona.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Eater",
+     "source": "Eater",
+     "title": "Itsepalvelubaari tuo talvikutsuihin levollisen tunnelman",
+     "item_title": "Having a Holiday Party? Try a Self-Pour Bar",
+     "url": "https://www.eater.com/holidays/1005329/how-to-build-a-self-pour-bar-cart",
+     "why": "Käytännöllinen ja tyylikäs katsaus vieraanvaraisuuteen ja kutsujen järjestämiseen kodissa.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Suomalaiskengät Madonnan jaloissa herättävät huomiota",
+     "item_title": "Muoti | Kenkäsuunnittelijan lottovoitto: Madonnalla on jalassaan suomalais­suunnittelijan korkokengät",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012450536.html",
+     "why": "Kotimaisen muotoilijan kansainvälinen onnistuminen tuo esiin tyylin ja viimeistelyn arvon.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Helsingin Kaupunginteatteri",
+     "title": "Elolliset herää näyttämöllä huomenna",
+     "item_title": "Elolliset",
+     "url": "https://www.lippu.fi/artist/helsingin-kaupunginteatteri/elolliset-4113323/?affiliate=ADV&language=fi",
+     "why": "Korkeatasoinen kotimainen nykydraama ja visuaalisesti kunnianhimoinen teatteritapaus kaupungin keskeisellä näyttämöllä.",
+     "considered": 3,
+     "available": 34
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "ajan kanssa",
+     "kokea hiljaista ihmetystä",
+     "elämä asettuu omiin, kotoisiin uomiinsa"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Vältä toistuvia elämäntapa- ja sisustusteemojen kliseitä, ja tuo katsaukseen enemmän särmää ja yllättäviä yhteiskunnallisia näkökulmia puhtaan esteettisen tunnelmoinnin rinnalle.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

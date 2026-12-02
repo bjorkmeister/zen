@@ -1945,6 +1945,126 @@
     "critique": "Kytke syventävä esseemäinen pohdinta vielä suoremmin konkreettisiin esimerkkeihin myös muiden kuin pelkän pelitapahtuman ja jalkapallokokeilun kautta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 27,
+   "slot": "2026-12-02T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-02T06:34",
+   "model": "gemini-4-carbon",
+   "seconds": 188,
+   "tokens": {
+    "in": 8799,
+    "out": 1695,
+    "thinking": 10360
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 3,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 3,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10,
+    "tekniikka/Vierityspalkki": 1
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Isar Aerospace tähtää raskaaseen kantorakettiin",
+     "item_title": "German company sets its sights on super heavy rocket after historic launch",
+     "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+     "why": "Valitsin uutisen, koska se kytkee eurooppalaisen avaruusteknologian skaalaamisen suoraan maanosan pääomamarkkinoiden rakenteellisiin rajoitteisiin toisin kuin yksittäiset tuotejulkistukset tai kuukauden takainen harrasteprojekti.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Warren Buffettin kuolema päättää aikakauden Berkshire Hathawayssa",
+     "item_title": "Warren Buffett, America’s legendary investor, dies at 96",
+     "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+     "why": "Buffettin kuolema merkitsee poikkeuksellista taitekohtaa Berkshire Hathawayn pääoman kohdentamisessa, vaikka myös Yhdysvaltain energiainfrastruktuurin lupauudistus ja Etelä-Korean puolijohdebudjetti olivat rakenteellisesti painavia.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Torino avasi vanhan näyttelyhallin uutena keskuskirjastonaan",
+     "item_title": "A Pier Luigi Nervi masterpiece gets a new lease of life as Turin’s Central Library",
+     "url": "https://www.wallpaper.com/architecture/pier-luigi-nervi-torino-esposizioni-reopens-italy",
+     "why": "Julkisen suurrakennuksen muuntaminen keskuskirjastoksi suojelusuunnitelman pohjalta on rakenteellisesti merkittävämpi kuin yksittäiset huonekalu-, sauna- tai värijulkistukset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Channel 4 hyllytti kiistellyn Huw Edwards -dokumentin",
+     "item_title": "Late retreat on Huw Edwards documentary will not spare Channel 4 bosses hard questions",
+     "url": "https://www.theguardian.com/media/2026/dec/01/late-retreat-on-huw-edwards-documentary-hard-questions-channel-4-bosses-analysis",
+     "why": "Kanavan johdon ja hallituksen ajautuminen julkiseen luottamuskriisiin poliittisen paineen alla kertoo median hallintorakenteista konkreettisemmin kuin nimeämättömiä hankkeita kuvaava katsaus tekoälytoimituksista.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Dallas Mavericks jää keskustaan kolmen miljardin areenahankkeella",
+     "item_title": "Mavs plan to stay in Dallas' urban core after all, partnering with city on $3.2B arena project",
+     "url": "https://www.nytimes.com/athletic/7829522/2026/12/01/dallas-mavericks-arena-downtown-nba/",
+     "why": "Yli kolmen miljardin dollarin julkisen ja yksityisen rahoituksen kaupunkikehityshanke on taloudellisilta ja institutionaalisilta vaikutuksiltaan merkittävämpi kuin yksittäiset ottelutulokset tai pelaajasiirrot.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "päättää aikakauden",
+     "viime metreille saakka"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 0
+    },
+    "critique": "Aamun säähavainto ja päättävä tunnelmakuvaus toistavat samaa tihkusadetta, joten päätösvirkkeeseen kannattaa hakea toisenlainen aistihavainto toiston välttämiseksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
