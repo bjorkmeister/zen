@@ -2065,6 +2065,123 @@
     "critique": "Aamun säähavainto ja päättävä tunnelmakuvaus toistavat samaa tihkusadetta, joten päätösvirkkeeseen kannattaa hakea toisenlainen aistihavainto toiston välttämiseksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 28,
+   "slot": "2026-12-03T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-03T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 108,
+   "tokens": {
+    "in": 9453,
+    "out": 1723,
+    "thinking": 4438
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 9,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 6,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 3,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 9,
+    "tekniikka/Vierityspalkki": 1
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Tuomioistuin kielsi Kalshilta alaikäisten urheiluvedonlyönnin New Yorkissa",
+     "item_title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+     "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+     "why": "Ennustemarkkinoiden ja osavaltioiden rahapelilainsäädännön törmäys muuttaa nopeasti kasvavan markkinan sääntelykehystä konkreettisemmin kuin muut tarjolla olleet teknologiauutiset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Yhdysvallat jättää IMF:n ja Maailmanpankin ulos G20-kokouksesta",
+     "item_title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit",
+     "why": "Poikkeaminen G20-kokousten pitkästä kutsukäytännöstä on selkeä institutionaalinen merkki monenkeskisten rahoituslaitosten painoarvon kaventamisesta.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Prada Group muuttaa nimensä 1913 Groupiksi",
+     "item_title": "Prada Group changes name to 1913 Group to \"reflect the evolution of the group\"",
+     "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
+     "why": "Konsernin nimenmuutos kertoo muotialan omistusrakenteiden strategisesta eriyttämisestä painavammin kuin yksittäiset arkkitehtuuri- ja tuotejulkistukset.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Business Insider vähentää neljänneksen henkilöstöstään tekoälyn vuoksi",
+     "item_title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+     "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+     "why": "Laaja irtisanominen osoittaa konkreettisesti, kuinka tekoälyn muuttama tiedonhaku leikkaa hakuliikenteestä riippuvaisten uutisyhtiöiden tulopohjaa.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Manchester United vajosi Valioliigassa jo sijalle 19",
+     "item_title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
+     "why": "Valioliigan perinteisen suurseuran putoaminen sarjataulukon toiseksi viimeiseksi nimekkäänkin päävalmentajan alaisuudessa on päivän urheiluaineiston selkein rakenteellinen poikkeama.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 3,
+     "elsewhere": 0
+    },
+    "critique": "Painotusta kannattaa siirtää Pohjois-Amerikan ja anglosaksisen median ulkopuolelle tuomalla mukaan enemmän pohjoismaisia tai manner-eurooppalaisia signaaleja.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

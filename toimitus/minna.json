@@ -2624,6 +2624,170 @@
     "critique": "Vältä toistuvia elämäntapa- ja sisustusteemojen kliseitä, ja tuo katsaukseen enemmän särmää ja yllättäviä yhteiskunnallisia näkökulmia puhtaan esteettisen tunnelmoinnin rinnalle.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 22,
+   "slot": "2026-12-03T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-03T06:39",
+   "model": "gemini-3.8-flash",
+   "seconds": 87,
+   "tokens": {
+    "in": 15631,
+    "out": 2130,
+    "thinking": 7860
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 10,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 5,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 2,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 9,
+    "lifestyle/The Guardian": 6,
+    "ravintolat/Eater": 9,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 1,
+    "tapahtumat/Linked Events": 33,
+    "tyyli/AnOther": 5,
+    "tyyli/The Guardian": 7,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Chanelin käsityöperinne kohtaa roomalaisen veistoksellisuuden",
+     "item_title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
+     "url": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
+     "why": "Chanelin käsityömallisto tarjoaa kauden kiinnostavimman näkökulman räätälintaitoon ja materiaalin hallintaan ilman pelkkää julkisuushumua.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Höyhenmäiset tekstuurit uudistavat näytöshiusten muotokielen",
+     "item_title": "At Chanel, Feathered Wigs Pay Homage To World’s Most Fabulous Nonnas",
+     "url": "https://www.vogue.com/article/chanel-metiers-d-art-2027-hair",
+     "why": "Duffyn työ nostaa esiin hiusmuotoilun taiteellisen ja veistoksellisen ulottuvuuden, joka erottuu edukseen tuoteuutuuksien joukosta.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Herzog & de Meuronin tiilimuseo asettuu joentörmälle",
+     "item_title": "Herzog & de Meuron completes bluff-informed Memphis Art Museum",
+     "url": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/",
+     "why": "Sveitsiläistoimiston tarkka materiaalintaju ja mittakaavan hallinta edustavat nykyarkkitehtuurin hienovaraisinta kärkeä.",
+     "considered": 3,
+     "available": 29
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Historialliset kauppahallit heräävät Lontoon uutena museona",
+     "item_title": "‘We set out to create a shared place for everybody’: Meet the people behind the new London Museum",
+     "url": "https://monocle.com/culture/people-behind-london-museum-smithfield/",
+     "why": "Lontoon museohanke näyttää mallia siitä, miten kaupunkitilaa uudistetaan säilyttäen sen kerroksellinen historia.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Paperille piirtyvät jäljet kokoavat ihmiselämän vaiheet",
+     "item_title": "Paper trail",
+     "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
+     "why": "Hertzfeldtin herkkä teos lähestyy mielenrauhaa ja elettyä elämää materiaalin kautta vailla itsestäänselviä elämäntaito-oppeja.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Ravintola Iki tuo japanilaista makumaailmaa Keskuskadulle",
+     "item_title": "Ravintola-arvio | Keskustan uusi ravintola tarjoaa neljän tähden illallisen lässähdyksistä huolimatta",
+     "url": "https://www.hs.fi/ruoka/art-2000012378521.html",
+     "why": "Korkeatasoinen uutuusravintola Helsingin paraatipaikalla on lukijallemme ajankohtainen ja kokeilemisen arvoinen tärppi.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Merkki toi Euroopan neuvoston museopalkinnon Helsinkiin",
+     "item_title": "Helsinki | Median museo ja arkisto Merkki voitti Euroopan neuvoston museo­palkinnon",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012453184.html",
+     "why": "Harvinainen kansainvälinen museopalkinto kohdistuu Helsingin omaan kulttuurikenttään ja tekee hiljattain avatusta museosta ensiluokkaisen käyntikohteen.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Finlandia-talo",
+     "title": "Wynton Marsalis ja huippuorkesteri saapuvat Finlandia-taloon",
+     "item_title": "Jazz at Lincoln Center Orchestra & Wynton Marsalis",
+     "url": "https://www.finlandiatalo.fi/tapahtumat/jazz-at-lincoln-center-orchestra-with-wynton-marsalis-big-band-holidays/",
+     "why": "Maailmanluokan jazzkonsertti hiljattain avautuneessa Finlandia-talossa on illan tyylikkäin kulttuuritapaus pääkaupunkiseudulla.",
+     "considered": 3,
+     "available": 33
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "käsityöperinne kohtaa",
+     "kestävään työhön"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 0
+    },
+    "critique": "Vältä kahden peräkkäisen uutisen rakentamista saman Chanel-muotinäytöksen varaan, jotta katsauksen aihealueet säilyisivät mahdollisimman monipuolisina.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
