@@ -2182,6 +2182,123 @@
     "critique": "Painotusta kannattaa siirtää Pohjois-Amerikan ja anglosaksisen median ulkopuolelle tuomalla mukaan enemmän pohjoismaisia tai manner-eurooppalaisia signaaleja.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 29,
+   "slot": "2026-12-04T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-04T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 108,
+   "tokens": {
+    "in": 9449,
+    "out": 1820,
+    "thinking": 6403
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 9,
+    "media/The New Yorker": 5,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 4,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10,
+    "tekniikka/Vierityspalkki": 1
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Amazon vaatii tekoälyleluille ennakkohyväksynnän ja suodatuksen",
+     "item_title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "why": "Valitsin uutisen, koska se näyttää konkreettisesti, miten kielimallien arvaamattomuus fyysisissä kuluttajatuotteissa muuttaa suurten kauppapaikkojen vastuuta ja portinvartijaroolia.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Pankit varautuvat miljardilaskuun salausjärjestelmien kiireellisestä uusimisesta",
+     "item_title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+     "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+     "why": "Pankkivalvojien vaatimus aikaistaa salausuudistusta paljastaa tekoälykehityksen suoran, miljardiluokan vaikutuksen finanssisektorin pakollisiin investointeihin.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "New York rahoittaa vähäliikenteisiä asuinalueita ennätysbudjetilla",
+     "item_title": "New York announces low-traffic neighbourhoods plan based on London",
+     "url": "https://www.dezeen.com/2026/12/03/nyc-low-traffic-streets-plan/",
+     "why": "New Yorkin ennätysbudjetti katutilan uudelleenjakoon on rakenteellisesti merkittävämpi kaupunkisuunnittelun muutos kuin yksittäiset rakennuskohteet tai tuotejulkistukset.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "EU syyttää Metaa käyttäjien altistamisesta huijausmainoksille",
+     "item_title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+     "why": "Euroopan komission suora puuttuminen Metan mainosvalvontaan kohdistuu alustatalouden ydinliiketoimintaan ja on konkreettisempi uutinen kuin vuodenvaihteen ennuste-esseet.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "MLB-omistajat ovat valmiita pitkään työsulkuun",
+     "item_title": "Rob Manfred says MLB owners won’t view 60 games lost as a lockout deadline",
+     "url": "https://www.nytimes.com/athletic/7834807/2026/12/03/rob-manfred-mlb-lockout-comments-60-game-deadline/",
+     "why": "Komissaarin lausunto paljastaa ammattiurheilun pääoman ja pelaajien välisen neuvotteluasetelman koventumisen, kun muu tarjonta painottui yksittäisiin ottelutuloksiin.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Tuoreemman ja tasapainoisemman kokonaisuuden saavuttamiseksi uutiskatsaukseen kannattaa valita myös suoria kotimaisia tai pohjoismaisia aiheita puhtaasti globaalien ja yhdysvaltalaisten uutisten rinnalle.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

@@ -2788,6 +2788,170 @@
     "critique": "Vältä kahden peräkkäisen uutisen rakentamista saman Chanel-muotinäytöksen varaan, jotta katsauksen aihealueet säilyisivät mahdollisimman monipuolisina.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 23,
+   "slot": "2026-12-04T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-04T06:38",
+   "model": "gemini-3.8-flash",
+   "seconds": 72,
+   "tokens": {
+    "in": 16080,
+    "out": 1825,
+    "thinking": 6080
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 10,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 3,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 1,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 9,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 10,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 34,
+    "tyyli/AnOther": 6,
+    "tyyli/The Guardian": 6,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Paul Smith turvaa elämäntyönsä itsenäisyyden",
+     "item_title": "Paul Smith announces plans to leave his entire estate to charitable foundation",
+     "url": "https://www.theguardian.com/fashion/2026/dec/03/paul-smith-leave-entire-estate-charitable-foundation",
+     "why": "Uutinen korostaa muodin pitkäjänteisyyttä ja henkilökohtaista perintöä ohikiitävien trendien sijaan.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Solutason uudistumista tutkivalla PDRN-ainesosalla",
+     "item_title": "11 Best PDRN Skincare Products for Your Glowiest Skin Yet",
+     "url": "https://www.vogue.com/article/best-pdrn-serum",
+     "why": "Valinta esittelee aidosti kiinnostavan ja tutkitun ainesosan kauneusteollisuuden pintamuotien takaa.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Akustiikka ja puuverhous kohtaavat Monzassa",
+     "item_title": "Discover this wood-clad listening bar in Italy that ‘translates sound into architecture’",
+     "url": "https://www.wallpaper.com/travel/bars/themon-listening-bar-monza-italy",
+     "why": "Hanke yhdistää huippuluokan muotoilun, äänenlaadun ja lämpimän materiaalinkäytön harvinaisen hienostuneesti.",
+     "considered": 3,
+     "available": 29
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Ihmiskäden jälki haastaa digitaalisen virran",
+     "item_title": "Sick of AI slop? We found seven beautiful gifts made by real humans",
+     "url": "https://www.theguardian.com/thefilter-us/2026/dec/03/best-holiday-gifts-ideas-etsy",
+     "why": "Aihe muistuttaa harkitun, käsin tehdyn esineen rauhoittavasta voimasta arjessa.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Huomioiden tallentaminen kirkastaa mielen ennen kuormitusta",
+     "item_title": "The ‘tiny awesome things’ journal",
+     "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
+     "why": "Konsepti tarjoaa lempeän ja tutkimukseen nojaavan tavan vahvistaa havaintokykyä ilman suorittamista.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/The Guardian",
+     "source": "The Guardian",
+     "title": "Panettone syntyy ajasta ja huolellisesta vaivaamisesta",
+     "item_title": "Rachel Roddy’s recipe for panettone | A kitchen in Rome",
+     "url": "https://www.theguardian.com/food/2026/dec/03/christmas-panettone-recipe-rachel-roddy",
+     "why": "Teksti lähestyy ruokakulttuuria tekemisen kärsivällisyyden ja laadukkaiden raaka-aineiden kautta.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Modernismin steriiliys väistyy kerroksellisen kodin tieltä",
+     "item_title": "Tyylit | Väite maailmalta: Onko muotitietoisen koti mennyt muodista?",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012388535.html",
+     "why": "Pohdinta resonoi vahvasti tyylitietoisen ihmisen haluun luoda kotiin aitoa lämpöä ja historiaa trendioppien sijaan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Tanssin talo",
+     "title": "Viulu ja tila kohtaavat Pannuhallissa",
+     "item_title": "Elia Lombardini - Antifonia: Turnsong",
+     "url": "https://www.tanssintalo.fi/ohjelma/elia-lombardini-antifoniaturnsong",
+     "why": "Tapahtuma tarjoaa korkeatasoisen, esteettisen ja meditatiivisen elämyksen poikkeuksellisessa arkkitehtonisessa ympäristössä.",
+     "considered": 3,
+     "available": 34
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "kestää aikaa",
+     "elämän jäljet"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Vältä toistamasta johdannossa ja päätöskappaleessa lähes identtisiä ajatuksia kouriintuntuvuudesta ja ajan kulumisesta, jotta tilaa vapautuu uutisaiheiden konkreettisemmille yksityiskohdille.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
