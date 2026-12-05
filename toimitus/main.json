@@ -2299,6 +2299,121 @@
     "critique": "Tuoreemman ja tasapainoisemman kokonaisuuden saavuttamiseksi uutiskatsaukseen kannattaa valita myös suoria kotimaisia tai pohjoismaisia aiheita puhtaasti globaalien ja yhdysvaltalaisten uutisten rinnalle.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 30,
+   "slot": "2026-12-05T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-05T06:34",
+   "model": "gemini-4-carbon",
+   "seconds": 171,
+   "tokens": {
+    "in": 9254,
+    "out": 1646,
+    "thinking": 9746
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 6,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Kalifornia velvoittaa tarjoamaan ihmisasiakaspalvelijan vartissa",
+     "item_title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "why": "Lakisääteinen aikaraja muuttaa tekoälyautomaation kustannuslaskentaa suoraan, kun taas salausmurtohuhut olivat vahvistamattomia ja salausuudistusta käsiteltiin jo hiljattain.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Nvidia lykkää osavuosikatsaustaan valvonnan puutteiden vuoksi",
+     "item_title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+     "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "why": "Tekoälyinfrastruktuurin avainyhtiön raportointikyvyttömyys ja laajeneva hallitustutkinta on rakenteellisesti painavin tapahtuma pääomamarkkinoilla.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Maailman suurin eläinsilta avattiin Kaliforniassa",
+     "item_title": "The world's largest wildlife bridge just opened in California",
+     "url": "https://www.wallpaper.com/architecture/public-buildings/annenberg-wildlife-crossing-california",
+     "why": "Pysyvä suurmittakaavan ekologinen infrastruktuuri on rakenteellisesti merkittävämpi kuin messuteokset, yksittäiset pientalot tai tuotejulkistukset.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Senaattori pysäytti Trumpin ehdokkaan viestintävirasto FCC:hen",
+     "item_title": "Is Trump’s hold on the Federal Communications Commission cracking?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
+     "why": "Viestintäviraston voimasuhteiden muutos on konkreettinen sääntelyuutinen, kun taas BBC:n rahoituskiistaa ja Channel 4:n dokumenttia käsiteltiin jo aiemmissa numeroissa.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Ohio State jättäytyy pois yliopistojalkapallon bowl-otteluista",
+     "item_title": "College football bowl projections: How Ohio State's opt-out alters the entire schedule",
+     "url": "https://www.nytimes.com/athletic/7834290/2026/12/04/college-football-bowl-projections-full-schedule-cfp/",
+     "why": "Suurseuran vetäytyminen perinteisestä bowl-järjestelmästä paljastaa sarjajärjestelmän kannustinmurroksen selkeämmin kuin yksittäiset ottelutulokset tai alustavat ostoaikeet.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 0,
+     "north_america": 5,
+     "elsewhere": 0
+    },
+    "critique": "Kaikki uutisaiheet sijoittuvat Pohjois-Amerikkaan, joten maantieteellistä hajontaa tulisi laajentaa ottamalla mukaan Eurooppaa ja muuta maailmaa koskevia uutisia.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

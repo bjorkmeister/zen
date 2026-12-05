@@ -2952,6 +2952,170 @@
     "critique": "Vältä toistamasta johdannossa ja päätöskappaleessa lähes identtisiä ajatuksia kouriintuntuvuudesta ja ajan kulumisesta, jotta tilaa vapautuu uutisaiheiden konkreettisemmille yksityiskohdille.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 24,
+   "slot": "2026-12-05T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-05T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 148,
+   "tokens": {
+    "in": 17399,
+    "out": 2135,
+    "thinking": 10352
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 7,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 10,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 3,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 9,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 8,
+    "lifestyle/The Guardian": 5,
+    "ravintolat/Eater": 6,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 9,
+    "tapahtumat/Linked Events": 34,
+    "tyyli/AnOther": 8,
+    "tyyli/The Guardian": 8,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Jonathan Anderson vei Diorin juurilleen Dubliniin",
+     "item_title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+     "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+     "why": "Andersonin Dublinin-näytös yhdistää huippumuodin ja irlantilaisen tekstiilikäsityön huomattavasti syvällisemmin kuin aineiston ostoslistat tai julkkistyylit.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Eksosomit siirtyvät ihonhoidon tutkimuksesta voiteisiin",
+     "item_title": "Everything You Need to Know About Exosome Skin Care",
+     "url": "https://www.vogue.com/article/exosome-skincare-serums",
+     "why": "Eksosomien toimintatapaa avaava artikkeli tarjoaa aineiston ainoan sisällöllisen katsauksen ihonhoidon raaka-aineisiin keskellä joulun lahjalistoja.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Japaninsetri ja teräs kehystävät kodin Gifussa",
+     "item_title": "Steel columns and Japanese cedar form two-tone home in Gifu",
+     "url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori/",
+     "why": "Gifun asuintalo tuo esiin harkitun puuarkkitehtuurin ja tilallisen oivalluksen, joka puhuttelee myös suomalaista asumista.",
+     "considered": 3,
+     "available": 27
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Condé Nast Traveler",
+     "source": "Condé Nast Traveler",
+     "title": "Hotellit muuttavat kirjastot ja saunat kohtaamispaikoiksi",
+     "item_title": "The Hotels Turning Saunas, Libraries, and Listening Rooms Into Third Places",
+     "url": "https://www.cntraveler.com/story/the-hotels-turning-saunas-libraries-and-listening-rooms-into-third-places",
+     "why": "Havainto saunoista ja kuunteluhuoneista yhteisinä tiloina kertoo aidosta elämäntavan muutoksesta alennusmyyntien täyttämässä aineistossa.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Essee tarkastelee ikääntymistä ja muutoksen vastustamista",
+     "item_title": "Anatomy of a fall",
+     "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+     "why": "Psychen kirjallinen essee käsittelee ikääntymistä ja ihmismielen puolustusmekanismeja syvällisesti ilman terveyspelottelua tai politiikkaa.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Linnan juhlien rusinamakkara on pääkaupungissa harvinaisuus",
+     "item_title": "Itsenäisyyspäivä | Reaktiot vaihtelivat, kun maistatimme Linnan juhlissa tarjottavaa rusinamakkaraa Helsingissä",
+     "url": "https://www.hs.fi/ruoka/art-2000012455084.html",
+     "why": "Paikallinen juttu itsenäisyyspäivän perinneruoasta tuo aamuun ajankohtaisen helsinkiläisen näkökulman.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Valokuvataiteilija Juha Metso sai vuoden Finnfoto-palkinnon",
+     "item_title": "Palkinnot | Valokuva­taiteilija Juha Metso voitti vuoden Finnfoto-​palkinnon",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012458768.html",
+     "why": "Kotimainen valokuvapalkinto nostaa esiin pitkäjänteisen visuaalisen työn ja suomalaisen kulttuurielämän.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Keskustakirjasto Oodi",
+     "title": "Bobby Oroza esiintyy duona keskustakirjasto Oodissa",
+     "item_title": "Oodin kirjajuhlat: Bobby Oroza duo",
+     "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agqzypbryq",
+     "why": "Bobby Orozan intiimi duokeikka Oodissa yhdistää sielukkaan musiikin ja arkkitehtonisesti merkittävän julkisen tilan lauantai-illassa.",
+     "considered": 3,
+     "available": 34
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "kolmansiksi tiloiksi",
+     "pimeään joulukuun iltaan"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 0,
+     "elsewhere": 3
+    },
+    "critique": "Vältä toistamasta johdannossa ja synteesissä liian suoraan samoja yksittäisiä esineitä ja ilmaisuja, kuten pellavan nuijimista tai Rilken sitaattia, jotta kokonaisuus säilyttää tuoreutensa alusta loppuun.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
