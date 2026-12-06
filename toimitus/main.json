@@ -2414,6 +2414,120 @@
     "critique": "Kaikki uutisaiheet sijoittuvat Pohjois-Amerikkaan, joten maantieteellistä hajontaa tulisi laajentaa ottamalla mukaan Eurooppaa ja muuta maailmaa koskevia uutisia.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 31,
+   "slot": "2026-12-06T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-06T06:05",
+   "model": "gemini-4-carbon",
+   "seconds": 223,
+   "tokens": {
+    "in": 7109,
+    "out": 1666,
+    "thinking": 13218
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 5,
+    "design/Wallpaper*": 6,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 6,
+    "media/The New Yorker": 5,
+    "talous/Bloomberg": 6,
+    "talous/Financial Times": 8,
+    "tekniikka/Ars Technica": 9,
+    "tekniikka/Hacker News": 8
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Chrome vauhdittaa kvanttikestävää salausta hylkäämällä varmenteita maaliskuussa",
+     "item_title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "why": "Googlen asettama takaraja muuttaa verkon keskeistä turvallisuusinfrastruktuuria välittömämmin kuin Euroopan avaruusjärjestön alustava ohjelmatavoite tai yksittäiset tutkimushavainnot.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Yhdysvaltain työllisyys supistui marraskuussa vahvasta kasvusta huolimatta",
+     "item_title": "World Economy Latest: US Employers Cut Jobs Unexpectedly in November",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november",
+     "why": "Toteutunut käänne maailman suurimmilla työmarkkinoilla on painavampi signaali kuin ennakko-odotukset ensi viikon korkopäätöksistä tai yksittäisen pääomarahaston sopuratkaisu.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Kengo Kuman suunnittelema merikylpylä valmistui Kööpenhaminan satamaan",
+     "item_title": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
+     "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+     "why": "Laaja julkinen ranta-arkkitehtuurihanke on rakenteellisesti merkittävämpi kuin väritrendit, hotelliavaukset tai näyttelyesittelyt.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Financial Timesin toimittajat vievät lähityömääräyksen sovitteluun",
+     "item_title": "FT journalists escalate row over order to return to office four days a week",
+     "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+     "why": "Toimituksen järjestäytynyt työriita työn tekemisen ehdoista tarjoaa konkreettisemman rakenteellisen uutisen kuin vielä varhaisessa keskusteluvaiheessa oleva BBC:n lupamaksukaavailu.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Kannattajaprotesti oli peruuttaa Manchester Unitedin valioliigaottelun",
+     "item_title": "Chaos, confusion and a game that nearly didn't happen",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+     "why": "Ottelun peruuntumisuhan aiheuttanut protesti kertoo huippu-urheilun hallinnon ja kannattajapohjan jännitteestä enemmän kuin yksittäiset ottelutulokset.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 0
+    },
+    "critique": "Tuoreen painoksen uutisvalikoima painottuu vahvasti länsimaihin, joten tulevissa numeroissa maantieteellistä näkökulmaa voisi laajentaa Euroopan ja Pohjois-Amerikan ulkopuolelle.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

@@ -3116,6 +3116,170 @@
     "critique": "Vältä toistamasta johdannossa ja synteesissä liian suoraan samoja yksittäisiä esineitä ja ilmaisuja, kuten pellavan nuijimista tai Rilken sitaattia, jotta kokonaisuus säilyttää tuoreutensa alusta loppuun.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 25,
+   "slot": "2026-12-06T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-06T06:09",
+   "model": "gemini-4-carbon",
+   "seconds": 197,
+   "tokens": {
+    "in": 16164,
+    "out": 2137,
+    "thinking": 11799
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 3,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 1,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 3,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "kulttuuri/The Guardian": 9,
+    "lifestyle/Condé Nast Traveler": 9,
+    "lifestyle/Monocle": 5,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 37,
+    "tyyli/AnOther": 7,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Huutokaupattavat kirjeet valaisevat Jackie Kennedyn jakkupuvun alkuperää",
+     "item_title": "Jackie Kennedy’s pink suit may have been real Chanel after all, letters reveal",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
+     "why": "Arkistokirjeiden avaama couture- ja pukuhistoria tarjoaa enemmän sisällöllistä syvyyttä kuin punaisen maton asut tai ostoslistat, ja Diorin Dublin-näytös käsiteltiin jo aiemmassa numerossa.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Kuparin häivähdys lämmittää kashmirinruskean talvitukan",
+     "item_title": "Kim Kardashian’s ‘Cashmere Brown’ Hair Is the Ultimate Winter Brunette",
+     "url": "https://www.vogue.com/article/kim-kardashian-cashmere-brown-hair-2026-12-05",
+     "why": "Giannetosin sävy- ja leikkausratkaisu tuo kauneusosioon tarkan esimerkin talven hiusvärien pehmenemisestä ilman lahjaoppaita tai horoskooppeja.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Kengo Kuman pyramidinmuotoinen kylpylä valmistui Kööpenhaminaan",
+     "item_title": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
+     "url": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+     "why": "Pohjoismainen julkinen kylpyläarkkitehtuuri on lukijalle läheisempi ja kestävämpi aihe kuin vuoden väritrendit tai kaukaiset hotelliavaukset.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Peruuntunut illallinen palauttaa spontaaniuden joulukuun kalenteriin",
+     "item_title": "From cancelled plans to forgotten fashion rules, a dash of spontaneity brings life its colour",
+     "url": "https://monocle.com/the-weekend-opener/cancelled-plans-forgotten-fashion-rules/",
+     "why": "Huomio kalenterin väljyydestä ja spontaaniudesta puhuttelee joulukuussa paremmin kuin alennuskoodit tai ostoslistat.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Ulkoilusovelluksen vuosiraportti vertaili vaellusreittien pituuksia maailmalla",
+     "item_title": "Australians outpace UK and USA as world’s longest distance hikers",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/australians-worlds-longest-distance-hikers-bikers-trail-runners-alltrails-app",
+     "why": "Ulkoiludataan pohjaava katsaus luontopoluilla liikkumiseen on ainoa hyvinvointiosion aihe, joka ei käsittele sairauksia, politiikkaa tai pelkkää otsikkoa ilman tiivistelmää.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Maustekakku voitti kaupan valmiiden kuivakakkujen sokkotestin",
+     "item_title": "HS-testi | Hittikakku vietiin käsistä, mutta valmis­kakkujen testi­voittajan leipurikin ostaisi kotiin",
+     "url": "https://www.hs.fi/ruoka/art-2000012419019.html",
+     "why": "Kotimainen sokkotesti tarjoaa suoraan pääkaupunkiseudun arkeen soveltuvan tiedon joulukuun kahvipöytää varten.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Raili Tangin maalaukset asettuvat talven hämärää vastaan",
+     "item_title": "Näyttelyarvio | Raili Tangin näyttely Forsblomilla on täsmäisku kosteaa hämärää vastaan",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012458121.html",
+     "why": "Helsinkiläinen gallerianäyttely pimeimpään vuodenaikaan on kulttuuriosion läheisin ja visuaalisesti vahvin kohde.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Tamminiemi",
+     "title": "Suomalaisten säveltäjien kamarimusiikkia Tamminiemessä itsenäisyyspäivänä",
+     "item_title": "Tamminiemi soi – itsenäisyyspäivän juhlakonsertti",
+     "url": "https://suomenkansallismuseo.fi/nayttelyt-ja-tapahtumat/tamminiemi-soi-itsenaisyyspaivan-juhlakonsertti/",
+     "why": "Tamminiemen iltapäiväkonsertti sopii suoraan tämän sunnuntain rauhalliseen rytmiin ja lukijan kulttuurimakuun.",
+     "considered": 3,
+     "available": 37
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "vuoden pimeimpään aikaan",
+     "hetken mielijohteesta"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Vältä toistamasta samoja esimerkkejä, kuten peruuntunutta illallista ja valmista maustekakkua, sekä pääkirjoituksessa, uutisvirrassa että loppukatsauksessa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
