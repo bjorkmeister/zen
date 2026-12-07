@@ -3280,6 +3280,168 @@
     "critique": "Vältä toistamasta samoja esimerkkejä, kuten peruuntunutta illallista ja valmista maustekakkua, sekä pääkirjoituksessa, uutisvirrassa että loppukatsauksessa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 26,
+   "slot": "2026-12-07T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-07T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 29,
+   "tokens": {
+    "in": 15141,
+    "out": 2255,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 1,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 1,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 8,
+    "kauneus/The Guardian": 4,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 7,
+    "lifestyle/Condé Nast Traveler": 9,
+    "lifestyle/Monocle": 2,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 38,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Phoebe Pendergast tutkii lapsuuden ja aikuisuuden rajaa",
+     "item_title": "Down the Rabbit Hole with Phoebe Pendergast",
+     "url": "https://www.anothermag.com/fashion-beauty/17674/phoebe-pendergast-fashion-designer-interview-alice-in-wonderland",
+     "why": "Jonathan Andersonin Dior-näytös Dublinissa (TY15) julkaistiin jo aiemmin, joten Pendergastin kokoelma on aineiston ainoa aidosti suunnittelijan visioon ja muotokieleen keskittyvä uutinen julkkis- ja ostoslistojen joukossa.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Sulan suklaan sävy syventää talven tummat hiukset",
+     "item_title": "Molten Brunette Is This Winter’s Most Luxurious Hair Color Trend",
+     "url": "https://www.vogue.com/article/molten-brunette-hair-2026",
+     "why": "Aiemmassa numerossa käsiteltiin kupariin taittavaa kashmirinruskeaa, mutta tämä ilmiö keskittyy syvään tummuuteen ja lasimaiseen kiiltoon; muut vaihtoehdot olivat lahjalistoja tai julkkismeikkejä.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Kiotolainen värjäämö paljastaa kimonojen kätketyt vuorikankaat",
+     "item_title": "Inside the Kyoto workshop where hidden kimono linings are made",
+     "url": "https://www.wallpaper.com/design-interiors/okaju-kyoto-dye-house-book",
+     "why": "Kengo Kuman kylpylä (DE16) ja Andersonin Dior (DE18) on jo käsitelty; Okajun värjäämö yhdistää tekstiilitaiteen, käsityön ja hienovaraisen estetiikan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Pitkä romaani vaatii lukijaltaan oman rytmin",
+     "item_title": "You too could read 1,358 pages without a break! Expert tips for anyone who can’t finish a book",
+     "url": "https://www.theguardian.com/books/2026/dec/06/you-too-could-read-1358-pages-without-a-break-expert-tips-for-anyone-who-cant-finish-a-book",
+     "why": "Politiikka, tarjouskupongit ja kevyet kolumnit karsiutuivat pois; lukemisen ja keskittymisen teema sopii lehden rauhalliseen linjaan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Surrealismin alkuperäinen voima liittyi mielen vapauteen",
+     "item_title": "How the ‘surreal’ was drained of its radical potential",
+     "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+     "why": "Hyvinvointiaineistossa oli poikkeuksellisen paljon politiikkaa ja terveyspelottelua; Psychen essee mielen ja mielikuvituksen historiasta on älykäs ja rauhallinen valinta.",
+     "considered": 2,
+     "available": 9
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Jouko Mykkänen kokosi vuoden kymmenen parasta viiniä",
+     "item_title": "Viinikriitikon valinta | Vuoden 10 parasta viiniä",
+     "url": "https://www.hs.fi/ruoka/art-2000012369885.html",
+     "why": "Kotimainen, asiantunteva ja ajankohtainen viinikooste palvelee espoolaislukijaa paremmin kuin ulkomaiset joululeivonnaislistat.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Linnan juhlien puvuissa näkyi teeman kirjaimellisuus",
+     "item_title": "Linnan juhlat | Teemaa tulkittiin liian kirjaimellisesti, sanovat muodin asian­tuntijat Linnan asuista",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012455555.html",
+     "why": "Itsenäisyyspäivän jälkeisenä aamuna Linnan juhlien pukujen analyysi on kulttuurin ja tyylin leikkauspisteessä ohittamaton, tuore kotimainen aihe.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Musiikkitalo",
+     "title": "Suomalaista urkumusiikkia Musiikkitalon suuressa salissa",
+     "item_title": "Suomalaisen musiikin päivän urkukonsertti",
+     "url": "https://musiikkitalo.fi/konsertit-ja-tapahtumat/suomalaisen-musiikin-paivan-urkukonsertti-8-12-2026",
+     "why": "Musiikkitalon urkukonsertti on tulevien päivien tarjonnasta taiteellisesti kunnianhimoisin ja arkkitehtonisesti kiinnostavin elämys.",
+     "considered": 3,
+     "available": 38
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 9,
+    "freshness": 9,
+    "cliches": [
+     "päälle liimattua",
+     "ilman kiirettä"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 0,
+     "elsewhere": 3
+    },
+    "critique": "Tarkista päivämäärät huolellisesti: suomalaisen musiikin päivä ja tiistai osuvat 8. joulukuuta kohdalle vain tiettyinä vuosina, joten vuosiluvun ja viikonpäivän täsmäävyys kannattaa varmistaa suoraan lähteestä.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

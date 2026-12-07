@@ -2528,6 +2528,121 @@
     "critique": "Tuoreen painoksen uutisvalikoima painottuu vahvasti länsimaihin, joten tulevissa numeroissa maantieteellistä näkökulmaa voisi laajentaa Euroopan ja Pohjois-Amerikan ulkopuolelle.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 32,
+   "slot": "2026-12-07T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-07T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 110,
+   "tokens": {
+    "in": 6424,
+    "out": 1639,
+    "thinking": 7767
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 2,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 1,
+    "talous/Bloomberg": 5,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 3,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Steamin peruttu tapahtuma ajaa pienstudiot kassakriisiin",
+     "item_title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+     "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+     "why": "Konkreettisin osoitus digitaalisen jakelualustan yksipuolisesta markkinavallasta, kun muihin teknologia-aiheisiin liittyi niukka lähdeaineisto.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Wall Street siirtyy 23 tunnin kaupankäyntiin",
+     "item_title": "Wall Street begins 23-hour trading",
+     "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+     "why": "Markkinainfrastruktuurin pysyvä laajeneminen vaikuttaa globaalien pääomavirtojen keskittymiseen syvemmin kuin yksittäiset keskuspankkipuheenvuorot tai yritystutkinnat.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Singaporen tiedepuisto rakentuu katetun puuaukion ympärille",
+     "item_title": "Serie Architects arranges Singapore science park around lofty glulam-enclosed plaza",
+     "url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/",
+     "why": "Ainoa aineiston hanke, jossa arkkitehtuuri ratkaisee instituutioiden tilallista organisoitumista ja puurakentamisen mittakaavaa yksittäisen asunnon tai hotellin sijaan.",
+     "considered": 3,
+     "available": 6
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannia ulottamassa yleisradiomaksun suoratoistopalvelujen käyttäjiin",
+     "item_title": "Burnham to make decision on BBC funding within days, sources say",
+     "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+     "why": "Julkisen median rahoituspohjan rakenteellinen uudistus on painavampi signaali kuin yksittäiset oikeudenkäynnit tai vaikuttajamarkkinoinnin sääntörikkeet.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "EM-kisaisäntä Wales joutuu karsimaan huippumaita vastaan",
+     "item_title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+     "why": "Jaetun kisaisännyyden vaikutus karsintajärjestelmän kannustimiin ja riskeihin on rakenteellisesti merkittävämpi kuin yksittäiset ottelutulokset tai muistoesinehuutokauppa.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Singaporen puuarkkitehtuuria käsittelevä uutinen jää synteesikappaleessa vaille suoraa temaattista kytkentää puskureita ja alustariippuvuutta koskevaan analyysiin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
