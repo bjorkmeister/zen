@@ -3442,6 +3442,169 @@
     "critique": "Tarkista päivämäärät huolellisesti: suomalaisen musiikin päivä ja tiistai osuvat 8. joulukuuta kohdalle vain tiettyinä vuosina, joten vuosiluvun ja viikonpäivän täsmäävyys kannattaa varmistaa suoraan lähteestä.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 27,
+   "slot": "2026-12-08T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-08T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 30,
+   "tokens": {
+    "in": 16201,
+    "out": 2276,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 3,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 1,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 6,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 3,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 6,
+    "ravintolat/Helsingin Sanomat": 4,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "René Scheibenbauer purkaa pukeutumisen jäykkyyttä",
+     "item_title": "René Scheibenbauer Wants You to Get Undressed",
+     "url": "https://www.anothermag.com/fashion-beauty/17678/rene-scheibenbauer-spring-summer-2027-ss27-interview",
+     "why": "Scheibenbauerin kokoelmassa on selkeä suunnittelijan ajatus leikkauksesta ja liikkeestä, toisin kuin punaisen maton uutisissa tai ostoslistoissa, ja Jonathan Andersonin Dior-juttu oli jo julkaistu aiemmin.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Käsityön tarkkuus Dune-elokuvan maskeerauksessa",
+     "item_title": "'Dune: Part Three': An Exclusive First Look at the Hair, Makeup, and Prosthetics",
+     "url": "https://www.allure.com/story/dune-part-three-hair-makeup-prosthetics-interview",
+     "why": "Ainoa kauneusaihe, joka avaa aitoa ammattitaitoa, väripalettia ja käsityötekniikkaa ilman julkkisjuoruja tai tuotesuosituksia.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Loro Pianan uusi neuletehdas kokoaa tuotannon Piemonteen",
+     "item_title": "Inside Loro Piana’s serene new knitwear factory in Piedmont, Italy",
+     "url": "https://www.wallpaper.com/fashion-beauty/loro-piana-knitwear-factory-piedmont-italt",
+     "why": "Yhdistää arkkitehtuurin, tekstiilimateriaalit ja käsityöprosessin lukijan ydinkiinnostuksen mukaisesti; DE22 oli jo julkaistu.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Sami Tamimin mausteiset purtavat joulukuun iltoihin",
+     "item_title": "Za’atar nuts and spicy crackers: Sami Tamimi’s recipes for Christmas snacks to gift",
+     "url": "https://www.theguardian.com/food/2026/dec/07/zaatar-roast-nuts-seeds-anise-orange-crackers-recipes-sami-tamimi",
+     "why": "Konkreettinen, huolella mietitty ruoka- ja vieraanvaraisuusaihe tunnetulta tekijältä ilman ostospainetta tai politiikkaa.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Tutkimus selvitti naisten alaselkäkivun taustoja",
+     "item_title": "Low Back Pain Hits Women Harder Than Men. But Why?",
+     "url": "https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html",
+     "why": "Tutkimukseen pohjautuva, lukijalle suoraan merkityksellinen terveysaihe ilman pelottelua tai mittarihypeä.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Kivelän terveysaseman kahvila hurmaa pullallaan",
+     "item_title": "Kahvilat | Kivelän terveys­aseman kahvilasta saa uskomattoman hyvää pullaa, kaupungilla on kuiskuteltu",
+     "url": "https://www.hs.fi/ruoka/art-2000012408147.html",
+     "why": "Paikallinen, lämmin ja aito helsinkiläinen ruokailmiö, joka kertoo huolellisesta tekemisestä arjen keskellä.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Aina Korhosen sävellys nousi esiin RSO:n konsertissa",
+     "item_title": "Konserttiarvio | RSO:n konsertissa kirjoitettiin uusiksi suomalaisen musiikin historiaa",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012293753.html",
+     "why": "Merkittävä paikallinen kulttuuriuutinen, joka avaa suomalaisen taidemusiikin historiaa tuoreesta kulmasta.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Musiikkitalo",
+     "title": "Otto Antikainen tulkitsee Englundia Musiikkitalossa",
+     "item_title": "HKO - Pohjolan ääniä",
+     "url": "https://helsinginkaupunginorkesteri.fi/fi/node/4305",
+     "why": "Laadukkain ja lukijan kulttuurimakua parhaiten vastaava tuleva tapahtuma Helsingissä.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "keskellä pimeintä vuodenaikaa",
+     "Joulukuun kiireen keskellä"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Vältä toistamasta talvisen pimeyden ja joulukiireen kaltaisia kausikliseitä sekä uutisnostoissa että esseistisissä kehysteksteissä.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

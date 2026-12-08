@@ -2643,6 +2643,122 @@
     "critique": "Singaporen puuarkkitehtuuria käsittelevä uutinen jää synteesikappaleessa vaille suoraa temaattista kytkentää puskureita ja alustariippuvuutta koskevaan analyysiin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 33,
+   "slot": "2026-12-08T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-08T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 61,
+   "tokens": {
+    "in": 9396,
+    "out": 1615,
+    "thinking": 4269
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 9,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 8,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 9,
+    "talous/The Economist": 2,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Tidal poistaa valikoimastaan 29 miljoonaa tekoälykappaletta",
+     "item_title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "why": "Konkreettinen luku paljastaa suoratoistoalustojen rakenteellisen kyllästymisen ja pakon siirtyä avoimesta sisäänotosta aktiiviseen karsintaan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Euroopan parlamentaarikot tukevat de Cosia EKP:n johtoon",
+     "item_title": "De Cos Backed by European Lawmakers to Become ECB President",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-backed-by-european-lawmakers-to-become-ecb-president",
+     "why": "Euroopan keskuspankin tuleva pääjohtajavalinta on eurooppalaiselle yritysjohtajalle merkittävin makrotalouden instituutioratkaisu tämän päivän aineistossa.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Meta hakee tekoälylleen luottamusta omalla fyysisellä laitteella",
+     "item_title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+     "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+     "why": "Tapaus osoittaa, kuinka teollinen muotoilu nousee tekoälyalustojen keskeiseksi kilpailutekijäksi luottamuksen ja käyttöönoton pullonkaulojen purkamisessa.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "New York Times ostaa elokuvayhteisö Letterboxdin",
+     "item_title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+     "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+     "why": "Yrityskauppa kuvaa selkeästi laatumedian pääomastrategiaa, jossa puolustushaudaksi ostetaan ihmisten muodostamia makuyhteisöjä.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Kaksi MLB-syöttäjää tuomittiin yksittäisten syöttöjen vedonlyöntivilpistä",
+     "item_title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
+     "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
+     "why": "Tuomio tuo esiin mikrovedonlyönnin luoman uuden kannustinvääristymän, jota perinteinen ottelutuloksiin keskittyvä valvonta ei helposti havaitse.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 3,
+     "elsewhere": 0
+    },
+    "critique": "Painotusta kannattaa siirtää Pohjois-Amerikan suuryhtiöistä ja urheilusta kohti Eurooppaa ja kotimaata monipuolisemman maantieteellisen kattavuuden saavuttamiseksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
