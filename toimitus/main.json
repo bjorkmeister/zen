@@ -2759,6 +2759,122 @@
     "critique": "Painotusta kannattaa siirtää Pohjois-Amerikan suuryhtiöistä ja urheilusta kohti Eurooppaa ja kotimaata monipuolisemman maantieteellisen kattavuuden saavuttamiseksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 34,
+   "slot": "2026-12-09T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-09T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 102,
+   "tokens": {
+    "in": 9388,
+    "out": 1664,
+    "thinking": 7656
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 4,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 9,
+    "talous/The Economist": 2,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Tekoälykeskusten muistipiirinälkä nostaa autojen hintoja",
+     "item_title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "why": "Valittu, koska muistipiiripulan leviäminen autoteollisuuteen paljastaa tekoälyrakentamisen konkreettisen ulkoisvaikutuksen perinteisille toimitusketjuille.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Samsung ostaa datakeskusten jäähdytysyhtiön ennätyssummalla",
+     "item_title": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
+     "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+     "why": "Etelä-Korean historian suurin yritysosto osoittaa pääoman liikkumisen datakeskusten fyysisiin pullonkauloihin selkeämmin kuin keskuspankkien ennakoidut korkopäätökset.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Soulin arkkitehtuuribiennaali nostaa tekoälykokeilut kaupunkisuunnittelun keskiöön",
+     "item_title": "Carlo Ratti on how the 6th Seoul Biennale will platform AI architectural experimentation",
+     "url": "https://www.wallpaper.com/architecture/architecture-events/carlo-ratti-6th-seoul-biennale-announcement",
+     "why": "Suuren kansainvälisen arkkitehtuuri-instituution ohjelmalinjaus on rakenteellisesti painavampi uutinen kuin yksittäiset tuotejulkistukset tai näyttelykatsaukset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannia kieltämässä sosiaalisen median alle 16-vuotiailta",
+     "item_title": "UK supersizes social media ban for under-16s – The Latest",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/08/uk-supersizes-social-media-ban-for-under-16s-the-latest",
+     "why": "Britannian laaja lainsäädäntöhanke muuttaa suoraan globaalien alustayhtiöiden toimintaehtoja ja nuorten mediakäyttöä Euroopassa.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "McLaren hakee muutosta miljoonia maksaneeseen rangaistukseen",
+     "item_title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+     "why": "Tapaus tuo konkreettisesti esiin huippu-urheilun tulonjaon ja kilpailutuomaroinnin välisen taloudellisen jännitteen.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Painotusta kannattaa siirtää hieman enemmän kotimaahan tai lähialueille, sillä yksikään uutisnostoista ei koske suoraan Suomea tai Pohjoismaita.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

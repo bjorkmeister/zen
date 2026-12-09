@@ -3605,6 +3605,168 @@
     "critique": "Vältä toistamasta talvisen pimeyden ja joulukiireen kaltaisia kausikliseitä sekä uutisnostoissa että esseistisissä kehysteksteissä.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 28,
+   "slot": "2026-12-09T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-09T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 26,
+   "tokens": {
+    "in": 16518,
+    "out": 2218,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 5,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 3,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 6,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 6,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 4,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Richard Burbridgen muotokuvat heijastetaan suurina New Yorkissa",
+     "item_title": "A Portrait of New York by Richard Burbridge and Franziska Bachofen-Echt",
+     "url": "https://www.anothermag.com/art-photography/17682/richard-burbridge-and-franziska-bachofen-frontal",
+     "why": "Valitsin tämän, koska tunnetun muotikuvaajan taiteellinen projekti sisältää vahvan visuaalisen idean, kun taas muut tarjolla olleet jutut olivat pääosin ostoslistoja tai punaisen maton uutisia.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Poskipunan sijoittaminen keskelle poskea tasapainottaa kasvoja",
+     "item_title": "“Eastern Blush Placement” Is the Key to Looking More Balanced",
+     "url": "https://www.vogue.com/article/eastern-blush-placement",
+     "why": "Konkreettinen ja ajaton tekniikkahuomio, joka perustuu mittasuhteisiin ja käsityöhön ostamisen tai julkkistrendien sijaan.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Design Milk",
+     "source": "Design Milk",
+     "title": "Boccin uusi valaisin häivyttää lasin ja peilin rajan",
+     "item_title": "Bocci’s 14 Mirror Lights Blur the Line Between Glass and Mirror",
+     "url": "https://design-milk.com/bocci-14-mirror-lighting/",
+     "why": "Käsityön, lasimateriaalin ja valon vuorovaikutus sopii täydellisesti pimeään joulukuuhun ja lukijan estetiikkaan.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Monocle nostaa Korkeavuorenkadun Helsingin kivijalkojen keskukseksi",
+     "item_title": "The definitive Helsinki address book for the discerning gifter",
+     "url": "https://monocle.com/fashion/retail/helsinki-christmas-shopping-guide-2/",
+     "why": "Paikallinen Helsinki-aihe, joka juhlistaa kivijalkakulttuuria ja laatua ilman alennusmyyntien tyrkyttämistä.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Tutkimus tarkastelee valveunien ja mielen harhailun luonnetta",
+     "item_title": "Your daydreams are stranger than you think",
+     "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+     "why": "Syvällinen ja tutkimukseen nojaava näkökulma mieleen ja lepoon ilman terveyspelottelua tai kevyttä hyvinvointipuhetta.",
+     "considered": 2,
+     "available": 14
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Yrjönkadun uimahallin uusi ravintola sai kriitikolta varauksellisen arvion",
+     "item_title": "Pikatesti | Yrjönkadun uima­hallin uudessa ravintolassa hinnat ovat nousseet, laatu ei",
+     "url": "https://www.hs.fi/ruoka/art-2000012431344.html",
+     "why": "Kiinnostava ja arkkitehtonisesti merkittävä helsinkiläinen kohde; rehellinen kritiikki palvelee lukijaa paremmin kuin presidentin banaanipannukakut.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Kom-teatteri jää pysyvästi Hakaniemeen ja laajentaa tilojaan",
+     "item_title": "Teatteri | Kom-teatteri jää pysyvästi Hakaniemeen",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012464437.html",
+     "why": "Merkittävä paikallinen kulttuuri- ja kaupunkitilauutinen Helsingistä.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Helsingin Kaupunginteatteri",
+     "title": "Kenneth Kvarnströmin nykytanssiteos Kaupunginteatterissa torstaina",
+     "item_title": "No-No",
+     "url": "https://www.lippu.fi/artist/helsingin-kaupunginteatteri/no-no-4142322/?affiliate=ADV&language=fi",
+     "why": "Korkeatasoinen nykytanssiteos nimekkäältä koreografilta sopii lukijan tyylitajuun huomattavasti paremmin kuin joululaulajaiset tai lastentapahtumat.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": -1,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "keskelle viikkoa"
+    ],
+    "regions": {
+     "finland": 4,
+     "europe": 0,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Tapahtumat-kohdan päivämäärä kannattaa tarkistaa ja synkronoida huolellisesti viikonpäivän kanssa, jotta lukijalle ei jää epäselvyyttä esityksen todellisesta ajankohdasta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
