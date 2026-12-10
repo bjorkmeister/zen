@@ -3767,6 +3767,167 @@
     "critique": "Tapahtumat-kohdan päivämäärä kannattaa tarkistaa ja synkronoida huolellisesti viikonpäivän kanssa, jotta lukijalle ei jää epäselvyyttä esityksen todellisesta ajankohdasta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 29,
+   "slot": "2026-12-10T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-10T06:20",
+   "model": "gemini-4-carbon",
+   "seconds": 118,
+   "tokens": {
+    "in": 17132,
+    "out": 1937,
+    "thinking": 8854
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 7,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 3,
+    "hyvinvointi/The New York Times": 10,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 6,
+    "lifestyle/The Guardian": 8,
+    "ravintolat/Eater": 6,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 34,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Kaulakorut palaavat korurasian pääosaan",
+     "item_title": "Jess Cartner-Morley on fashion: necklaces are back – and things are getting messy",
+     "url": "https://www.theguardian.com/fashion/2026/dec/09/jess-cartner-morley-on-fashion-necklaces-are-back-and-things-are-getting-messy",
+     "why": "Konkreettinen havainto asustamisen painopisteen muutoksesta ilman ostokehotuksia tai punaisen maton juoruja.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Hiustrendeissä korostuu ensi vuonna viimeistelemätön liike",
+     "item_title": "2027’s Biggest Hair Trends Are Perfectly Imperfect — See Photos",
+     "url": "https://www.allure.com/story/hair-trends-2027-haircut-color",
+     "why": "Tarkka kuvaus leikkausten, sävyjen ja tekstuurin muutoksesta kohti luonnollisempaa ilmettä.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Jasper Morrison ripusti käsisahat pienoismalligalleriaan",
+     "item_title": "Spazio Leone replicates Venetian gallery in London for exhibition of saws",
+     "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
+     "why": "Jasper Morrisonin näyttely kiteyttää arkisen esinemuotoilun ja käsityön hiljaisen estetiikan.",
+     "considered": 3,
+     "available": 27
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Joulukuun chutney syntyy kaapin valmiista aineksista",
+     "item_title": "Tom Hunt’s recipe for zero-waste Christmas cupboard chutney | Waste not",
+     "url": "https://www.theguardian.com/food/2026/dec/09/christmas-cupboard-chutney-zero-waste-cooking",
+     "why": "Käytännöllinen ja kestävä kotikeittiön menetelmä, joka sopii joulukuuhun ilman kulutuspainetta.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Vanha kiinalainen vertaus tarkastelee sanattoman hoivan taitoa",
+     "item_title": "What an ancient Chinese parable tells us about caring well",
+     "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+     "why": "Syvällinen ja rauhallinen essee vuorovaikutuksesta ja huolenpidosta terveyspelottelun sijaan.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Vogue Scandinavia nostaa esiin suomalaisen hapankorpun",
+     "item_title": "Ruoka | Hapankorppua hehkutetaan muotilehti Voguessa: ”Suomalainen ruokakulttuuri on aliarvostettua”",
+     "url": "https://www.hs.fi/ruoka/art-2000012465979.html",
+     "why": "Yhdistää pohjoismaisen tyylijulkaisun katseen ja suomalaisen ruokaperinteen arjen.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Phoebe Bridgers myi kiertueensa loppuun ilman julkisuutta",
+     "item_title": "Musiikki | Phoebe Bridgers vetäytyi julkisuudesta, ja suosio vain kasvoi",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012383025.html",
+     "why": "Ajankohtainen kulttuuri-ilmiö hiljaisuuden ja keskittyneen livekokemuksen vetovoimasta.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Caisa",
+     "title": "Nykytanssiteos Traces of Your Skin kantaesitetään Caisassa",
+     "item_title": "Amanda & Lydia: Traces of Your Skin | Ensi-ilta",
+     "url": "http://www.caisa.fi/fi/tapahtumat/event/FBBC6804A0D3FE560FC2AE26EB4C27F8/Amanda_Lydia_Traces_of_Your_Skin_Ensi-ilta",
+     "why": "Kantaesityksensä saava intiimi ja kehollinen nykytanssiteos erottuu joulukonserttien joukosta.",
+     "considered": 3,
+     "available": 34
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Tarkista viikonpäivien ja päivämäärien täsmäävyys tapahtumatiedoissa kalenterivirheiden välttämiseksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

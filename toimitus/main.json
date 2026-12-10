@@ -2875,6 +2875,122 @@
     "critique": "Painotusta kannattaa siirtää hieman enemmän kotimaahan tai lähialueille, sillä yksikään uutisnostoista ei koske suoraan Suomea tai Pohjoismaita.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 35,
+   "slot": "2026-12-10T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-10T06:18",
+   "model": "gemini-4-carbon",
+   "seconds": 99,
+   "tokens": {
+    "in": 9507,
+    "out": 1713,
+    "thinking": 8587
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 8,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 2,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 9
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Yhdysvaltain korkein oikeus laajensi videopalvelujen yksityisyydensuojaa",
+     "item_title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+     "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+     "why": "Yksimielinen ennakkopäätös muuttaa pysyvästi digitaalisten alustojen tietosuojavastuuta toisin kuin keskeneräiset oikeuskanteet tai yksittäiset tuotepäivitykset.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Fed nosti ohjauskorkoa ja ennakoi uusia korotuksia",
+     "item_title": "Fed Raises Benchmark Rate 25 Basis Points, Predicts Another 50 in 2027",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027",
+     "why": "Ohjauskoron nosto ja keskuspankin riippumattomuuden pitäminen määrittävät pääoman hinnan kaikilla toimialoilla.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Massiivipuinen ulkoranko kantaa maanjäristyskuorman Vancouverissa",
+     "item_title": "Dialog wraps Vancouver building in mass-timber exoskeleton",
+     "url": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton/",
+     "why": "Rakenteellinen puuarkkitehtuuri seismisellä alueella kertoo rakennusmateriaalien murroksesta enemmän kuin yksittäiset kuluttajatuotteet tai näyttelyt.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannia kielsi tekoälytyökaluja markkinoineet vaikuttajamainokset TikTokissa",
+     "item_title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+     "why": "Valvojan kieltopäätös on konkreettinen ennakkotapaus tekoälytuotteiden markkinointisääntelystä, kun taas Nieman Labin vuosiarviot ovat ennusteita ja BBC-uudistus on jo käsitelty.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "ATP leikkaa nelinpelin osuutta tenniksen palkintorahoista",
+     "item_title": "ATP Tour to reduce doubles prize money from 2028",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo?at_medium=RSS&at_campaign=rss",
+     "why": "Palkintorahojen pysyvä uudelleenjako muuttaa koko lajin ansaintarakennetta toisin kuin yksittäiset ottelutulokset tai pelikiellot.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Seuraavaan numeroon kannattaa valita mukaan myös kotimaisia tai pohjoismaisia uutisaiheita, jotta painopiste ei siirtyisi liikaa Pohjois-Amerikan suuriin uutisiin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
