@@ -2991,6 +2991,122 @@
     "critique": "Seuraavaan numeroon kannattaa valita mukaan myös kotimaisia tai pohjoismaisia uutisaiheita, jotta painopiste ei siirtyisi liikaa Pohjois-Amerikan suuriin uutisiin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 36,
+   "slot": "2026-12-11T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-11T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 112,
+   "tokens": {
+    "in": 9431,
+    "out": 1690,
+    "thinking": 8531
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 4,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 3,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Polymarket haastoi Utahin vedonlyöntikiellon sananvapauskysymyksenä",
+     "item_title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+     "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+     "why": "Ennustemarkkinoiden yritys siirtyä rahapelisääntelyn piiristä perustuslaillisen sananvapauden suojaan on merkittävä ennakkotapaus alustatalouden ja lainsäädännön rajoille.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Nvidia väläyttää sirujen vuokraamista salakuljetuksen estämiseksi",
+     "item_title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+     "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+     "why": "Johtavan siruyhtiön valmius muuttaa ansaintamalliaan vientivalvonnan vuoksi osoittaa, kuinka turvallisuuspolitiikka muokkaa suoraan teknologia-alan sopimusrakenteita.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Siirrettävät puutalot vetäytyvät murenevan rantaviivan tieltä",
+     "item_title": "Studio Bark designs moveable timber homes that retreat with the coast",
+     "url": "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses/",
+     "why": "Hallittuun vetäytymiseen perustuva siirrettävä arkkitehtuuri merkitsee rakenteellisempaa suunnanmuutosta kuin yksittäiset museoiden avajaiset tai tornitalohankkeet.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/Nieman Lab",
+     "source": "Nieman Lab",
+     "title": "Valtaosa maksumuureista myy yhä pelkkää pääsyä sisältöön",
+     "item_title": "Subscriptions stop being about access",
+     "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+     "why": "Laajaan maksumuuriaineistoon pohjaava havainto paljastaa media-alan tilausmallin rakenteellisen haavoittuvuuden, kun taas BBC:n rahoituskiistaa on käsitelty jo aiemmassa numerossa.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "NHL-laajennuspaikan hinta voi nousta 3,5 miljardiin dollariin",
+     "item_title": "NHL expansion fee could be $3.5 billion, not including arena, but no decisions made: Bettman",
+     "url": "https://www.nytimes.com/athletic/7853839/2026/12/10/gary-bettman-nhl-expansion/",
+     "why": "Liittymismaksun paisuminen 3,5 miljardiin dollariin kuvaa huippu-urheilun pääomittumista ja suljettujen sarjojen monopoliasemaa paremmin kuin yksittäiset pelaajakaupat.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 3,
+     "elsewhere": 0
+    },
+    "critique": "Synteesikappaleessa voisi Nvidian ja arkkitehtuurikohteen lisäksi kytkeä rohkeammin mukaan myös mediaselvityksen ja urheiluliigan kaltaiset aineettoman pääoman esimerkit saman omistajuuden murroksen havainnollistamiseksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

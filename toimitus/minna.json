@@ -3928,6 +3928,169 @@
     "critique": "Tarkista viikonpäivien ja päivämäärien täsmäävyys tapahtumatiedoissa kalenterivirheiden välttämiseksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 30,
+   "slot": "2026-12-11T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-11T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 26,
+   "tokens": {
+    "in": 17380,
+    "out": 2259,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 6,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 10,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 8,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 3,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 4,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Anne Carson haki Nobelinsa frakissa ja punaisissa bootsissa",
+     "item_title": "Anne Carson Accepted Her Nobel Prize in White Tie, Tails, and Red Cowboy Boots",
+     "url": "https://www.vogue.com/article/anne-carson-accepted-her-nobel-prize-in-white-tie-and-tails-2026-12-10",
+     "why": "Carsonin räätälöity frakki ja saappaat kertovat vahvasta omasta tyylistä ja käsityöstä ilman kaupallisuutta tai punaisen maton pintakiiltoa.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Kirkkaat ja puhtaat sävyt palaavat kynsilakkoihin",
+     "item_title": "The Top Nail Color Trends of 2027 Are Brighter Than Ever — See Photos",
+     "url": "https://www.allure.com/story/nail-color-trends-2027",
+     "why": "Selkeä väri- ja tekstuurihavainto tulevasta tyylisuunnasta ilman ostokehotuksia tai tuotelistoja.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Lehtikuusinen pientalo asettuu ympärille kuin takki",
+     "item_title": "PUP Architects designs Devon cabin to feel like \"a well-made coat\"",
+     "url": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin/",
+     "why": "Kaunis, materiaalilähtöinen arkkitehtuuri-idea, joka yhdistää puukäsityön ja pukeutumisen metaforan.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Tate Britainin näyttely piirtää muotokuvan painetusta lehdestä",
+     "item_title": "At first glance, Tate Britain’s 1990s exhibition appears paper thin. Look again and you’ll uncover an elegy to print",
+     "url": "https://monocle.com/culture/tate-britain-1990s-art-and-fashion/",
+     "why": "Kiinnostava kulttuurinen ja esteettinen kulma muotilehtien ja painetun paperin historiaan.",
+     "considered": 3,
+     "available": 27
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Voimaharjoittelu lisää kehon liikkuvuutta tutkimusten mukaan",
+     "item_title": "Want to Get More Flexible? Try Weight Lifting.",
+     "url": "https://www.nytimes.com/2026/12/10/well/move/strength-training-improves-flexibility.html",
+     "why": "Tutkimukseen perustuva, arjessa hyödyllinen ja kehosuhteeltaan terve hyvinvointiuutinen.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Klassikkoravintola Ilveksen risotto pitää tasonsa Kampissa",
+     "item_title": "Ravintola-arvio | Rokkareiden kantapaikassa huippuluokan risotto häviää lautaselta alta aikayksikön",
+     "url": "https://www.hs.fi/ruoka/art-2000012344473.html",
+     "why": "Paikallinen helsinkiläinen ravintola-arvio menee aina ulkomaisten uutisten edelle, ja tieto hyvästä risotosta on lukijalle aidosti käyttökelpoinen.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Roope Itälinna maalaa yöelämän kankaiden kiillon",
+     "item_title": "Näyttelyarvio | Roope Itälinnan maalaukset paikoilleen jäätyneistä reivaajista ovat kuin digipokkarin otoksia",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012449782.html",
+     "why": "Kotimainen kuvataidearvio, jossa materiaalien ja tekstiilien kuvaus kohtaa lukijan estetiikan tajun.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Musiikkitalo",
+     "title": "Radion sinfoniaorkesteri ja Béla Bartók Musiikkitalossa",
+     "item_title": "RSO & Marc Albrecht & Marianna Bednarska",
+     "url": "https://yle.fi/aihe/a/20-10009404",
+     "why": "Korkeatasoinen klassisen musiikin konsertti Helsingin ytimessä sopii lukijan makuun parhaiten; Caisan tanssiteos on jo mainittu aiemmassa numerossa.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 1,
+    "scope": -1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "ohikiitävästä hetkestä"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 0
+    },
+    "critique": "Varmista, ettei johdantotekstissä viitata signaaleihin, joita ei itse uutisosiossa käsitellä (kuten Metropolitan-museon näyttely tai korjattavat huonekalut).",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
