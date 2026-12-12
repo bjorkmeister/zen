@@ -3107,6 +3107,121 @@
     "critique": "Synteesikappaleessa voisi Nvidian ja arkkitehtuurikohteen lisäksi kytkeä rohkeammin mukaan myös mediaselvityksen ja urheiluliigan kaltaiset aineettoman pääoman esimerkit saman omistajuuden murroksen havainnollistamiseksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 37,
+   "slot": "2026-12-12T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-12T05:49",
+   "model": "gemini-4-carbon",
+   "seconds": 122,
+   "tokens": {
+    "in": 9299,
+    "out": 1776,
+    "thinking": 9487
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 8,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 7,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Broadcom sulkee VMwaren tukiohjeet asiakastunnistuksen taakse",
+     "item_title": "VMware now requires “entitlement-verified logins” to access support articles",
+     "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+     "why": "Tukitiedon sulkeminen sopimusmuurin taakse kuvaa yritysohjelmistojen ansaintamallin kiristymistä paremmin kuin yksittäiset mallijulkistukset tai asiakassovellusten päivitykset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Bessentin markkinainterventioiden teho hiipuu sijoittajien paineessa",
+     "item_title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+     "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+     "why": "Valtionlaina- ja valuuttamarkkinoiden kääntyminen interventioita vastaan kertoo makrotalouden liikkumatilasta syvemmin kuin lyhytaikainen budjettisopu tai yksittäiset keskuspankkiirien kommentit.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Guggenheim Abu Dhabi avautuu kahden vuosikymmenen jälkeen",
+     "item_title": "Guggenheim Abu Dhabi launches, nodding to wind towers in a swirl of Frank Gehry shapes",
+     "url": "https://www.wallpaper.com/architecture/guggenheim-abu-dhabi-opens-uae",
+     "why": "Kaksikymmentä vuotta valmistellun museohankkeen avautuminen on rakenteellisesti merkittävämpi kulttuuripoliittinen virstanpylväs kuin näyttelyt, palkinnot tai vahvistamattomat arkkitehtivaihdokset.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Netflix ostaa jalkapallon MM-kisojen yksinoikeudet Yhdysvalloissa",
+     "item_title": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+     "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+     "why": "MM-jalkapallon siirtyminen perinteiseltä televisiokanavalta yksinoikeudella suoratoistojätille muuttaa mediamarkkinan voimasuhteita konkreettisemmin kuin vuodenvaihteen ennustekirjoitukset, ja BBC-rahoitusta käsiteltiin jo aiemmassa numerossa.",
+     "considered": 3,
+     "available": 27
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Valvoja tutkii Manchester Cityn tilintarkastajan toiminnan",
+     "item_title": "Man City auditor investigated by finance regulator",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+     "why": "Viranomaistutkinnan kohdistuminen tilintarkastajaan vie ammattiurheilun sääntelyn instituutioiden ja portinvartijoiden tasolle ohi yksittäisten ottelutulosten.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Kokonaisuus painottuu voimakkaasti Pohjois-Amerikkaan ja suuryritysten markkinatoimiin, joten seuraavaan numeroon kannattaa tuoda enemmän eurooppalaisia tai pohjoismaisia näkökulmia.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

@@ -4091,6 +4091,167 @@
     "critique": "Varmista, ettei johdantotekstissä viitata signaaleihin, joita ei itse uutisosiossa käsitellä (kuten Metropolitan-museon näyttely tai korjattavat huonekalut).",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 31,
+   "slot": "2026-12-12T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-12T05:49",
+   "model": "gemini-4-carbon",
+   "seconds": 23,
+   "tokens": {
+    "in": 17298,
+    "out": 2239,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 10,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 4,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 7,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 3,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 5,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Cartierin Tortue-kellon kaareva muoto kantaa historiaansa",
+     "item_title": "AnOther Loves: A Watch With a Past",
+     "url": "https://www.anothermag.com/fashion-beauty/17683/another-loves-cartier-tortue-audrey-pleydell-bouverie-christmas-gift",
+     "why": "Esineen muotoiluun, mittasuhteisiin ja historiaan keskittyvä juttu ilman ostolistoja tai punaisen maton kohinaa.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Estrogeenin vaihtelut heijastuvat psoriasiksen oireisiin",
+     "item_title": "How Hormones Can Affect Psoriasis",
+     "url": "https://www.allure.com/story/how-hormones-impact-psoriasis",
+     "why": "Asiantuntijatietoon perustuva, ihoa fysiologisena kokonaisuutena tarkasteleva aihe kauneusosaston lahja- ja tuotelistausten keskellä.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Lontoon V&A tutkii luonnonvaraisia väriaineita",
+     "item_title": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
+     "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+     "why": "Kiinnostava materiaali- ja väritutkimuksen näkökulma; vaihtoehtoina olivat myös Louis Poulsenin Radiohuset-valaisin ja Hella Jongeriuksen aurinkotekstiilit.",
+     "considered": 3,
+     "available": 30
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Kööpenhaminan uudet uimalat ja luonnontieteellinen museo",
+     "item_title": "Copenhagen’s new Natural History Museum and swimming complexes make a strong case for public projects",
+     "url": "https://monocle.com/affairs/urbanism/copenhagen-natural-history-museum-swimming/",
+     "why": "Pohjoismainen julkisen arkkitehtuurin ja kaupunkielämän uutinen, joka koskettaa tapaa elää ja liikkua kaupungissa.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Katkonainen yöuni on kulkenut ihmisen mukana vuosituhansia",
+     "item_title": "Struggling to catch eight hours’ sleep? Twas ever thus, says new work of history",
+     "url": "https://www.theguardian.com/world/2026/dec/10/sleep-major-new-history",
+     "why": "Tutkimukseen pohjaava kulttuurihistoriallinen näkökulma lepoon, joka rauhoittaa nykyistä suorituskeskeistä unikeskustelua.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Suolakurkku tuo lehtitaikinaan happaman vastapainon",
+     "item_title": "Jouluherkut | Testasimme suositun suolakurkku­täytteen joulu­tortuille ja ihastuimme",
+     "url": "https://www.hs.fi/ruoka/art-2000012450464.html",
+     "why": "Kotimainen, arjessa kokeiltava ruokahavainto; viinitesti sivuutettiin, jotta aihe ei toistaisi äskettäistä vuoden parhaiden viinien nostoa.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Emmanuel Ceyssonin harppu soi Helsingissä vailla raskautta",
+     "item_title": "Konserttiarvio | Antti Holman ”Ranskanperuna” hurmasi yleisön ja omisti kappaleen rakkaalleen",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012468380.html",
+     "why": "Paikallinen klassisen musiikin konserttiarvio, jossa korostuu soittimen harvinaisuus ja taiteellinen taso.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "MUU Helsinki Nykytaidekeskus",
+     "title": "Opastettu galleriakierros neljässä helsinkiläisgalleriassa sunnuntaina",
+     "item_title": "Helsinki Art Walk",
+     "url": "https://www.facebook.com/helsinkiartwalk/",
+     "why": "Nykytaiteen galleriakierros sopii lukijan makuun parhaiten, ja Caisan tanssiteos on jo mainittu aiemmassa numerossa.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": -1,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 3,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 0
+    },
+    "critique": "Kokoavan johdantotekstin viittaus Radiohusetin arkkitehtuurista johdettuun tuoksuun jää irralliseksi, sillä kyseistä havaintoa ei käsitellä lainkaan varsinaisissa uutisnostoissa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
