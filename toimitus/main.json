@@ -3222,6 +3222,121 @@
     "critique": "Kokonaisuus painottuu voimakkaasti Pohjois-Amerikkaan ja suuryritysten markkinatoimiin, joten seuraavaan numeroon kannattaa tuoda enemmän eurooppalaisia tai pohjoismaisia näkökulmia.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 38,
+   "slot": "2026-12-13T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-13T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 129,
+   "tokens": {
+    "in": 8094,
+    "out": 1733,
+    "thinking": 11939
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 6,
+    "design/Wallpaper*": 9,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 5,
+    "media/The New Yorker": 6,
+    "talous/Bloomberg": 4,
+    "talous/Financial Times": 9,
+    "tekniikka/Ars Technica": 9,
+    "tekniikka/Hacker News": 7
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Discord korvaa Electron-sovelluksensa Rust-pohjaisella ohjelmalla",
+     "item_title": "Discord is ditching Electron for a new Rust-based client",
+     "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+     "why": "Discord Phoenix edustaa varsinaista ohjelmistoarkkitehtuurin suunnanmuutosta, kun taas osaston muut vahvat uutiset painottuivat Yhdysvaltain terveys- ja mediaviranomaisten päätöksiin.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Kanada ja Intia purkavat valtaosan keskinäisistä tulleistaan",
+     "item_title": "Canada and India sign deal to cut or lower 95% of tariffs",
+     "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+     "why": "Laaja tullisopimus muuttaa kauppapolitiikan voimasuhteita pysyvämmin kuin yksittäiset suhdannekommentit, ja Yhdysvaltain keskuspankin koronnosto käsiteltiin jo aiemmassa numerossa.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Savi- ja hamppurakenne läpäisi Lontoon nykyiset rakennusmääräykset",
+     "item_title": "Neolithic longhouses inform CobBauge community hub by Studio Dera",
+     "url": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera/",
+     "why": "Luonnonmateriaalien saaminen modernien rakennusmääräysten piiriin on rakenteellisesti merkittävämpää kuin yksittäiset ravintola- ja asuntokohteet, ja Guggenheim Abu Dhabin avautuminen oli jo mukana aiemmin.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Meta kieltäytyy maksusopimuksista australialaisten uutismedioiden kanssa",
+     "item_title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+     "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
+     "why": "Metan irtautuminen Australian sopimusmallista paljastaa suoraan alustayhtiöiden ja valtioiden välisen voimasuhteen muutoksen, kun taas muut tekstit olivat pääosin vuodenvaihteen ennusteita tai Britannian sisäpolitiikkaa.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Beau Greaves otti avausvoittonsa dartsin avoimissa MM-kisoissa",
+     "item_title": "More glory for Greaves with dominant win over Wade",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+     "why": "Greavesin voitto avoimissa MM-kilpailuissa on rakenteellisesti kiinnostavampi ilmiö kuin tavanomaiset sarjakierrosten otteluanalyysit tai yksittäiset pelaajapalkinnot.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Urheilu-uutisen tulkintaa sukupuolirajat ylittävästä sarjamallista kannattaa varoa yleistämästä liian suoraan toimituksen omaksi teesiksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

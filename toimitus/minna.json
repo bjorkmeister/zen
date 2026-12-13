@@ -4252,6 +4252,169 @@
     "critique": "Kokoavan johdantotekstin viittaus Radiohusetin arkkitehtuurista johdettuun tuoksuun jää irralliseksi, sillä kyseistä havaintoa ei käsitellä lainkaan varsinaisissa uutisnostoissa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 32,
+   "slot": "2026-12-13T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-13T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 150,
+   "tokens": {
+    "in": 16073,
+    "out": 2156,
+    "thinking": 13891
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 7,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 1,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 5,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 4,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 2,
+    "tyyli/The Guardian": 4,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Chilen muotimuseo hankki prinsessa Dianan mustan silkkipuvun",
+     "item_title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+     "why": "Museokauppa tuo pukeutumishistorian ja vaatekappaleen rakenteen esiin arkistoitavana kulttuuriperintönä toisin kuin julkkisseurantaan painottuvat punaisen maton jutut.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Mokkainen suklaanruskea syrjäyttää kultaisen vaalean hiusväreissä",
+     "item_title": "Goodbye, Blonde! How Bella Hadid Went Chocolate Suede Brunette",
+     "url": "https://www.vogue.com/article/bella-hadid-chocolate-suede-brunette",
+     "why": "Värisuunnittelijan nimeämä mokkainen ruskea kuvaa todellista sävy- ja pintatuntuman muutosta talvikaudella ilman ostolistoja tai tuote-esittelyjä.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Design Milk",
+     "source": "Design Milk",
+     "title": "Louis Poulsen tulkitsi Kööpenhaminan Radiohusetin tuoksuksi ja valoksi",
+     "item_title": "Louis Poulsen and Elsewhere Translate Copenhagen’s Radiohuset Into Scent",
+     "url": "https://design-milk.com/louis-poulsen-elsewhere-lighting-fragrance/",
+     "why": "Pohjoismainen yhteistyö yhdistää esine- ja tilasuunnittelun aistittavaan arkkitehtuuriin tavalla, joka koskettaa suoraan talvista kotia.",
+     "considered": 3,
+     "available": 27
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Monocle perää arkkitehdeilta ja galleristeilta selkeää yleiskieltä",
+     "item_title": "Want people to better understand your lofty ambitions? Use grounded language",
+     "url": "https://monocle.com/the-weekend-opener/want-people-to-better-understand-your-lofty-ambitions-use-grounded-language/",
+     "why": "Kielen ja ajattelun selkeyttä käsittelevä puheenvuoro erottuu edukseen joulumyyntien, lahjalistojen ja matkatarjousten joukosta.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Uudet kardiologiset suositukset kumoavat alkoholin sydänhyödyt",
+     "item_title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+     "url": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html",
+     "why": "Tutkimus- ja hoitosuosituksiin nojaava uutinen tarjoaa luotettavaa ja käytännöllistä tietoa ilman terveyspelottelua.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Muutaman raaka-aineen sitruunasiika keventää joulupöydän alkuruokia",
+     "item_title": "Alkuruoat | Tämä muutaman aineksen sitruuna­siika voi olla joulu­pöydän herkullisin ruoka",
+     "url": "https://www.hs.fi/ruoka/art-2000012462157.html",
+     "why": "Paikallinen ja raaka-ainelähtöinen kalaohje palvelee joulukuun ruoanlaittoa paremmin kuin ulkomaiset supermarketvertailut tai viinitestin ostossuositus.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Erol Mintaş perusti apurahalla elokuva-akatemian ja suuntaa maailmalle",
+     "item_title": "Elokuvat | Kurdialueella syntynyt ohjaaja sai Koneen säätiöltä jättipotin ja kertoo nyt, miten rahat käytettiin",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012287545.html",
+     "why": "Kotimaisen elokuvakentän rakentamista ja uutta teosta koskeva uutinen on painavampi kuin tekijänoikeuskiistat tai viihdemaailman kohut.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Talvipuutarha",
+     "title": "Kamarikuoron joulukonsertti Talvipuutarhan lasikaton alla tänään",
+     "item_title": "Helsingin yliopiston musiikkiseuran kamarikuoron joulukonsertti",
+     "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrdce6rzu",
+     "why": "Talvipuutarhan arkkitehtuuri ja kamarikuoromusiikki juuri iltapäivän hämärtyessä sopivat lukijan makuun ja sunnuntain rytmiin parhaiten.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "tilaa hengittää"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Karsi toistuvaa ja hieman keinotekoista teemallistamista, jossa kalan suolaaminen ja arkkitehtien kieli rinnastetaan toisiinsa sekä synteesissä että pääkirjoitusmaisessa päätöskappaleessa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
