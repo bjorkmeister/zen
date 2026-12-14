@@ -4415,6 +4415,166 @@
     "critique": "Karsi toistuvaa ja hieman keinotekoista teemallistamista, jossa kalan suolaaminen ja arkkitehtien kieli rinnastetaan toisiinsa sekä synteesissä että pääkirjoitusmaisessa päätöskappaleessa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 33,
+   "slot": "2026-12-14T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-14T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 23,
+   "tokens": {
+    "in": 15802,
+    "out": 2110,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 4,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 4,
+    "hyvinvointi/The New York Times": 6,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 1,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 2,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 37,
+    "tyyli/AnOther": 1,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Kahdeksankymmentäluvun sirot korukellot palaavat juhlapukeutumiseen",
+     "item_title": "An ’80s Princess Diana Is Our Cocktail Watch Muse This Party Season",
+     "url": "https://www.vogue.com/article/princess-diana-80s-cocktail-watch-trend-party-season",
+     "why": "Korukellojen paluu on tarkka muotoilu- ja pukeutumisilmiö, toisin kuin osion punaisen maton koosteet ja ostoslistat.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Tiilenpunainen syrjäyttää kirsikan ja burgundin kynsissä",
+     "item_title": "Skip Cherry or Burgundy, This Is the Perfect Holiday Red Nail Polish",
+     "url": "https://www.vogue.com/article/brickhouse-red-nails-trend",
+     "why": "Tarkka havainto sävyn muutoksesta on lukijalle kiinnostavampi kuin alennusmyyntilistat tai julkkismeikit.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Jalokivisuunnittelijat yhdistävät puun kultaan ja timantteihin",
+     "item_title": "Good wood: ebony, birch or jet are the perfect partner to gold and diamonds",
+     "url": "https://www.wallpaper.com/watches-jewellery/wood-jewellery-with-gold-and-gems",
+     "why": "Harvinainen materiaalipari korumuotoilussa osuu suoraan lukijan kiinnostukseen sekä tyyliin että muotoiluun.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Condé Nast Traveler",
+     "source": "Condé Nast Traveler",
+     "title": "Hermoston lepo ja oppineet keskustelut ohjaavat hyvinvointimatkailua",
+     "item_title": "The 8 Biggest Wellness Travel Trends of 2027",
+     "url": "https://www.cntraveler.com/story/the-8-biggest-wellness-travel-trends-of-2027",
+     "why": "Ilmiö kertoo todellisesta muutoksesta tavassa matkustaa ja levätä, toisin kuin osion lahjalistat ja hotellikoosteet.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Taiji ja kimmoisuusharjoittelu ylläpitävät kehon tasapainoa",
+     "item_title": "Falls can be fatal. Here is how to reduce your risks – however late you’ve left it",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/13/falls-can-be-fatal-here-is-how-to-reduce-your-risks-however-late-youve-left-it",
+     "why": "Tutkittuun tietoon perustuva, käytännöllinen katsaus kehon hallintaan on osion kestävin aihe.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Kirsikka nousi talven glögien suosikkimauksi",
+     "item_title": "Trendit | Kirsikka­glögit nousivat myynti­hiteiksi: maistoimme kolme eri juomaa",
+     "url": "https://www.hs.fi/ruoka/art-2000012454889.html",
+     "why": "Paikallinen, ajankohtainen makuhavainto toimii paremmin kuin ulkomaiset jälkiruokareseptit.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Suurkustantamo julkaisee laajan yleisteoksen Tove Janssonista",
+     "item_title": "Kirjallisuus | Suurkustantamolta laaja yleisteos Tove Janssonista: ”Vastaavaa kunniaa ei ole saanut kukaan Suomessa”",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012475154.html",
+     "why": "Merkittävä kotimainen kirjallisuusuutinen ja kulttuurinen tunnustus Janssonin kokonaistuotannolle.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Liszt-instituutti - Unkarin kulttuurikeskus",
+     "title": "Kahden viulun joulukonsertti Liszt-instituutissa tänä iltana",
+     "item_title": "Joulunajan konsertti kahdelle viululle",
+     "url": "https://culture.hu/fi/helsinki/tapahtumat/joulunajan-konsertti-kahdelle-viululle-mariko-matsumoton-ja-huba-hollokoin-kamarikonsertti",
+     "why": "Pienimuotoinen, korkeatasoinen kamarikonsertti Helsingin keskustassa sopii lukijan makuun ja maanantai-iltaan.",
+     "considered": 3,
+     "available": 37
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Otsikoiden rakenne toistaa edelleen hieman liikaa passiivista toteavaa muotoa, jota voisi varioida dynaamisemmilla näkökulmilla.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

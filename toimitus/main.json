@@ -3337,6 +3337,121 @@
     "critique": "Urheilu-uutisen tulkintaa sukupuolirajat ylittävästä sarjamallista kannattaa varoa yleistämästä liian suoraan toimituksen omaksi teesiksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 39,
+   "slot": "2026-12-14T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-14T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 99,
+   "tokens": {
+    "in": 6772,
+    "out": 1631,
+    "thinking": 9688
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 6,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 4,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 1,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Google Fi liittää Verizonin toiseksi 5G-verkokseen",
+     "item_title": "Google Fi adds Verizon as a second 5G network",
+     "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+     "why": "Ainoa tekniikka-aineiston uutinen, jossa toimijat ja rakenteellinen siirto verkkoinfrastruktuurissa ovat täsmällisesti todennettavissa ilman arvailua.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Siruvakuudellinen tekoälyvelka ylitti 200 miljardia dollaria",
+     "item_title": "Chip-backed AI debt deals surpass $200bn",
+     "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+     "why": "Siruvakuudellisen velan kasvu yli 200 miljardiin dollariin paljastaa tekoälyinvestointien rahoitusrakenteeseen syntyvän uuden taseriskin.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Plaud tuo jatkuvan tekoälyanalyysin puettaviin nappikuulokkeisiin",
+     "item_title": "Plaudits for the Plaud One? We give the company’s wearable AI earbuds a try",
+     "url": "https://www.wallpaper.com/tech/plaudits-for-the-plaud-one-we-give-the-companys-wearable-ai-earbuds-a-try",
+     "why": "Ohuessa muotoiluaineistossa puettavan tallennus- ja analyysilaitteen yleistyminen kertoo teollisen muotoilun ja yksityisyyden rajan siirtymisestä selvimmin.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannia torjuu suoratoistopalvelujen lisäveron BBC:n rahoittamiseksi",
+     "item_title": "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC",
+     "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+     "why": "Pääministerin linjaus määrittelee julkisen median ja globaalien suoratoistoalustojen välisen rahoitusrajan Britanniassa.",
+     "considered": 2,
+     "available": 6
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Manchester United jumittui Valioliigan putoamisviivan alapuolelle",
+     "item_title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+     "why": "Suurseuran jääminen putoamisvyöhykkeelle kauden puolivälin kynnyksellä on poikkeuksellinen rakenteellinen särö eurooppalaisen huippujalkapallon taloushierarkiassa.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 8,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Tarkista Britannian poliittiset roolit huolellisesti, sillä Andy Burnham ei ole Britannian pääministeri.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
