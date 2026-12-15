@@ -3452,6 +3452,123 @@
     "critique": "Tarkista Britannian poliittiset roolit huolellisesti, sillä Andy Burnham ei ole Britannian pääministeri.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 40,
+   "slot": "2026-12-15T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-15T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 129,
+   "tokens": {
+    "in": 8918,
+    "out": 1724,
+    "thinking": 10038
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 6,
+    "design/Wallpaper*": 9,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 9,
+    "media/The New Yorker": 5,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Käyttöoikeusvirheet viivästyttivät Microsoftin toipumista uudesta käyttökatkosta",
+     "item_title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+     "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+     "why": "Tapaus osoittaa konkreettisesti, miten hallintotyökalujen ja käyttöoikeuksien kitka heikentää kriittisen pilvi-infrastruktuurin palautumiskykyä johdon hälytystilasta huolimatta.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Kiinan teollisuustuotannon kasvu hiipuu viennin vetovoiman heiketessä",
+     "item_title": "China’s Slowdown Spreads Across Economy as Factory Output Cools",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite",
+     "why": "Kiinan teollisuustuotannon hidastuminen on koko maailmantalouden kysyntä- ja kauppavirtoihin vaikuttava makrotason käänne.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Turun musiikkitalo Fuuga valmistui kuparista ja kuusesta",
+     "item_title": "PES Architects uses a palette of copper and spruce for concert hall in Finland",
+     "url": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/",
+     "why": "Merkittävän kotimaisen julkisen kulttuurirakennuksen valmistuminen on design-aineiston ainoa pysyvää rakennettua ympäristöä muovaava uutinen vuosikatsausten ja tuotejulkistusten joukossa.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannia esti kahden miljardin punnan laajakaistafuusion",
+     "item_title": "Virgin owners’ £2bn plan for broadband rival to BT’s Openreach blocked",
+     "url": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+     "why": "Kilpailuviranomaisen väliintulo kahden miljardin punnan verkkokauppaan määrittää viestintäinfrastruktuurin omistusrakennetta ja investointikannustimia suoremmin kuin alan vuotuiset esseet.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Spectrum SportsNet keskeytti maksut Los Angeles Lakersille",
+     "item_title": "Lakers' lucrative TV deal in jeopardy as Spectrum SportsNet halts payments",
+     "url": "https://www.nytimes.com/athletic/7864201/2026/12/14/lakers-spectrum-sportsnet-media-rights-fees/",
+     "why": "Maksujen keskeytyminen NBA:n lippulaivaseuralle paljastaa ammattiurheilun rahoituspohjaa kannatelleen kaapelitelevisiomallin rakenteellisen haurauden.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "vaakalaudalle"
+    ],
+    "regions": {
+     "finland": 1,
+     "europe": 1,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Yhdistävän synteesikappaleen kytkös uutissignaaleihin voisi olla konkreettisempi pelkän abstraktin järjestelmäanalyysin sijaan.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
