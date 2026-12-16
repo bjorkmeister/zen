@@ -4735,6 +4735,170 @@
     "critique": "Tapahtuman päivämäärä kannattaa tarkistaa tarkasti suhteessa viikonpäivään tai julkaisuhetkeen, sillä 16. joulukuuta ei ole keskiviikko vuonna 2026.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 35,
+   "slot": "2026-12-16T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-16T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 26,
+   "tokens": {
+    "in": 16264,
+    "out": 2345,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 3,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 7,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 2,
+    "kauneus/Vogue": 10,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 5,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 4,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 35,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 1,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Newyorkilainen modisti palauttaa hatun tunnearvon pukeutumiseen",
+     "item_title": "How ‘Mrs. Dalloway’ Teaches Us the Power of Hats",
+     "url": "https://www.vogue.com/article/mrs-dalloway-virginia-woolf-hats",
+     "why": "Gigi Burrisin ajatus hatusta ja kirjallisesta viitteestä tuo pukeutumiseen käsityön ja muodon tarkkuutta ostoslistojen ja punaisen maton sijaan.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Juhlakampaukset vapautuvat tiukasta symmetriasta ja lakasta",
+     "item_title": "How Do You Updo? Holiday Hair Inspiration, See On Stylish Women Across New York City",
+     "url": "https://www.vogue.com/article/holiday-updos-2026",
+     "why": "Ainoa kauneusaihe, jossa on selkeä tyylillinen ajatus ja tekniikka ilman ikääntymispaineita, kauneusleikkauksia tai tuotelistoja.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Design Milk",
+     "source": "Design Milk",
+     "title": "Tokiolainen korttelikylpylä uudistui alkuperäisen mosaiikkinsa ympärille",
+     "item_title": "A 50-Year-Old Tokyo Bathhouse Finds New Life Around Its Original Mosaic",
+     "url": "https://design-milk.com/koganeyu-shinjuku/",
+     "why": "Hieno esimerkki japanilaisesta tilasuunnittelusta, kylpyläkulttuurista ja vanhan käsityön säilyttämisestä.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Muotitalojen yhteistyömallistot kaipaavat yllättävämpiä kumppaneita",
+     "item_title": "In a saturated market, collaborations are no longer novel by design – labels need to think outside the box",
+     "url": "https://monocle.com/fashion/brand-collaborations-think-outside-the-box/",
+     "why": "Ainoa aidosti tyyliä ja muotoilukulttuuria analysoiva aihe joukossa, joka muuten painottuu politiikkaan, lahjalistoihin ja tarjouskoodeihin.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Viikonlopun pitkät aamut eivät kuittaa arjen univelkaa",
+     "item_title": "Is it true that … you can bank sleep?",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/is-it-true-that-you-can-bank-sleep",
+     "why": "Tutkimukseen nojaava, arjessa hyödyllinen ja rauhallinen näkökulma lepoon ilman terveyspelottelua.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Hotelli Kämpin uusi viinibaari ja deli kompastuu hinnoitteluunsa",
+     "item_title": "Pikatesti | Hotelli Kämpin uuden kahvilan 34 euron salaatti on pettymys",
+     "url": "https://www.hs.fi/ruoka/art-2000012431682.html",
+     "why": "Ainoa paikallinen ravintolauutinen Helsingistä, ja rehellinen arvio palvelee lukijaa suoraan.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/The Guardian",
+     "source": "The Guardian",
+     "title": "Mike Leigh’n uusi elokuva tarkastelee ystävyyttä tarkalla katseella",
+     "item_title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
+     "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
+     "why": "Taiteellisesti painava elokuvauutinen; kotimainen Erol Mintaş oli jo käsitelty tuoreessa numerossa ja muut vaihtoehdot olivat kevyttä viihdettä.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Paavalinkirkko",
+     "title": "Philomelan joulukonsertti Paavalinkirkossa tänä iltana",
+     "item_title": "Philomelan joulu - Tähtiin kirjoitettu",
+     "url": "https://www.philomela.fi/joulu",
+     "why": "Korkeatasoinen kuorokonsertti arkkitehtonisesti hienossa Paavalinkirkossa; RSO oli jo äskettäin esillä ja Talvipuutarhan konsertti myös.",
+     "considered": 3,
+     "available": 35
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "kestää aikaa",
+     "pitävät pintansa"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Alkutekstissä mainitut rengasluetteloiden anonyymit piirtäjät tulisi joko poistaa tai avata varsinaisessa leipätekstissä, jotta johdanto ei lupaa aihetta jota ei käsitellä.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

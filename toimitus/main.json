@@ -3569,6 +3569,124 @@
     "critique": "Yhdistävän synteesikappaleen kytkös uutissignaaleihin voisi olla konkreettisempi pelkän abstraktin järjestelmäanalyysin sijaan.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 41,
+   "slot": "2026-12-16T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-16T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 86,
+   "tokens": {
+    "in": 9307,
+    "out": 1649,
+    "thinking": 6281
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 8,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Laitteistokysyntä kolminkertaistaa Wikipedian kustannukset ja haravointi kuormittaa palvelimia",
+     "item_title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+     "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+     "why": "Valitsin uutisen, koska se paljastaa tekoälybuumin kaksoisvaikutuksen avoimen tiedon perusinfrastruktuurin kustannuksiin ja kestävyyteen.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Oracle palauttaa 13,3 miljardia dollaria siruvientirajoitusten vuoksi",
+     "item_title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+     "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+     "why": "Ennakkomaksujen palauttaminen tässä mittakaavassa osoittaa konkreettisesti, kuinka vientisääntely purkaa jo sovittuja pääomasitoumuksia.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Eurosetelien ensimmäinen suuri uudistus nostaa instituutiorakennukset kuva-aiheiksi",
+     "item_title": "Institutional European buildings star in first major redesign of Euro banknotes",
+     "url": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+     "why": "Yhteisvaluutan ensimmäinen suuri ulkoasu-uudistus on harvinainen institutionaalisen muotoilun ja eurooppalaisen symbolivallan muutos.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Saksi-Anhalt käynnistää irtautumisen Saksan alueellisesta yleisradiosta",
+     "item_title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+     "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+     "why": "Osavaltion pyrkimys irtautua MDR:stä koettelee eurooppalaisen julkisen palvelun median sopimuspohjaista rahoitusrakennetta suoremmin kuin yksittäiset budjettileikkaukset.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Maahockey, golf ja ratsastus jäivät ilman suoraa olympiapaikkaa",
+     "item_title": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
+     "url": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss",
+     "why": "Perinteisten olympialajien putoaminen automaattisen kisapaikan ulkopuolelle muuttaa kansainvälisten lajiliittojen ja olympialiikkeen välistä valtasuhdetta.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "fyysisiä pullonkauloja"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Kokonaisuus hyötyisi yhdestä selkeämmin suoraan Suomeen tai Pohjoismaihin kytkeytyvästä uutisaiheesta pelkän sääjohdannon lisäksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
