@@ -3687,6 +3687,124 @@
     "critique": "Kokonaisuus hyötyisi yhdestä selkeämmin suoraan Suomeen tai Pohjoismaihin kytkeytyvästä uutisaiheesta pelkän sääjohdannon lisäksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 42,
+   "slot": "2026-12-17T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-17T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 66,
+   "tokens": {
+    "in": 9533,
+    "out": 1643,
+    "thinking": 5084
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 9,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 10,
+    "media/The New Yorker": 4,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 2,
+    "tekniikka/Ars Technica": 9,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Koulujen tekoälyhaun kiista maksoi Googlelle miljardi dollaria",
+     "item_title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "why": "Viranomaisen pakottama miljardiluokan suunnanmuutos koulujen tekoälyhaussa on rakenteellisesti painavampi kuin yksittäiset haavoittuvuudet tai vahvistamattomat sirupuheet.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "EU ja Intia allekirjoittivat kahdenvälisen kauppasopimuksen",
+     "item_title": "India, EU Sign Trade Pact in Shift Away From Trump",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-16/india-eu-sign-trade-pact-in-shift-away-from-trump-video",
+     "why": "EU:n ja Intian kauppasopimus muuttaa maailmankaupan voimasuhteita pysyvämmin kuin keskuspankkien yksittäiset korkoennusteet.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Suunnittelujärjestöt vaativat New Yorkiin sitovaa tekoälyläpinäkyvyyttä",
+     "item_title": "Architecture and design groups ask New York state to support AI transparency",
+     "url": "https://www.dezeen.com/2026/12/15/ai-transparency-coalition-new-york/",
+     "why": "Suunnittelualan ammattiliittojen ja järjestöjen yhteinen lainsäädäntövetoomus on aineiston ainoa rakenteellinen uutinen rakennus- ja tuote-esittelyjen joukossa.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Britannian hallitus kaavailee BBC:lle yleistä kotitalousmaksua",
+     "item_title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+     "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+     "why": "Yleisradion rahoitusmallin muuttaminen kaikkia kotitalouksia koskevaksi maksuksi muokkaa julkisen palvelun median asemaa syvemmin kuin ennakkoarviot vuoden 2027 trendeistä.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Eddie Hearn harkitsee sijoittajien tarjouksia Matchroom Sportista",
+     "item_title": "Hearn considering offers for Matchroom Sport",
+     "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+     "why": "Merkittävän promoottoriyhtiön mahdollinen omistusjärjestely on rakenteellisesti painavampi uutinen kuin yksittäiset pelaajakaupat tai cup-kierrokset.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "kuuma kuppi lämmittää käsiä"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Tuokaa mukaan vähintään yksi suoraan Suomea tai Pohjoismaita käsittelevä uutisaihe, jotta numero ei nojaisi säähavainnon ulkopuolella pelkästään kansainvälisiin uutisiin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

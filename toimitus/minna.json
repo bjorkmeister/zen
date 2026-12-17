@@ -4899,6 +4899,170 @@
     "critique": "Alkutekstissä mainitut rengasluetteloiden anonyymit piirtäjät tulisi joko poistaa tai avata varsinaisessa leipätekstissä, jotta johdanto ei lupaa aihetta jota ei käsitellä.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 36,
+   "slot": "2026-12-17T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-17T06:34",
+   "model": "gemini-4-carbon",
+   "seconds": 144,
+   "tokens": {
+    "in": 17553,
+    "out": 2211,
+    "thinking": 12856
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 4,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 8,
+    "hyvinvointi/The New York Times": 10,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 7,
+    "lifestyle/The Guardian": 6,
+    "ravintolat/Eater": 6,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 4,
+    "tapahtumat/Linked Events": 36,
+    "tyyli/AnOther": 7,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Valokuvasarja La Cama tutkii vuoteen visuaalista kulttuuria",
+     "item_title": "The Fantasy of the Ordinary: Pia Riverola’s Love Letter to the Bed",
+     "url": "https://www.anothermag.com/art-photography/17689/the-fantasy-of-the-ordinary-pia-riverolas-sensual-ode-to-the-bed",
+     "why": "AnOtherin kuvasarja yhdistää stailauksen, sisustuksen ja kuvataiteen tavalla, joka puhuttelee lukijan estetiikkaa pintapuolisia julkkisjuttuja ja ostoslistoja syvemmin.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Kosketeltava mattaiho ja luonnolliset kulmat ohjaavat meikkiä",
+     "item_title": "The 7 Biggest Makeup Trends You’ll See in 2027—See Photos",
+     "url": "https://www.allure.com/story/makeup-trends-2027",
+     "why": "Selkeä makumuutos kohti luonnollista pintarakennetta tarjoaa lukijalle todellisen kauneusnäkökulman tuotelistojen ja klinikkatoimenpiteiden sijaan.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Vincent Van Duysen sisusti kuudentoista huoneen hotellin Lissaboniin",
+     "item_title": "JNcQUOI House brings a new kind of Portuguese luxury to Lisbon",
+     "url": "https://www.wallpaper.com/travel/hotels/jncquoi-house-brings-a-new-kind-of-portuguese-luxury-to-lisbon",
+     "why": "Vincent Van Duysenin sisustusarkkitehtuuri edustaa ajatonta materiaalintajua ja mittakaavaa, joka on lehden muotoilupainotuksen ytimessä.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Kirsikkapuiset pöytävalaisimet ja kynttilät pehmentävät talvikodin valon",
+     "item_title": "From candles to cherry-wood table lamps, fend off the cold by bringing a warm, soft glow into your home",
+     "url": "https://monocle.com/design/how-to-create-warm-cosiness-and-soft-lighting-in-your-home/",
+     "why": "Kodin valaistuksen ja puumateriaalien tarkastelu osuu suoraan joulukuun pimeimpään viikkoon ilman kaupallista lahjalistakerrontaa.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Tutkimus kyseenalaistaa suuttumuksen äänekkään purkamisen hyödyt",
+     "item_title": "Why catharsis isn’t the answer to anger",
+     "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+     "why": "Tutkimukseen nojaava psykologinen artikkeli tarjoaa arjessa käyttökelpoisen ja punnitun näkökulman tunteiden säätelyyn.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Uudet tulokkaat hallitsevat Helsingin neljän tähden ravintoloita",
+     "item_title": "Ravintolat | Tässä ovat Helsingin parhaat ravintolat vuonna 2026",
+     "url": "https://www.hs.fi/ruoka/art-2000012369871.html",
+     "why": "Kotikaupungin ravintolavuoden keskeisin kriitikkokooste on paikallinen ja suoraan hyödyllinen lukijalle, kun viime numeroissa on jo käsitelty useita jouluruokaohjeita.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/The Guardian",
+     "source": "The Guardian",
+     "title": "Susan kae Grant valokuvasi unilaboratoriossa näkemänsä unet",
+     "item_title": "Shadow play: haunting images from a sleep laboratory – in pictures",
+     "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/16/susan-kae-grant-haunting-images-from-sleep-laboratory-dreams-in-pictures",
+     "why": "Valokuvataiteellinen sarja kantaa vahvaa visuaalista omaäänisyyttä ja keskustelee luontevasti aamun muun lepoa ja tilaa käsittelevän aineiston kanssa.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Musiikkitalo",
+     "title": "RSO ja Helena Juntunen konsertoivat Musiikkitalossa tänä iltana",
+     "item_title": "RSO & Dima Slobodeniouk & Helena Juntunen",
+     "url": "https://yle.fi/aihe/rso/konsertit-kausi-2026-2027",
+     "why": "Dima Slobodenioukin johtama RSO ja Helena Juntunen Musiikkitalossa on illan korkeatasoisin kulttuuritapahtuma pääkaupunkiseudulla.",
+     "considered": 3,
+     "available": 36
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "joulunalusviikon kiireiden",
+     "uuteen valoon"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Tunnelmoivaa kerrontaa kannattaa keventää karsimalla toistuvia rauhoittumisen ja hämärän metaforia, jotta havaintojen asiasisältö erottuisi kirkkaammin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
