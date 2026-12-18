@@ -3805,6 +3805,124 @@
     "critique": "Tuokaa mukaan vähintään yksi suoraan Suomea tai Pohjoismaita käsittelevä uutisaihe, jotta numero ei nojaisi säähavainnon ulkopuolella pelkästään kansainvälisiin uutisiin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 43,
+   "slot": "2026-12-18T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-18T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 143,
+   "tokens": {
+    "in": 9209,
+    "out": 1721,
+    "thinking": 11259
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 8,
+    "huippu_urheilu/The Athletic": 10,
+    "media/Nieman Lab": 10,
+    "media/The Guardian": 9,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 2,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Apple sitoo 8,5 miljardia dollaria yhdysvaltalaiseen muistituotantoon",
+     "item_title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+     "why": "Valittu pääomavirtoja ja puolijohteiden toimitusketjuja muovaavana teollisena sitoumuksena ennen EU:n TikTok-sakkoa ja yksittäisiä tietoturvahaavoittuvuuksia.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Japanin keskuspankki nosti ohjauskoron 1,5 prosenttiin",
+     "item_title": "Bank of Japan Raises Benchmark Rate to 1.5%, Marks Third Hike of 2026",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
+     "why": "Japanin rahapolitiikan kiristyminen 31 vuoden huipputasolle vaikuttaa maailmanlaajuiseen pääoman hintaan syvemmin kuin yksittäiset poliittiset kiistat tai paikallinen sääntely.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Aric Chen jättää Zaha Hadid -säätiön johdon",
+     "item_title": "Aric Chen steps down as director of Zaha Hadid Foundation",
+     "url": "https://www.dezeen.com/2026/12/17/aric-chen-steps-down-zaha-hadid-foundation/",
+     "why": "Ohuesta aineistosta valittiin merkittävän arkkitehtuurisäätiön johtajavaihdos näyttelyiden, tuote-esittelyjen ja konferenssipuheenvuorojen sijaan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Smartmatic vaatii oikeudessa tietoja Fox-juontajan lähdöstä",
+     "item_title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+     "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+     "why": "Valittiin konkreettisena mediaoikeudellisena toimenpiteenä, sillä Nieman Labin vuosi-esseet ovat ennustemielipiteitä ja BBC:n rahoitusuudistusta on käsitelty jo aiemmissa numeroissa.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Netflix voitti jalkapallon MM-kisojen Yhdysvaltain esitysoikeudet",
+     "item_title": "Netflix wins US rights for 2030 & 2034 World Cups",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+     "why": "Kahden MM-kisasyklin siirtyminen suoratoistoalustalle on urheilumedian jakeluvaltaa muuttava rakenteellinen käänne verrattuna yksittäisiin ottelutuloksiin ja pelaajasiirtoihin.",
+     "considered": 3,
+     "available": 18
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "viimeisenä yksinoikeuslinnakkeena"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Seuraavaan numeroon tulisi valita mukaan vähintään yksi kotimainen tai pohjoismainen uutisaihe, jotta numero kytkeytyy lukijan maantieteelliseen kontekstiin säähavaintoa syvemmin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

@@ -5063,6 +5063,169 @@
     "critique": "Tunnelmoivaa kerrontaa kannattaa keventää karsimalla toistuvia rauhoittumisen ja hämärän metaforia, jotta havaintojen asiasisältö erottuisi kirkkaammin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 37,
+   "slot": "2026-12-18T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-18T06:35",
+   "model": "gemini-4-carbon",
+   "seconds": 109,
+   "tokens": {
+    "in": 17841,
+    "out": 2106,
+    "thinking": 13029
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 6,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 6,
+    "hyvinvointi/The New York Times": 10,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 5,
+    "kauneus/Vogue": 9,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 6,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 4,
+    "ravintolat/Helsingin Sanomat": 5,
+    "ravintolat/The Guardian": 6,
+    "tapahtumat/Linked Events": 35,
+    "tyyli/AnOther": 8,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Zane Lin Lii-merkki tutkii veistoksellista niukkuutta",
+     "item_title": "AnOther Loves: Lii’s Sculptural Minimalism",
+     "url": "https://www.anothermag.com/fashion-beauty/17692/lii-zane-li-interview-autumn-winter-2026-aw26-lvmh-prize",
+     "why": "Valitsin nousevan suunnittelijan muotokieltä avaavan haastattelun julkkistyylien ja lahjalistojen sijaan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Meikkitaiteilijat tuovat talvi-iholle lämpöä pehmeällä aurinkopuuterilla",
+     "item_title": "How to Apply Bronzer for a Warm, Sculpted Glow, According to the Pros",
+     "url": "https://www.vogue.com/article/how-to-apply-bronzer-sculpt-glow",
+     "why": "Ammattilaisten tekniikkaopastus on lukijalle kestävämpää sisältöä kuin tuotelista tai julkkisten toimenpidespekulaatiot.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Lasipaneelit muuttivat Barcelonan paviljongin hohtavaksi labyrintiksi",
+     "item_title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
+     "url": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+     "why": "Modernismin klassikkotilaan tehty tarkka lasi-installaatio nousee aineistosta esiin vahvimpana arkkitehtuuri- ja materiaalitekona.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Matkamuistoksi voi tallentaa valokuvien sijaan äänimaisemia",
+     "item_title": "Next time you travel, capture songs not photos",
+     "url": "https://monocle.com/culture/music/next-time-you-travel-capture-songs-not-photos/",
+     "why": "Ajatus äänien tallentamisesta tuo raikkaan näkökulman matkustamiseen ja tarkkaavaisuuteen tarjouskoodien ja lahjavinkkien keskellä.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Hajuaistin tutkimus avaa uusia keinoja terveyden seurantaan",
+     "item_title": "The man who smelled the world: could he transform our health and happiness?",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/16/how-smell-could-transform-health-diagnosis-james-logan",
+     "why": "Aistitutkimukseen nojaava juttu on aineiston tieteellisesti kiinnostavin ja rauhallisin hyvinvointiaihe.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Paahtaminen ja fetavaahto uudistavat joulupöydän juureksia",
+     "item_title": "Salaatit | Kaksi herkullista joulupöydän salaattia, joita saattaa tehdä mieli muulloinkin",
+     "url": "https://www.hs.fi/ruoka/art-2000012480843.html",
+     "why": "Kotimaiset, raaka-ainelähtöiset juuresreseptit palvelevat lukijan arkea ja juhlavalmisteluja paremmin kuin pikaruokauutiset.",
+     "considered": 3,
+     "available": 15
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Pauliina Feodoroff suojeli teosmyynnillään yli sata hehtaaria metsää",
+     "item_title": "Abu Dhabi | Saamelais­taiteilija myi teoksensa öljy­valtioon ja suojeli rahoilla 110 hehtaaria metsää",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012479945.html",
+     "why": "Kotimaisen taiteilijan merkittävä museohankinta ja sen kytkeytyminen konkreettiseen metsänsuojeluun on kulttuuriaineiston painavin uutinen.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Tiedemuseo Liekin observatorio",
+     "title": "Tähtitiedettä ja konditoriaherkkuja Tiedemuseo Liekin observatoriossa lauantaina",
+     "item_title": "Observatorion joulu",
+     "url": "https://www.ursa.fi/observatorionjoulu",
+     "why": "Observatorion näyttelyt, planetaario ja Pâtisserie Pihlströmin tarjoilut muodostavat talvipäivänseisauksen viikonloppuun sopivan kulttuurikohteen, joka poikkeaa viime päivien kuorokonserteista.",
+     "considered": 3,
+     "available": 35
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "lämmin kuppi kämmenissä"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Loppukappaleen voisi päättää omaperäisempään havaintoon tavanomaisen lämpimän kupin pitelemisen sijaan.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
