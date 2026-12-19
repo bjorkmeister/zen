@@ -5226,6 +5226,169 @@
     "critique": "Loppukappaleen voisi päättää omaperäisempään havaintoon tavanomaisen lämpimän kupin pitelemisen sijaan.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 38,
+   "slot": "2026-12-19T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-19T06:35",
+   "model": "gemini-4-carbon",
+   "seconds": 190,
+   "tokens": {
+    "in": 17337,
+    "out": 2185,
+    "thinking": 17228
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 8,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 10,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 4,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 8,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 3,
+    "ravintolat/Helsingin Sanomat": 5,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 30,
+    "tyyli/AnOther": 8,
+    "tyyli/The Guardian": 5,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Jun Takahashi ja Damien Jalet keskustelevat liikkeestä",
+     "item_title": "Damien Jalet in Conversation with Jun Takahashi",
+     "url": "https://www.anothermag.com/another-man/17706/damien-jalet-in-conversation-with-jun-takahashi",
+     "why": "Kahden merkittävän tekijän keskustelu avaa muodin ja koreografian taiteellista ajattelua syvemmin kuin kausittaiset ostoslistat tai julkkistyylit.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Jäänsininen kromipinta nousee talvikauden manikyyreihin",
+     "item_title": "Icy Blue Chrome Is This Season's Coolest Manicure (Pun Intended) — See Photos",
+     "url": "https://www.allure.com/story/blue-chrome-nails",
+     "why": "Jäänsininen kromiviimeistely on selkeä, visuaalisesti tarkka sävy- ja tekstuurisiirtymä keskellä tavanomaista juhlakautta ilman tuotesijoittelua.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Nicolas Schuybroek suunnitteli puuinstallaation Arcan uuteen kokoelmaan",
+     "item_title": "Arca debuts The Woodshop with Nicolas Schuybroek-designed installation",
+     "url": "https://www.dezeen.com/2026/12/18/arca-debuts-woodshop-brand-installation-miami-art-week/",
+     "why": "Nicolas Schuybroekin kurinalainen arkkitehtuuri ja jalopuun materiaalinen laatu edustavat kestävää sisustussuunnittelua parhaimmillaan.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Monocle kokosi juhlakauden soittolistan ilman joululauluja",
+     "item_title": "A holiday playlist without Christmas songs? Coming right up",
+     "url": "https://monocle.com/culture/music/holiday-playlist-with-no-christmas-songs-spotify/",
+     "why": "Joululauluista vapaa juhlakauden ääniraita on arjessa heti käyttökelpoinen ja virkistävä ajatus keskellä joulukuun äänitulvaa.",
+     "considered": 3,
+     "available": 27
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Kysymyksen muotoilu ratkaisee kansainvälisen onnellisuusvertailun kärjen",
+     "item_title": "The happiest people in the world?",
+     "url": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
+     "why": "Tutkimuskysymyksen vaikutus kuuluisaan onnellisuusvertailuun on suomalaiselle lukijalle älyllisesti kiinnostava ja tutkimuspohjainen näkökulma hyvinvointiin.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Burgundilainen crémant voitti kahdenkymmenen euron kuohuviinien vertailun",
+     "item_title": "HS-testi | Kuohu­viini­testin 20 euron voittaja sai täydet pisteet",
+     "url": "https://www.hs.fi/ruoka/art-2000012466273.html",
+     "why": "Helsingin Sanomien tuore vertailu tarjoaa konkreettista ja paikallisesti saatavilla olevaa tietoa vuodenvaihteen juhlapöydän suunnitteluun.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Akustinen Uld-yhtye täyttää konserttisaleja hiljaisella musiikilla",
+     "item_title": "Parasta juuri nyt | On niin meluisaa, että popissa voi menestyä olemalla hiljaa",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012477502.html",
+     "why": "Runoutta ja kansanlaulua yhdistävän yhtyeen nousu kuvaa tarkasti tämän hetken kulttuurista kaipuuta hiljaisuuteen ja aitoon sointiin.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Forum Box",
+     "title": "Neljän kuvataiteilijan tapaaminen Forum Boxissa sunnuntaina",
+     "item_title": "Jan Anderzén / Hemuloordi / Inka-Maaria Jurvanen",
+     "url": "https://forumbox.fi/event/finissage-84/",
+     "why": "Nykytaiteilijoiden tapaaminen Forum Boxissa tuo viikonloppuun kuvataiteellisen vaihtoehdon lukuisten joulukonserttien rinnalle ja on Espoosta helposti saavutettavissa.",
+     "considered": 3,
+     "available": 30
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "pidättämään hengitystään"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Vältä toistamasta samaa jouluhälyä ja -kliseitä kaihtavaa teemaa lähes jokaisessa osiossa, jotta numeron kokonaisuus tuntuisi monipuolisemmalta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
