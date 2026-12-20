@@ -4040,6 +4040,120 @@
     "critique": "Synteesikappaleessa mainittu Robinhood-esimerkki ei perustu lainkaan annettuun lähdeaineistoon, joten kaikki analyysin esimerkit tulisi sitoa suoraan käsiteltäviin uutisiin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 45,
+   "slot": "2026-12-20T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-20T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 140,
+   "tokens": {
+    "in": 7280,
+    "out": 1849,
+    "thinking": 12352
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 6,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 3,
+    "media/The New Yorker": 9,
+    "talous/Bloomberg": 4,
+    "talous/Financial Times": 6,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 9
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Eurooppa hankkii vedenalaisia drooniparvia tietoliikennekaapelien suojaksi",
+     "item_title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+     "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+     "why": "Kriittisen tietoliikenneinfrastruktuurin autonominen suojaaminen merkitsee Euroopalle pysyvää rakenteellista muutosta verrattuna yksittäisiin tietoturvapoikkeamiin tai kuluttajakiistoihin.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Merz kasvattaa Saksan velkaa luottoluokituksen rajoja koetellen",
+     "item_title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign",
+     "why": "Saksan velkaantuminen vaikuttaa suoraan euroalueen rahoitusmarkkinoiden perusankkuriin, kun taas keskuspankkien korkopäätöksistä Japanin koronnosto käsiteltiin jo aiemmassa numerossa.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "3XN jakoi Nîmesin kongressikeskuksen kahtia vanhan kadun kohdalta",
+     "item_title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+     "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+     "why": "Vuodenvaihteen koontilistojen ja yksityiskotien joukosta Nîmesin kongressikeskus osoittaa konkreettisimmin, miten julkinen rakentaminen sopeutuu historiallisen kaupunkirakenteen rajoitteisiin.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Tosi-tv-esiintyjät vaativat tutkintaa Channel 4:n lopettamasta sarjasta",
+     "item_title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+     "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+     "why": "BBC:n rahoituskiistaa on käsitelty kahdessa tuoreessa numerossa, kun taas Channel 4:n tapaus paljastaa kaupallisen televisiotuotannon sopimus- ja vastuurakenteiden murtumakohdan.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "NBA vei Milwaukee Bucksilta varausvuorot palkkakaton kiertämisestä",
+     "item_title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary cap circumvention",
+     "url": "https://www.nytimes.com/athletic/7768227/2026/12/19/gary-trent-jr-bucks-punish-salary-cap/",
+     "why": "Palkkakaton kiertämisestä annettu poikkeuksellisen kova rangaistus koskee ammattilaissarjojen keskeistä taloudellista ohjausmekanismia toisin kuin yksittäiset ottelutulokset.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 0
+    },
+    "critique": "Maantieteellistä painopistettä kannattaa hajauttaa Euroopan ulkopuolelle, sillä neljä viidestä uutisaiheesta sijoittuu nyt suppeasti Länsi-Eurooppaan.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

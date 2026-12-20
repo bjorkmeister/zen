@@ -5389,6 +5389,170 @@
     "critique": "Vältä toistamasta samaa jouluhälyä ja -kliseitä kaihtavaa teemaa lähes jokaisessa osiossa, jotta numeron kokonaisuus tuntuisi monipuolisemmalta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 39,
+   "slot": "2026-12-20T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-20T06:35",
+   "model": "gemini-4-carbon",
+   "seconds": 123,
+   "tokens": {
+    "in": 15275,
+    "out": 2080,
+    "thinking": 12380
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 6,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 3,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 9,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 5,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 15,
+    "tyyli/AnOther": 5,
+    "tyyli/The Guardian": 4,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Sametti ja satiini korvaavat joulupäivän arkiset oloasut",
+     "item_title": "Yule look great: what to wear on Christmas Day",
+     "url": "https://www.theguardian.com/fashion/gallery/2026/dec/18/yule-look-great-what-to-wear-on-christmas-day",
+     "why": "Valitsin jutun, joka keskittyy kankaiden tuntuun ja kotipukeutumisen estetiikkaan julkkistyylin ja ostoslistojen sijaan.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Espanjalainen pesutekniikka tuo hiuksiin kiiltävää ilmavuutta",
+     "item_title": "For Glossy Volume, Wash Your Hair the Spanish Way",
+     "url": "https://www.vogue.com/article/for-glossy-volume-wash-your-hair-the-spanish-way",
+     "why": "Kampaajan tekniikkaan ja hiuksen rakenteeseen nojaava juttu on käytännöllisempi ja ajattomampi kuin tuotelanseeraukset tai julkkiskampaukset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Isay Weinfeld tasapainottaa kiven, puun ja lasin",
+     "item_title": "Stone, wood and glass combine to perfection in this Long Island retreat by Isay Weinfeld",
+     "url": "https://www.wallpaper.com/architecture/residential/long-island-retreat-isay-weinfeld-usa",
+     "why": "Isay Weinfeldin arkkitehtuuri tarjoaa vuodenvaihteen listauksia konkreettisemman esimerkin luonnonmateriaalien ja valon suhteesta.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Läksiäislahjaksi saatu leivontakurssi teki focacciasta arjen käsityötä",
+     "item_title": "The gift that changed me: focaccia is now part of my personality – all because of a lovely leaving present",
+     "url": "https://www.theguardian.com/food/2026/dec/19/the-gift-that-changed-me-focaccia-is-now-part-of-my-personality-all-because-of-a-lovely-leaving-present",
+     "why": "Käsillä tekemisen oppimista kuvaava essee on kestävämpi näkökulma joulunalusaikaan kuin tavaralistaukset tai matkaoppaat.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Liikuntavammat syntyvät usein odotusten ja kuormituskestävyyden ristiriidasta",
+     "item_title": "How to Avoid Exercise Injuries if You’re Over 40",
+     "url": "https://www.nytimes.com/2026/12/19/well/move/sports-injuries-aging-advice.html",
+     "why": "Kehon kuormituskestävyyttä käsittelevä juttu antaa arkiliikkumiselle realistisen kehyksen ilman suorituskeskeisyyttä.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Paahdetut punaviiniluumut ja ricottatorttu keventävät jouluaterian päätöstä",
+     "item_title": "Jälkiruoat | Upea kakku, kahvi­drinkki ja puna­viini­luumut: herkulliset aikuisten jälki­ruoat jouluun",
+     "url": "https://www.hs.fi/ruoka/art-2000012466123.html",
+     "why": "Kotimainen kooste huolella tehdyistä, selkeämakuisista jälkiruoista palvelee lähestyvää joulupöytää paremmin kuin pikaruokauutiset.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Yli kuusisataa haki uuteen suomalaiseen kulttuurikritiikin koulutukseen",
+     "item_title": "Media | Yli 600 haki HS:n kritiikki­koulutukseen, 20 valittiin: Tässä he ovat",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012468162.html",
+     "why": "Paikallinen uutinen kritiikin vetovoimasta ja uusista kirjoittajista on kulttuurielämän kannalta merkittävämpi kuin ulkomaiset listaukset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Olaus Petrin kirkko",
+     "title": "Kamarikuoro Kaamoksen Talviyö-konsertti Olaus Petrin kirkossa tänään",
+     "item_title": "Kamarikuoro Kaamos: Talviyö-joulukonsertti",
+     "url": "https://www.kamarikuorokaamos.fi/konsertit/",
+     "why": "Sunnuntai-illan kamarikuorokonsertti Olaus Petrin kirkossa sopii tunnelmaltaan ja sijainniltaan lukijan makuun parhaiten.",
+     "considered": 3,
+     "available": 15
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "aikuiseen makuun",
+     "jää hyllyyn pölyttymään"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 0
+    },
+    "critique": "Karsikaa toistuvaa tunnelmointia materiaalien tunnusta ja arjen pysähtymisestä, jotta lehteen saadaan särmikkäämpiä ja yllättävämpiä havaintoja.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
