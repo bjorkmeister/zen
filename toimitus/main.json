@@ -4154,6 +4154,124 @@
     "critique": "Maantieteellistä painopistettä kannattaa hajauttaa Euroopan ulkopuolelle, sillä neljä viidestä uutisaiheesta sijoittuu nyt suppeasti Länsi-Eurooppaan.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 46,
+   "slot": "2026-12-21T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-21T06:31",
+   "model": "gemini-4-carbon",
+   "seconds": 20,
+   "tokens": {
+    "in": 6229,
+    "out": 1827,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 3,
+    "design/Wallpaper*": 6,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 2,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 2,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 2,
+    "tekniikka/Hacker News": 9
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Ohjelmistokehittäjien vastareaktio Anthropicille rikkoi GitHubin ennätyksen",
+     "item_title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "why": "Kehittäjäyhteisön ennätyksellinen vastareaktio paljastaa rakenteellisen kitkan tekoälyalustojen kontrollipyrkimysten ja sovelluskehittäjien riippumattomuuden välillä.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Lainottajat kiristävät OpenAI:n rahoitusehtoja tappioiden kasvaessa",
+     "item_title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+     "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+     "why": "Velkamarkkinoiden kiristyminen johtavan tekoäly-yhtiön ympärillä on merkittävä signaali pääomasyklin kääntymisestä koko toimialalla.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "IGArchitects sovitti tokiolaiskodin ahtaalle tontille laatikoita pinoamalla",
+     "item_title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
+     "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/",
+     "why": "Aineiston vähäisyydestä huolimatta kohde havainnollistaa konkreettisesti tiiviin kaupunkirakentamisen tilallisia ratkaisuja puristavien reunaehtojen alla.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The New Yorker",
+     "source": "The New Yorker",
+     "title": "Tuomittu Luigi Mangione kiisti oikeudessa kansansankarin roolinsa",
+     "item_title": "What Is Luigi Mangione a Symbol of Now?",
+     "url": "https://www.newyorker.com/culture/critics-notebook/what-is-luigi-mangione-a-symbol-of-now",
+     "why": "Tapaus on media-aineiston ainoa uutinen, joka valaisee nykyjulkisuuden mekanismia ja narratiivien irtoamista oikeudellisesta todellisuudesta.",
+     "considered": 3,
+     "available": 4
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Manchester United viettää joulun Valioliigan jumbona",
+     "item_title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+     "why": "Historiallinen pohjakosketus kytkeytyy suoraan myös talousaineistossa esiin nousseeseen analyysiin jättiseuran rikkinäisestä tuotantofunktiosta.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "alkavat elää omaa, kohteestaan riippumatonta elämäänsä",
+     "kääntyy huomaamatta kohti valoa"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Synteesikappaleen vertaus Manchester Unitedin ja OpenAI:n välillä tuntuu hieman päälleliimatulta, joten analogioiden sijaan kannattaisi keskittyä suoremmin tekoälysektorin pääomakriisin todellisiin mekanismeihin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

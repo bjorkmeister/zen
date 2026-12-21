@@ -5553,6 +5553,170 @@
     "critique": "Karsikaa toistuvaa tunnelmointia materiaalien tunnusta ja arjen pysähtymisestä, jotta lehteen saadaan särmikkäämpiä ja yllättävämpiä havaintoja.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 40,
+   "slot": "2026-12-21T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-21T06:34",
+   "model": "gemini-4-carbon",
+   "seconds": 145,
+   "tokens": {
+    "in": 14306,
+    "out": 2050,
+    "thinking": 12479
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 4,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 9,
+    "hyvinvointi/Psyche": 1,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 10,
+    "kauneus/The Guardian": 1,
+    "kauneus/Vogue": 5,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 9,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 13,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Muotitalot nostivat arkisen hiusharjan ylellisyysesineeksi",
+     "item_title": "How hype culture came for the humble hairbrush",
+     "url": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
+     "why": "Valitsin aiheen, koska se avaa kriittisesti arjen kauneusesineiden estetisoitumista ilman ostopainetta tai julkkisjuoruja.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Savusilmämeikki jätetään nyt pehmeästi eletyn näköiseksi",
+     "item_title": "Charli XCX on Her Rock ’n’ Roll ‘SNL’ Glam and What She’s Leaving Behind in 2026",
+     "url": "https://www.vogue.com/article/charli-xcx-snl-beauty-glam-interview-2026-12-20",
+     "why": "Meikkitaiteilijan konkreettinen näkemys huolettomasta savusilmästä tarjoaa tuotelistoja kiinnostavamman näkökulman juhlakauden meikkiin.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Rappauskuviot ja metallikaapistot uudistavat berliiniläisen asunnon",
+     "item_title": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
+     "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
+     "why": "Kodin pintamateriaalien vuoropuhelu ja historiallisen kerrostalon hienovarainen uudistaminen puhuttelevat sisustuksesta kiinnostunutta lukijaa.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Onnistunut illallinen rakentuu harkitulle istumajärjestykselle",
+     "item_title": "Have you mastered the fine art of seating your guests?",
+     "url": "https://monocle.com/travel/hospitality/how-to-master-the-art-of-a-dinner-party-seating-plan/",
+     "why": "Ajaton ja käytännöllinen näkökulma koti-illallisten dynamiikkaan sopii suoraan jouluviikon alkuun.",
+     "considered": 3,
+     "available": 29
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Tietoinen hallinta selkounessa voi kaventaa levon tuntua",
+     "item_title": "Notes on lucidity",
+     "url": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+     "why": "Valitsin aiheen, koska se tarkastelee unta ja mielen lepoa rauhallisesti ilman terveysuhkia tai kuluneita hyvinvointiohjeita.",
+     "considered": 2,
+     "available": 11
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Hittiravintoloiden nimikkoannoksia valmistetaan nyt lähiökeittiöissä",
+     "item_title": "Ravintolat | Hittiravintoloiden annoksista myydään \"kopioita\" lähiöihin: Maku­testissä yksi voitti alku­peräisen",
+     "url": "https://www.hs.fi/ruoka/art-2000012452316.html",
+     "why": "Ainoa kotimainen ravintolauutinen osuu suoraan pääkaupunkiseudun lähiöarkeen ja avaa kiinnostavan kysymyksen ruoanlaiton käsityöstä.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Tulitikkutytön tarina siirtyy nykyajan Osloon",
+     "item_title": "Kirja-arvio | Pienen tytön koskettava tarina tuo vastapainoa joulutohinan keskelle",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012438161.html",
+     "why": "Pohjoismainen nykykirjallisuus tarjoaa jouluviikon alkuun sisällöllisesti painavan ja rauhallisen kulttuurivalinnan.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Forum Box",
+     "title": "Barokkiajan joulusävelmiä periodisoittimin Forum Boxissa tänä iltana",
+     "item_title": "Kauneimmat barokkijoululaulut",
+     "url": "https://www.ensemblenylandia.info/calendar/2026/12/21/kauneimmat-barokkijoululaulut-helsinki",
+     "why": "Periodisoittimin esitetty vanha musiikki galleriatilassa sopii lukijan makuun ja on helposti saavutettavissa Olarista.",
+     "considered": 3,
+     "available": 13
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "jouluviikon kiireen keskelle",
+     "ohjakset lasketaan käsistä",
+     "vuoden kierto kääntyy jo kohti valoa"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Vältä toistamasta johdannossa ja päätöskappaleessa lähes samoja lauseita ja metaforia illallisen istumajärjestyksestä ja selkounista, jotta tiivis numero tuntuisi rikkaammalta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
