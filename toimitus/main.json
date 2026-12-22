@@ -4272,6 +4272,121 @@
     "critique": "Synteesikappaleen vertaus Manchester Unitedin ja OpenAI:n välillä tuntuu hieman päälleliimatulta, joten analogioiden sijaan kannattaisi keskittyä suoremmin tekoälysektorin pääomakriisin todellisiin mekanismeihin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 47,
+   "slot": "2026-12-22T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-22T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 98,
+   "tokens": {
+    "in": 7722,
+    "out": 1598,
+    "thinking": 6532
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 8,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 3,
+    "media/The New Yorker": 7,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 9,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "NASA pitää kuulentojen johdon omissa käsissään",
+     "item_title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+     "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+     "why": "Julkisen ja yksityisen vallan rajanveto avaruusoperaatioissa on rakenteellisesti merkittävämpi kuin yksittäiset kielimallijulkistukset tai kuluttajasovellukset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Yhdysvaltain kongressi tiukentaa tekoälysirujen vientirajoituksia Kiinaan",
+     "item_title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+     "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+     "why": "Puoluerajat ylittävä lainsäädäntötoimi muuttaa puolijohdekaupan pelisääntöjä ja palauttaa vientivalvonnan kongressin otteeseen.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Populous sai valmiiksi Saudi-Arabian ensimmäisen uuden MM-stadionin",
+     "item_title": "Populous unveils first new Saudi World Cup stadium",
+     "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/",
+     "why": "Vuoden lopun koosteartikkelien joukosta valmistunut suurstadion on ainoa konkreettinen rakennetun ympäristön ja pääoman kohdentumisen uutinen.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Thames Waterin velkojat kampanjoivat kansallistamista vastaan verkkomainoksilla",
+     "item_title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+     "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+     "why": "Velkojien suora mielipidevaikuttaminen sosiaalisessa mediassa paljastaa viestintäalustojen roolin kriittisen infrastruktuurin omistuskiistoissa.",
+     "considered": 2,
+     "available": 10
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Manchester Cityn valituskäsittely taloussääntöjen rikkomisesta päättyi",
+     "item_title": "Man City appeal hearing concludes with outcome expected in January",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+     "why": "Valioliigan taloussääntöjen pitävyys on huippu-urheilun merkittävin hallintokysymys yksittäisten ottelutulosten sijaan.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Syntetisoivaa esseetekstiä kannattaa tiivistää ja antaa signaaleille enemmän konkreettista kontekstia ilman liiallista abstrahointia.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

@@ -5717,6 +5717,167 @@
     "critique": "Vältä toistamasta johdannossa ja päätöskappaleessa lähes samoja lauseita ja metaforia illallisen istumajärjestyksestä ja selkounista, jotta tiivis numero tuntuisi rikkaammalta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 41,
+   "slot": "2026-12-22T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-22T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 31,
+   "tokens": {
+    "in": 13249,
+    "out": 2391,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 2,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 9,
+    "kauneus/The Guardian": 1,
+    "kauneus/Vogue": 6,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 2,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 6,
+    "tyyli/AnOther": 1,
+    "tyyli/The Guardian": 1,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Kokonaisvaltainen harmaa rakentaa talviasun pinnan vaihteluista",
+     "item_title": "7 Ways to Embrace the All-Grey Look This Winter",
+     "url": "https://www.vogue.com/article/all-gray-outfit-ideas",
+     "why": "Kokonaisvaltainen harmaa ja materiaalien tuntu tarjoavat ajattoman, tyylillisesti tarkan näkökulman talvipukeutumiseen ohi julkkisjuorujen ja lahjalistojen.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Käsin maalatut vesiväripinnat ja kansantaide siirtyvät kynsiin",
+     "item_title": "2027 Nail Art Trends Celebrate the Joy of Being Offline—See Photos",
+     "url": "https://www.allure.com/story/nail-trends-2027",
+     "why": "Käsityöhön, kansantaiteen kuvioihin ja vesiväritekniikkaan nojaava kynsitaide tuo kauneusosioon tuoreen, visuaalisen idean tuote- ja lahjalistojen sijaan.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "JW Andersonin New Yorkin -myymälä yhdistää shaker-muodot ja esinehistorian",
+     "item_title": "At JW Anderson’s first New York store, there's a surprise around every corner",
+     "url": "https://www.wallpaper.com/fashion-beauty/jw-anderson-store-new-york",
+     "why": "Jonathan Andersonin tapa yhdistää muoti, käsityöperinne ja esinehistoria tekee liiketilasta aidosti kiinnostavan sisustus- ja muotoilukohteen.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Alkoholittomat juomat vakiintuvat osaksi joulun kattausta",
+     "item_title": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
+     "url": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
+     "why": "Konkreettinen luku ja selkeä kulttuurinen muutos juhlapöydän juomatavoissa kertovat tarkasti siitä, miten ihmiset haluavat nyt elää ja juhlia.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Tasaisuus korvaa draaman turvallisen kiintymyksen merkkinä",
+     "item_title": "Still attached",
+     "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+     "why": "Psychen essee tarjoaa syvällisen, inhimillisen ja rauhallisen näkökulman ihmissuhteisiin aikana, jolloin muu hyvinvointiaineisto painottuu terveyspolitiikkaan ja muistokirjoituksiin.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Kasarmikadun pieni hapanjuurileipomo leipoo tilansa ehdoilla",
+     "item_title": "Pikatesti | Kasarmi­kadun pienen leipomon herkkuja jonotetaan aamu­varhain, ja palvelu pelaa kuin tähti­ravintolassa",
+     "url": "https://www.hs.fi/ruoka/art-2000012431740.html",
+     "why": "Paikallinen, käsityöhön ja tarkkaan mittakaavaan nojaava leipomo Kaartinkaupungissa on lukijalle läheisin ja inspiroivin ruokauutinen.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Vivaldin venetsialaiselle tyttökodille säveltämä oratorio soi Helsingissä",
+     "item_title": "Konserttiarvio | ”Luksuspalvelu”, sanoo kriitikko Vivaldia laulaneesta jättikuorosta",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012477766.html",
+     "why": "Paikallinen konserttiarvio ja teoksen kiehtova tausta venetsialaisten naismuusikoiden historiassa tekevät tästä kulttuuriosion painavimman aiheen.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Galleria Pirkko-Liisa Topelius",
+     "title": "Galleria Pirkko-Liisa Topeliuksen Joulupöytä-näyttely avoinna keskiviikkona",
+     "item_title": "Joulupöytä",
+     "url": "https://galleriatopelius.com/",
+     "why": "Kuvataidegallerian kuratoitu yhteisnäyttely sopii lukijan esteettiseen makuun paremmin kuin suuret joulukonsertit tai kirjastojen elokuvanäytökset.",
+     "considered": 3,
+     "available": 6
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Tapahtuman päivämäärän ja viikonpäivän täsmällisyys kannattaa tarkistaa kalenterista, jotta maininta ei jää ristiriitaiseksi todellisen ajankohdan kanssa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
