@@ -4387,6 +4387,120 @@
     "critique": "Syntetisoivaa esseetekstiä kannattaa tiivistää ja antaa signaaleille enemmän konkreettista kontekstia ilman liiallista abstrahointia.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 48,
+   "slot": "2026-12-23T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-23T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 112,
+   "tokens": {
+    "in": 7575,
+    "out": 1783,
+    "thinking": 9705
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 7,
+    "design/Wallpaper*": 9,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 4,
+    "media/The New Yorker": 1,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 8,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Cloudflare poisti lupauksen asiakasdatan pitämisestä erossa kielimalleista",
+     "item_title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+     "url": "https://news.ycombinator.com/item?id=51016411",
+     "why": "Keskeisen internet-välittäjän hiljainen ehtomuutos kertoo datan hallinnan kannustimien siirtymisestä enemmän kuin yksittäiset haavoittuvuudet tai tuotejulkistukset.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Meksiko haluaa tekoälypalvelimet pois Yhdysvaltain-kaupan ylijäämästään",
+     "item_title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
+     "why": "Esitys paljastaa konkreettisesti, miten globaalit tekoälytoimitusketjut ja tullipaineet ohjaavat valtioita muuttamaan itse kaupan mittaustapaa.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Universal Music muutti Tukholman karjahallin Pohjoismaiden-pääkonttorikseen",
+     "item_title": "Universal Music Group's new Nordic HQ is a former livestock market hall transformed",
+     "url": "https://www.wallpaper.com/architecture/universal-music-nordic-hq-sweden",
+     "why": "Historiallisen tuotantorakennuksen muunto suuren mediakonsernin pääkonttoriksi kuvaa toimitilastrategian ja korjausrakentamisen murrosta paremmin kuin yksittäiset asuntokohteet tai vuosilistaukset.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Kiinalaisvakoojien epäillään kaapanneen The Interceptin vihjekanavan",
+     "item_title": "Chinese spies thought to have targeted US news site reporting on national security",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+     "why": "Lähdesuojainfrastruktuurin valtiollinen murtaminen on journalismin toimintaedellytysten kannalta painavampi uutinen kuin mielipidekirjoitukset tai viihdearviot.",
+     "considered": 3,
+     "available": 5
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "NBA hyväksyi Las Vegasin laajennusjoukkueen 13 miljardilla dollarilla",
+     "item_title": "NBA approves new franchise in Las Vegas",
+     "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+     "why": "Kolmentoista miljardin dollarin laajennusmaksu asettaa uuden pääomamittapuun suljettujen urheilusarjojen omistajuudelle ja mediasopimusten arvolle.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Mukana voisi olla suoremmin Suomeen tai arjen konkreettiseen toimintaan kytkeytyvä aihe tasapainottamaan Yhdysvaltoihin ja suuryrityksiin painottuvaa valikoimaa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

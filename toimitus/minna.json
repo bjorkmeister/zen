@@ -5878,6 +5878,167 @@
     "critique": "Tapahtuman päivämäärän ja viikonpäivän täsmällisyys kannattaa tarkistaa kalenterista, jotta maininta ei jää ristiriitaiseksi todellisen ajankohdan kanssa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 42,
+   "slot": "2026-12-23T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-23T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 156,
+   "tokens": {
+    "in": 12929,
+    "out": 2211,
+    "thinking": 13663
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 4,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 9,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 9,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 3,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 6,
+    "tapahtumat/Linked Events": 2,
+    "tyyli/AnOther": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Tatia Franchetti Twomblyn julkaisemattomat valokuvat sodanjälkeisestä Italiasta",
+     "item_title": "Tatia Franchetti Twombly’s Languid Portrait of Life and Love in Italy",
+     "url": "https://www.anothermag.com/art-photography/17697/tatia-twombly-stella-honey-photo-book-reference-press-italy",
+     "why": "Valitsin sodanjälkeisen Italian yksityistä elämää tallentavan valokuvamonografian, koska osaston muut jutut käsittelivät julkisuuden henkilöiden vapaa-ajan asuja tai ostoslistoja.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Prada Beautyn voidemainen poskipuna asettuu puuteriseksi pinnaksi",
+     "item_title": "12 Hours With the Prada Beauty Touch Cream-to-Powder Blush",
+     "url": "https://www.vogue.com/article/prada-beauty-touch-blush",
+     "why": "Prada Beautyn poskipunan koostumusta ja kasviperäisiä raaka-aineita tarkasteleva arvio tarjoaa konkreettista tietoa tuotteen käyttäytymisestä iholla toisin kuin osaston lahjalistat ja horoskoopit.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Tukholman uusi taidetila Gasometer avautuu 1800-luvun teollisuusrakennukseen",
+     "item_title": "Stockholm’s newest arts venue, Gasometer, is a transformed 19th century industrial building",
+     "url": "https://www.wallpaper.com/architecture/stockholms-newest-arts-venue-gasometer-is-a-transformed-19th-century-industrial-building",
+     "why": "Tukholmalainen teollisuusarkkitehtuurin uusiokäyttö on lukijaa lähellä ja yhdistää rakennusperinnön kevään kulttuuriohjelmaan.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Kosketusnäytötön CD-soitin palauttaa keskittyneen tavan kuunnella musiikkia",
+     "item_title": "I gave my 10-year-old a CD player. It made her see music in a different light",
+     "url": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
+     "why": "Kertomus yksinkertaisesta fyysisestä soittimesta avaa konkreettisen näkökulman keskittymiseen ja esineiden rooliin arjessa paremmin kuin lahjakortti- ja alennuslistat.",
+     "considered": 3,
+     "available": 24
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Lyhyt pysähdys reaktion edellä muuttaa vuorovaikutuksen sävyä",
+     "item_title": "There is a transformative power in learning how to pause",
+     "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+     "why": "Terapeutin havainto tauon merkityksestä vuorovaikutuksessa on ajankohtainen ja psykologisesti perusteltu vastapaino osaston yhdysvaltalaisille terveyspoliittisille uutisille.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/The Guardian",
+     "source": "The Guardian",
+     "title": "Simpukat ja ruskistettu sitrusvoi keventävät jouluaterian alkua",
+     "item_title": "Cockles, scallops and mussels: Nick Marsden’s recipes for Christmas shellfish starters",
+     "url": "https://www.theguardian.com/food/2026/dec/20/christmas-shellfish-starter-recipes-mussels-cockles-scallops-nick-marsden",
+     "why": "Raikkaat ja nopeat äyriäisalkuruoat tuovat jouluaaton aattona käyttökelpoisen vaihtoehdon, kun ainoa kotimainen juomajuttu liikkui liian lähellä äskettäin käsiteltyä alkoholittomien joulujuomien aihetta.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Tove Janssonin tuotanto kokoaa yleisöä Ruotsissa",
+     "item_title": "Muumit | Tove Jansson on Ruotsissa nyt vahvasti esillä",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012498413.html",
+     "why": "Tove Janssonin vahva näkyvyys Ruotsin televisiossa ja näyttämöllä on pohjoismaista kulttuuria läheltä ja sopii aamun rauhalliseen sävyyn.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Talvipuutarha",
+     "title": "Talvipuutarhan joulukoristelu avoinna tänään keskiviikkona",
+     "item_title": "Talvipuutarhan joulukoristelun aika 29.11.2026-6.1.2027.",
+     "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrdmm6coq",
+     "why": "Talvipuutarhan kasvi- ja lasiympäristö sopii esteettisesti tarkalle lukijalle harmaana aatonaattona paremmin kuin kirjaston pienimuotoinen kuvitusnäyttely.",
+     "considered": 1,
+     "available": 2
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": -1,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "sukupolvesta toiseen"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 5,
+     "north_america": 0,
+     "elsewhere": 1
+    },
+    "critique": "Tuotearvosteluihin ja lifestyle-uutuuksiin nojaavien poimintojen rinnalla voisi olla enemmän yhteiskunnallisia tai tieteellisiä heikkoja signaaleja pelkän juhlakauden estetiikan ja kulutuksen sijaan.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
