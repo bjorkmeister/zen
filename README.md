@@ -23,7 +23,7 @@ At each edition hour (Helsinki time) a GitHub Action:
 4. renders `template.html` into the edition's `index.html`, commits it and publishes the site to GitHub Pages,
 5. after the morning edition, sends the edition's notification.
 
-If an edition fails, nothing is published for it and its previous edition stays up. GitHub emails you about the failed run, and the next look-in tries again.
+If an edition fails, nothing is published for it and its previous edition stays up. The workflow tries again up to three times, ten minutes apart. If those fail too, GitHub emails you about the failed run, and the next look-in tries again. A run started by hand is not retried.
 
 | File | Role |
 | --- | --- |

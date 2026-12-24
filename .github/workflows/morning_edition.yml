@@ -61,7 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
-      contents: write   # commit the pages back to the repository
+      contents: write   # commit the pages back to the repository, start a retry
       pages: write      # publish to GitHub Pages
       id-token: write   # required by deploy-pages
       issues: write     # the main edition's morning notification
@@ -180,10 +180,24 @@ jobs:
           PAGE_URL: ${{ steps.deploy.outputs.page_url }}minna/
         run: python -u generate.py --send minna
 
-      - name: Report editions that could not be written
+      # The models are sometimes all overloaded at once. Whatever succeeded is out
+      # by now, so wait and start a fresh look-in, which writes only what is still
+      # missing. The run fails (and GitHub emails) only once the retries are used up.
+      - name: Try editions that could not be written again
         if: steps.generate.outputs.failed != ''
         env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
           FAILED: ${{ steps.generate.outputs.failed }}
+          RETRY: ${{ github.event.client_payload.retry || 0 }}
+          MAX_RETRIES: 3
+          WAIT_MINUTES: 10
         run: |
-          echo "::error::Could not write: $FAILED (the previous edition stays up; the next look-in retries)"
-          exit 1
+          if [ "$EVENT" = "workflow_dispatch" ] || [ "$RETRY" -ge "$MAX_RETRIES" ]; then
+            echo "::error::Could not write: $FAILED (the previous edition stays up; the next look-in retries)"
+            exit 1
+          fi
+          next=$((RETRY + 1))
+          echo "::warning::Could not write: $FAILED; retry $next of $MAX_RETRIES in $WAIT_MINUTES minutes"
+          sleep "$((WAIT_MINUTES * 60))"
+          gh api "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=edition -F "client_payload[retry]=$next"
