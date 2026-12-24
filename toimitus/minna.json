@@ -6039,6 +6039,148 @@
     "critique": "Tuotearvosteluihin ja lifestyle-uutuuksiin nojaavien poimintojen rinnalla voisi olla enemmän yhteiskunnallisia tai tieteellisiä heikkoja signaaleja pelkän juhlakauden estetiikan ja kulutuksen sijaan.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 43,
+   "slot": "2026-12-24T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-24T18:38",
+   "model": "gemini-3.8-flash",
+   "seconds": 31,
+   "tokens": {
+    "in": 12429,
+    "out": 2082,
+    "thinking": 901
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 8,
+    "design/Dezeen": 10,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 4,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 9,
+    "kauneus/Vogue": 9,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 10,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 2,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 6,
+    "tapahtumat/Linked Events": 1,
+    "tyyli/AnOther": 5,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Joshua Ewusie luo modernia perintömuotia",
+     "item_title": "AnOther Loves: Ewusie’s Modern Heirlooms",
+     "url": "https://www.anothermag.com/fashion-beauty/17694/joshua-ewusie-autumn-winter-2026-interview-london",
+     "why": "Ewusien tekeminen edustaa aitoa näkemystä, käsityötä ja muotikerrontaa ilman kaupallista hälinää.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Japanilainen manikyyri palauttaa kynnen luonnollisen hehkun",
+     "item_title": "A Japanese Manicure Might Be the Polish-Free Shine Boost Your Nails Need",
+     "url": "https://www.allure.com/story/what-is-a-japanese-manicure",
+     "why": "Tekniikka ohjaa pois jatkuvasta kemikaalikuormasta kohti kynnen omaa terveyttä ja eleetöntä hoidettua pintaa.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Tontin omasta maasta juntattu talo palkittiin",
+     "item_title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
+     "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+     "why": "Palkittu arkkitehtuuri näyttää maamateriaalien poikkeuksellisen viimeistelyn ja materiaalisen rehellisyyden.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Azuma Farm Koiwai tarjoaa talvilevon Iwaten maaseudulla",
+     "item_title": "Azuma Farm Koiwai, a winter retreat in Iwate from the team behind Azumi Setoda",
+     "url": "https://monocle.com/travel/azuma-farm-koiwai-a-winter-retreat-in-iwate-from-the-team-behind-azumi-setoda/",
+     "why": "Kohde yhdistää pohjoisen maiseman herkän havainnoinnin ja vähäeleisen, levollisen vieraanvaraisuuden.",
+     "considered": 3,
+     "available": 30
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Tilan hahmottaminen liikkeen kautta muuttaa ympäristöä",
+     "item_title": "What does it take to see the world with a skater’s eye?",
+     "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+     "why": "Teksti käsittelee havaintokykyä ja fyysistä ympäristöä kiinnostavasti ilman terveysalan itsestäänselvyyksiä.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/The Guardian",
+     "source": "The Guardian",
+     "title": "Roomalainen porsaspaisti maustuu rosmariinilla ja fenkolinsiemenillä",
+     "item_title": "Rachel Roddy’s recipe for roast rolled pork with rosemary and fennel seeds, Lazio-style | A kitchen in Rome",
+     "url": "https://www.theguardian.com/food/2026/dec/24/roast-rolled-pork-porchetta-rosemary-fennel-seeds-recipe-rachel-roddy",
+     "why": "Klassinen ja mutkaton lihankäsittelyn taito tuo juhlakauden keittiöön ajatonta italialaista syvyyttä.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Jon Fossen joulukuinen Septologia kietoutuu päätökseensä",
+     "item_title": "Kirja-arvio | Joulukuun viikosta kertova upea Septologia virtaa kuin rukous, ilman pisteitä",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012481744.html",
+     "why": "Fossen kerronta ja joulukuun valon tutkiskelu ovat korkealuokkaista kirjallisuutta juuri tähän aamuun.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Talvipuutarha",
+     "title": "Talvipuutarhan lasihuoneet toivottavat vieraat tapaninpäivänä",
+     "item_title": "Talvipuutarhan joulukoristelun aika 29.11.2026-6.1.2027.",
+     "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrdmm6dbu",
+     "why": "Ainoa saatavilla oleva tapahtuma saa uuden näkökulman aukioloaikojen ja pyhien jälkeisen ensimmäisen vierailumahdollisuuden kautta.",
+     "considered": 0,
+     "available": 1
+    }
+   ],
+   "critique": null
   }
  ]
 }
