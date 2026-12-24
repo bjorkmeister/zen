@@ -4501,6 +4501,120 @@
     "critique": "Mukana voisi olla suoremmin Suomeen tai arjen konkreettiseen toimintaan kytkeytyvä aihe tasapainottamaan Yhdysvaltoihin ja suuryrityksiin painottuvaa valikoimaa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 49,
+   "slot": "2026-12-24T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-24T06:37",
+   "model": "gemini-3.8-flash",
+   "seconds": 176,
+   "tokens": {
+    "in": 6859,
+    "out": 1721,
+    "thinking": 5905
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 10,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 5,
+    "media/The New Yorker": 8,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 9,
+    "tekniikka/Ars Technica": 10,
+    "tekniikka/Hacker News": 7
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "SpaceX avasi Starlinkin sotilasrajoituksia kongressille",
+     "item_title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "why": "Yksityisen teknologiainfrastruktuurin ja valtiollisen suvereniteetin välinen jännite on aikamme merkittävimpiä teknopoliittisia kysymyksiä.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Yhdysvallat ja Kiina jatkavat kaupparauhaa",
+     "item_title": "US and China agree 6-month extension to trade truce",
+     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+     "why": "Kahden suurvallan kauppasopimuksen lykkääntyminen määrittää globaalien investointien ja teollisuuden toimintaympäristöä ensi kesään asti.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Survottu maatalo voitti RIBA-pääpalkinnon",
+     "item_title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
+     "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+     "why": "Arvostetun arkkitehtipalkinnon myöntäminen maarakenteiselle kohteelle legitimoi kiertotalouden ja paikallismateriaalit korkeimmalla tasolla.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Jimmy Lain sairaalahoito herättää huolta",
+     "item_title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+     "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+     "why": "Hongkongin sananvapauden keskeisimmän symbolin terveydentila kytkee lehdistön vapauden globaalin diplomatian ja autoritaarisen vallankäytön leikkauspisteeseen.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Spectrum haastaa Los Angeles Lakersin oikeuteen",
+     "item_title": "Spectrum SportsNet sues Lakers as network prepares to stop broadcast payments",
+     "url": "https://www.nytimes.com/athletic/7887007/2026/12/23/spectrum-sportsnet-sues-lakers-as-network-prepares-to-stop-broadcast-payments/",
+     "why": "Urheilubisneksen kannattavimman peruskallion eli alueellisten tv-oikeuksien rikkoutuminen Los Angelesin kaltaisella suuren markkinan alueella heijastuu koko viihdeteollisuuteen.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 2,
+    "depth": 1,
+    "novelty": -1,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Seuraavassa numerossa olisi hyvä tuoda mukaan myös Suomea tai Pohjoismaita koskevia signaaleja, jotta katsaus ei jäisi täysin globaaliksi.",
+    "model": "gemini-4-hydrogen"
+   }
   }
  ]
 }
