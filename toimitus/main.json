@@ -4615,6 +4615,120 @@
     "critique": "Seuraavassa numerossa olisi hyvä tuoda mukaan myös Suomea tai Pohjoismaita koskevia signaaleja, jotta katsaus ei jäisi täysin globaaliksi.",
     "model": "gemini-4-hydrogen"
    }
+  },
+  {
+   "number": 50,
+   "slot": "2026-12-25T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-25T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 103,
+   "tokens": {
+    "in": 6854,
+    "out": 1647,
+    "thinking": 6844
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 5,
+    "design/Wallpaper*": 6,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 1,
+    "media/The New Yorker": 3,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 7,
+    "tekniikka/Ars Technica": 9,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Nvidia ryhtyy kehittämään eturintaman tekoälymalleja",
+     "item_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "why": "Nvidian laajentuminen sirutoimittajasta malliyhtiöksi muuttaa koko tekoälyalan arvoketjua painavammin kuin yksittäiset tietoturva- tai laiteuutiset.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Intia keventää kiinalaissijoitusten sääntelyä teollisuuden vauhdittamiseksi",
+     "item_title": "India Eases Rules for Investments From China, Neighbors",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors",
+     "why": "Intian päätös avata pääomavirtoja Kiinasta on merkittävä teollisuuspoliittinen suunnanmuutos, kun taas Yhdysvaltain siruvientirajoitukset ja kaupparauha oli jo käsitelty aiemmissa numeroissa.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "MVRDV verhoili taiwanilaisrakennuksen yli 2 000 aurinkopaneelilla",
+     "item_title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
+     "url": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
+     "why": "Energiaomavarainen toimisto- ja huoltorakennus edustaa rakenteellista muutosta rakentamisessa toisin kuin yksittäiset lomatalot tai hotellisisustukset, ja RIBA-palkinto oli jo julkaistu.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Rankaisematta jäävät toimittajamurhat ruokkivat itsesensuuria",
+     "item_title": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
+     "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics",
+     "why": "Ainoa media-aineiston juttu, joka käsittelee journalismin institutionaalisia toimintaedellytyksiä kulttuuriarvioiden ja muistokirjoitusten sijaan.",
+     "considered": 3,
+     "available": 4
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Karl-Anthony Towns tyytyi maksimia pienempään jatkosopimukseen Knicksissä",
+     "item_title": "Knicks, Karl-Anthony Towns agree to 4-year, $220M extension: Sources",
+     "url": "https://www.nytimes.com/athletic/7555793/2026/12/24/knicks-karl-anthony-towns-extension/",
+     "why": "Tähtipelaajan 52 miljoonan dollarin alennus maksimisopimuksesta paljastaa palkkakattojärjestelmän ohjausvaikutuksen selkeämmin kuin yksittäiset ottelutulokset tai näytösottelut.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 0,
+     "north_america": 2,
+     "elsewhere": 3
+    },
+    "critique": "Kotimaan ja Euroopan tapahtumien puuttumista voisi tasapainottaa ottamalla mukaan vähintään yksi eurooppalainen uutisaihe arkkitehtitoimiston kotimaan lisäksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

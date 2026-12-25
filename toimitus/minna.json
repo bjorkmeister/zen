@@ -6181,6 +6181,169 @@
     }
    ],
    "critique": null
+  },
+  {
+   "number": 44,
+   "slot": "2026-12-25T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-25T06:35",
+   "model": "gemini-4-carbon",
+   "seconds": 168,
+   "tokens": {
+    "in": 13456,
+    "out": 1987,
+    "thinking": 14724
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 6,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 3,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 8,
+    "kauneus/Vogue": 9,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "kulttuuri/The Guardian": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 9,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 2,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 3,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Matalavyötäröiset farkut palaavat uusin mittasuhtein",
+     "item_title": "Jess Cartner-Morley on fashion: low-slung jeans are back – but don’t panic",
+     "url": "https://www.theguardian.com/fashion/2026/dec/23/jess-cartner-morley-on-fashion-low-slung-jeans-are-back-but-dont-panic",
+     "why": "Cartner-Morleyn analyysi farkkuleikkausten mittasuhteista tarjoaa konkreettisen näkökulman pukeutumiseen ilman ostolistoja tai julkkisjuoruja.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Kasvoja kehystävä ranskalainen otsatukka asettuu vaivatta",
+     "item_title": "French Bangs: The Effortlessly Chic Hair Trend to Try for 2027",
+     "url": "https://www.vogue.com/article/french-bangs",
+     "why": "Leikkaukseen ja helppohoitoiseen muotoon keskittyvä hiustrendi on kestävämpi aihe kuin tuotelista tai laitearvio.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Design Milk",
+     "source": "Design Milk",
+     "title": "Kymmenen tonnin marmorilohko ohjaa keittiön muotoa",
+     "item_title": "How Matthew Auerbach Lets the Stone Lead at Teyo",
+     "url": "https://design-milk.com/matthew-auerbach-teyo-stone-design/",
+     "why": "Kiven katkeamattomaan syykuvioon ja alabasterin valoon keskittyvä kohde edustaa puhdasta materiaalitajua ja käsityötaitoa.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Costa Smeraldan vetovoima palautuu maisemaan ja arkkitehtuuriin",
+     "item_title": "Beyond the superyachts: Why the Costa Smeralda’s real luxury is its landscape",
+     "url": "https://monocle.com/travel/sardinia-costa-smeralda-luxury-local-traditions/",
+     "why": "Maisemaa ja modernistista arkkitehtuuria painottava matkajuttu tarjoaa syvempää sisältöä kuin hotellilistaukset tai juhlapyhien jämäruokavinkit.",
+     "considered": 3,
+     "available": 29
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Jatkuva puurtaminen kääntyy tutkimusten mukaan itseään vastaan",
+     "item_title": "Grinding is making you worse",
+     "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+     "why": "Tutkimukseen nojaava havainto puurtamisen rajoista ja leikin merkityksestä sopii joulupäivän aamuun paremmin kuin sairausuutiset tai oikeusjutut.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/The Guardian",
+     "source": "The Guardian",
+     "title": "Oliiviöljyssä haudutettu lohi tuo vaivattomuutta pyhäpöytään",
+     "item_title": "Come on over! Easy recipes to impress without the stress, from tuna nachos to perfect squash",
+     "url": "https://www.theguardian.com/food/2026/dec/22/easy-holiday-party-recipes",
+     "why": "Konkreettisiin kypsennystapoihin ja raaka-aineisiin keskittyvä ruokajuttu on lukijalle hyödyllisempi kuin yleinen hintakeskustelu tai kalkkunaohje.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Remedios Varon maaginen taide nähdään Tukholmassa",
+     "item_title": "Kuvataide | Tarot-kortteja, kvanttifysiikkaa ja magiaa: Remedios Varon taide tuntuu hämmästyttävän ajankohtaiselta",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012474688.html",
+     "why": "Tukholman Moderna Museetiin avautuva Remedios Varon näyttely on merkittävä pohjoismainen kuvataidetapaus lähellä lukijaa.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Jätkäsaaren kirjasto",
+     "title": "Emilia Erfvingin kuvitusnäyttely Jätkäsaaren kirjastossa maanantaina",
+     "item_title": "Emilia Erfving: Kasa ja kuusi -näyttely",
+     "url": "https://tapahtumat.hel.fi/fi/events/helsinki:agrfbrp3de",
+     "why": "Kuvittaja Emilia Erfvingin näyttely Jätkäsaaren kirjastossa vastaa lukijan visuaalista makua paremmin kuin lasten elokuvanäytös tai suurmusikaali.",
+     "considered": 2,
+     "available": 3
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "hampaat irvestäen",
+     "Silmä lepää"
+    ],
+    "regions": {
+     "finland": 1,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 2
+    },
+    "critique": "Vältä toistamasta johdantotekstissä ja signaalikappaleissa samoja kielikuvia, kuten marmorilohkon katkeamatonta syykuviota ja oliiviöljyssä kypsyvää kalaa, jotta kokonaisuus tuntuisi napakammalta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
