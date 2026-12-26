@@ -6344,6 +6344,169 @@
     "critique": "Vältä toistamasta johdantotekstissä ja signaalikappaleissa samoja kielikuvia, kuten marmorilohkon katkeamatonta syykuviota ja oliiviöljyssä kypsyvää kalaa, jotta kokonaisuus tuntuisi napakammalta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 45,
+   "slot": "2026-12-26T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-26T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 30,
+   "tokens": {
+    "in": 12688,
+    "out": 2245,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 3,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/Psyche": 2,
+    "hyvinvointi/The Guardian": 1,
+    "hyvinvointi/The New York Times": 9,
+    "kauneus/Allure": 7,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "kulttuuri/The Guardian": 8,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 8,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 4,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 1,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Fendin Cruise-mallisto tallentuu pukeutumisen hiljaiseksi rituaaliksi",
+     "item_title": "If the Shoe Fits, Wear It",
+     "url": "https://www.anothermag.com/fashion-beauty/17704/fendi-cruise-collection-2027-another-magazine-autumn-winter-2026",
+     "why": "Ainoa aineiston tyylijuttu, jossa on aito esteettinen näkemys ja muotitalon kokoelma ilman ostoslistoja tai julkkisjuoruja.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Espresson ja pistaasin sävyt siirtyvät talven kynsiin",
+     "item_title": "Gourmand Nails Are Bringing a Delicious New Palette to Manicures",
+     "url": "https://www.vogue.com/article/gourmand-manicures",
+     "why": "Tarkka ja visuaalinen väri- ja pintahavainto; muut vaihtoehdot olivat tuotelistoja, laitearvioita tai julkkisjuttuja.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Arkkitehti rakensi Lontooseen kodin paljaasta ristiinliimatusta puusta",
+     "item_title": "Sebastian Ferrão celebrates structural timber in self-built London home",
+     "url": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
+     "why": "Käsityöläisyyden ja arkkitehtuurin yhdistelmä, jossa materiaalin tuntu on pääosassa; DE20 oli jo aiemmassa numerossa.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Louis Vuittonin kellopaja vaalii esineiden tunnearvoa",
+     "item_title": "Louis Vuitton’s watchmaking ambition: Matthieu Hegi on why emotional design still matters in the smartphone age",
+     "url": "https://monocle.com/fashion/louis-vuittons-matthieu-hegi-emotional-watchmaking-design/",
+     "why": "Ajatuksellisesti vahvin juttu käsityöstä ja esinekulttuurista matkalistausten ja kevyiden kolumnien joukosta.",
+     "considered": 3,
+     "available": 28
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/Psyche",
+     "source": "Psyche",
+     "title": "Valon vähenemisen vaikutus mielialaan avautuu tutkimuksen kautta",
+     "item_title": "Understanding seasonal affective disorder",
+     "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+     "why": "Tutkimukseen nojaava ja pohjoiseen vuodenaikaan sopiva aihe muuten hyvin ohuesta ja amerikkalaiseen oikeus- tai juhlastressiin painottuvasta aineistosta.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Tuoreet yrtit ja sitrukset katkaisevat joulupöydän raskauden",
+     "item_title": "HS10 | Kymmenen ravintolaa, joissa jouluruuat unohtuvat",
+     "url": "https://www.hs.fi/ruoka/art-2000012489169.html",
+     "why": "Paikallinen ja juuri tapaninpäivän aamuun osuva ravintolanosto Helsingistä.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "James Turrellin valoteos palkitsee aamuyöllä heräävän Aarhusissa",
+     "item_title": "Parasta juuri nyt | James Turrellin värikylpyä varten piti herätä 04.45, mutta se oli sen arvoista",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012225872.html",
+     "why": "Pohjoismainen, kauneuteen ja aistihavaintoon keskittyvä kulttuurijuttu, joka nousee selvästi elokuva-arvioiden yläpuolelle.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Arkkitehtuuri- ja designmuseo",
+     "title": "Opastus Pako Muumilaaksoon -näyttelyyn Arkkitehtuuri- ja designmuseossa",
+     "item_title": "Näyttelyintro selkosuomeksi",
+     "url": "https://admuseo.fi/tapahtuma/nayttelyintro-pako-muumilaaksoon-nayttelyyn-selkosuomeksi-3/",
+     "why": "Ainoa lukijan muotoilu- ja estetiikkatodellisuuteen selvästi kuuluva tapahtuma pienessä tarjonnassa.",
+     "considered": 3,
+     "available": 4
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "keskitalven hämärään",
+     "kaukana perinteisestä"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 0,
+     "elsewhere": 2
+    },
+    "critique": "Tapahtumat-osion päivämäärä kannattaa tarkistaa huolellisesti, sillä tiistai ei joulukuussa 2026 osu 29. päivälle.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

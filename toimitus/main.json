@@ -4729,6 +4729,120 @@
     "critique": "Kotimaan ja Euroopan tapahtumien puuttumista voisi tasapainottaa ottamalla mukaan vähintään yksi eurooppalainen uutisaihe arkkitehtitoimiston kotimaan lisäksi.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 51,
+   "slot": "2026-12-26T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-26T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 107,
+   "tokens": {
+    "in": 5444,
+    "out": 1566,
+    "thinking": 8347
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 2,
+    "design/Wallpaper*": 4,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 1,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 1,
+    "talous/Financial Times": 8,
+    "tekniikka/Ars Technica": 2,
+    "tekniikka/Hacker News": 7
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Anthropicin Opus 5.6 -malli yliherkistyi säännöille",
+     "item_title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "why": "Mallin suojakaiteiden kääntyminen käytettävyysongelmaksi kertoo kielimallien ohjauksen rakenteellisesta rajasta paremmin kuin yksittäiset tietoturvahavainnot tai kyselyketjut.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Amazon avaa kauppapaikkansa ulkoisille tekoälyagenteille",
+     "item_title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+     "why": "Amazonin valinta vaarantaa oma mainoskatteensa ostovolyymin suojelemiseksi paljastaa merkittävän murroksen verkkokaupan portinvartija-asemassa.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "LS Gomma muotoilee kalusteita sulatetusta kumista",
+     "item_title": "LS Gomma creates furniture from melted rubber",
+     "url": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
+     "why": "Joulupäivän hiljaisessa aineistossa materiaalilähtöinen kalustemuotoilu on konkreettisin signaali nousevien suunnittelutoimistojen suunnasta.",
+     "considered": 3,
+     "available": 6
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "BBC:n lippulaivaohjelma saa juontajakseen Clare Baldingin",
+     "item_title": "Clare Balding will give a new lease of life to Desert Island Discs | Letters",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+     "why": "Aineiston kolmesta joulunpyhien tekstistä BBC:n tunnetuimman radio-ohjelman juontajavaihdos kertoo ainoana media-alan instituutioiden jatkuvuudesta.",
+     "considered": 2,
+     "available": 3
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Buffalo Bills tarrasi AFC-konferenssin kotietuun",
+     "item_title": "Bills stun Broncos with late score to close in on home-field advantage in AFC",
+     "url": "https://www.nytimes.com/athletic/7881139/2026/12/25/bills-broncos-stakeaways-result-score/",
+     "why": "Pudotuspelien kotiedun ratkeaminen on kilpaurheilun rakenteellisesti merkittävin uutinen joulupäivän ottelukierrokselta ja historiikeista.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 8,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 1,
+     "europe": 2,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Vältä tuomasta synteesikappaleeseen täysin uusia aiheita ja faktoja, kuten Kiinan julkisia menoja, joita ei ole pohjustettu signaaleissa tai lähdemateriaaleissa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
