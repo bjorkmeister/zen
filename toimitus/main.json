@@ -4843,6 +4843,119 @@
     "critique": "Vältä tuomasta synteesikappaleeseen täysin uusia aiheita ja faktoja, kuten Kiinan julkisia menoja, joita ei ole pohjustettu signaaleissa tai lähdemateriaaleissa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 52,
+   "slot": "2026-12-27T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-27T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 134,
+   "tokens": {
+    "in": 6120,
+    "out": 1605,
+    "thinking": 12861
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 4,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 5,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 3,
+    "talous/Financial Times": 7,
+    "tekniikka/Hacker News": 6
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Ohjelmistojen ylitarjonta syö uusien työkalujen käyttäjäkunnan",
+     "item_title": "Tell HN: Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "why": "Valitsin tämän, koska se kuvaa konkreettisesti ohjelmistotuotannon kysyntä- ja tarjontamurrosta, kun taas muiden ehdokkaiden aineisto rajoittui pelkkiin otsikoihin.",
+     "considered": 3,
+     "available": 6
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Rahoitusvaje ja työvoimapula rapauttavat Japanin perusrakenteita",
+     "item_title": "Japan’s infrastructure ‘time bombs’",
+     "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+     "why": "Japanin infrastruktuurin kaksoispullonkaula ennakoi rakennetun ympäristön ylläpitokriisiä muissakin ikääntyvissä teollisuusmaissa.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Scott Brownrigg muutti singaporelaisen elokuvateatterin kirjastoksi",
+     "item_title": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+     "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+     "why": "Kaupallisen tilan uusiokäyttö julkiseksi kirjastoksi on ainoa rakenteellisesti merkittävä hanke vuodenvaihteen listauksia ja yksityistaloja painottavassa aineistossa.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Pakistan sulki Al Jazeeran toimituksen kaivoshyökkäysuutisoinnin vuoksi",
+     "item_title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+     "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+     "why": "Kansainvälisen uutiskanavan toimituksen sulkeminen luonnonvarakonfliktiin liittyvän raportoinnin takia on selvästi painavin institutionaalinen uutinen.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Valioliigan hoitosääntö jätti rikotun Liverpoolin alivoimalle tasoitusmaalissa",
+     "item_title": "Is the injury time out law flawed?",
+     "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+     "why": "Hoitosäännön aiheuttama vääristymä pelin kannustimiin on rakenteellisesti kiinnostavampi ilmiö kuin yksittäiset ottelutulokset tai maalivahtivirheet.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 0,
+     "elsewhere": 4
+    },
+    "critique": "Kokoavan synteesikappaleen vertaus jalkapallon hoitosäännön ja ohjelmistotarjonnan välillä tuntuu hieman keinotekoiselta, joten yhteyttä organisaatioiden arkeen voisi maadoittaa konkreettisemmilla esimerkeillä.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

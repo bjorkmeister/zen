@@ -6507,6 +6507,165 @@
     "critique": "Tapahtumat-osion päivämäärä kannattaa tarkistaa huolellisesti, sillä tiistai ei joulukuussa 2026 osu 29. päivälle.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 46,
+   "slot": "2026-12-27T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-27T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 158,
+   "tokens": {
+    "in": 10763,
+    "out": 2171,
+    "thinking": 15031
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 2,
+    "design/Dezeen": 9,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The Guardian": 4,
+    "hyvinvointi/The New York Times": 3,
+    "kauneus/Allure": 6,
+    "kauneus/The Guardian": 1,
+    "kauneus/Vogue": 6,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "lifestyle/Condé Nast Traveler": 9,
+    "lifestyle/Monocle": 1,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 5,
+    "tapahtumat/Linked Events": 3,
+    "tyyli/AnOther": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Täsmällisesti leikattu päällystakki rakentaa talven juhla-asun",
+     "item_title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
+     "url": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+     "why": "Valitsin jutun, koska se tarjoaa konkreettisen näkökulman talviseen takkiräätälöintiin ja väreihin toisin kuin alennusmyyntilistat ja julkkiskatsaukset.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Trikologit purkavat hiustenkasvun ja pörröisyyden hoitokeinot",
+     "item_title": "Trichologists Answer The 6 Most-Searched Haircare Queries Of 2026",
+     "url": "https://www.vogue.com/article/most-searched-haircare-questions",
+     "why": "Asiantuntijalähtöinen katsaus hiuspohjan ja hiusten fysiologiaan on kestävämpi valinta kuin tuotelistaustyyppiset meikki- ja suihkuöljyjutut.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Polykarbonaattinen kattolyhty muuttaa autotallin valoisaksi työhuoneeksi",
+     "item_title": "Edward McCann Architects transforms 1980s garage into light-filled artist's studio",
+     "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+     "why": "Pienen mittakaavan arkkitehtoninen muutos ja valon käsittely puhuttelevat tarkemmin kuin laajat vuosi- tai hotellikoosteet.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Condé Nast Traveler",
+     "source": "Condé Nast Traveler",
+     "title": "Matkakirjallisuus vie luostareihin ja Amerikan länsiosien teille",
+     "item_title": "The Best Books 'Condé Nast Traveler Editors' Read in 2026",
+     "url": "https://www.cntraveler.com/story/the-best-books-conde-nast-traveler-editors-read-in-2026",
+     "why": "Keskittynyttä lukemista ja paikan kokemusta käsittelevä kooste sopii välipäivien rytmiin paremmin kuin hotellivaraukset tai tähteiden hyödyntämisvinkit.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Hiljaisuusretriitti katkaisee jatkuvan taustaäänen ja kellonajan",
+     "item_title": "Phone sick: can a weekend away at a silent retreat calm my algorithm-addled brain?",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/phone-sick-can-a-weekend-away-at-a-silent-retreat-calm-my-algorithm-addled-brain",
+     "why": "Konkreettinen havainto jatkuvan äänitaustan vaikutuksesta arkeen on ajankohtaisempi ja syvempi kuin yleisluontoiset ihmissuhdevinkkilistat.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Helsingin kahvilakatsaus ulottuu Töölöstä Fredrikinkadun leivoksiin",
+     "item_title": "Helsinki | Vuoden kiinnostavimmat kahvilat: Töölön herkku­pullat ja Fredan kuvan­kauniit leivokset",
+     "url": "https://www.hs.fi/ruoka/art-2000012369876.html",
+     "why": "Paikallinen katsaus Helsingin kahviloihin palvelee espoolaislukijaa välipäivinä paremmin kuin ulkomaiset tähteiden jatkojalostusohjeet.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Tolkienin postuumi novelli arvostelee Oxfordin autoistumista",
+     "item_title": "Kirja-arvio | J. R. R. Tolkienin kaunokirjallinen puheenvuoro autohirviöitä vastaan",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012354433.html",
+     "why": "Postuumisti julkaistu Tolkien-teksti elinympäristön murroksesta on kulttuurisesti painavampi ja rauhallisempi aihe kuin sotapeliarvio tai televisiolistaus.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Helsingin Kaupunginteatteri",
+     "title": "Paavo Westerbergin ohjaama musiikkidraama Helsingin Kaupunginteatterissa",
+     "item_title": "Nauravan Kulkurin Tarina",
+     "url": "https://www.lippu.fi/artist/helsingin-kaupunginteatteri/nauravan-kulkurin-tarina-4108394/?affiliate=ADV&language=fi",
+     "why": "Kotimainen uusi musiikkidraama nimekkäiltä tekijöiltä sopii lukijan kulttuurimakuun paremmin kuin kirjaston lastenelokuvanäytös tai nörttikabaree.",
+     "considered": 2,
+     "available": 3
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "Paikan henkeä"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 4,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Lisää tuleviin numeroihin yhteiskunnallisesti painavampia tai yllättävämpiä signaaleja puhtaiden elämäntapa- ja kulttuuripoimintojen rinnalle tasapainottamaan kokonaisuutta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
