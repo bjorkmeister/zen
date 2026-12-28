@@ -4956,6 +4956,119 @@
     "critique": "Kokoavan synteesikappaleen vertaus jalkapallon hoitosäännön ja ohjelmistotarjonnan välillä tuntuu hieman keinotekoiselta, joten yhteyttä organisaatioiden arkeen voisi maadoittaa konkreettisemmilla esimerkeillä.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 53,
+   "slot": "2026-12-28T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-28T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 21,
+   "tokens": {
+    "in": 6344,
+    "out": 1723,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 5,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 7,
+    "media/The New Yorker": 2,
+    "talous/Bloomberg": 4,
+    "talous/Financial Times": 8,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Nvidian tekoälysirut nielevät jo yhdeksänneksen maailman EUV-kapasiteetista",
+     "item_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "why": "EUV-kapasiteetin keskittyminen kertoo tekoälyinfrastruktuurin fyysisestä pullonkaulasta paremmin kuin yksittäiset ohjelmisto- tai tietoturvauutiset.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Tekoälyvelan luottoriskivakuutusten hinta nousi ennätykseen",
+     "item_title": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+     "why": "Luottoriskijohdannaisten hinnoittelu on suora rakenteellinen signaali pääomakustannusten käänteestä tekoälysektorilla.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Skottistudio suunnitteli jaettavan maksukortin perheiden yhteiskäyttöön",
+     "item_title": "Weetap bank card clips together to make spending a shared experience",
+     "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+     "why": "Ohuessa design-aineistossa tämä oli ainoa kohde, joka käsittelee käyttäytymistä ohjaavaa järjestelmä- ja vuorovaikutussuunnittelua talonrakennuskohteiden ja vuosilistojen sijaan.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The New Yorker",
+     "source": "The New Yorker",
+     "title": "HBO:n uusi Harry Potter -sarja testaa jättibrändien kierrätystä",
+     "item_title": "Who Is HBO’s “Harry Potter” Reboot For?",
+     "url": "https://www.newyorker.com/culture/on-television/who-is-hbos-harry-potter-reboot-for",
+     "why": "Median päiväaineisto koostui lähes täysin muistelmista, lukijakirjeistä ja vuosilistoista, joten HBO-analyysi tarjoaa parhaan näkymän sisältötuotannon pääomalogiikkaan.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "Toronto Maple Leafs erotti jo toisen päävalmentajan vuoden sisällä",
+     "item_title": "Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim head coach",
+     "url": "https://www.nytimes.com/athletic/7798071/2026/12/27/jim-hiller-fired-maple-leafs-head-coach/",
+     "why": "Valmentajakaruselli kuvaa organisaation hallinta- ja kannustinongelmaa tarkemmin kuin yksittäiset ottelutulokset tai varausvuorospekulaatiot.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 8,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 2,
+     "elsewhere": 2
+    },
+    "critique": "Synteesissä mainittua yksityisen luottomarkkinan riitajuristien bonusteemaa ei käsitelty uutisosioissa tai annetuissa lähteissä lainkaan, joten se tulisi joko ankkuroida uutiskappaleisiin tai jättää pois johtopäätöksistä.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

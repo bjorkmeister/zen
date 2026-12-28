@@ -6666,6 +6666,164 @@
     "critique": "Lisää tuleviin numeroihin yhteiskunnallisesti painavampia tai yllättävämpiä signaaleja puhtaiden elämäntapa- ja kulttuuripoimintojen rinnalle tasapainottamaan kokonaisuutta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 47,
+   "slot": "2026-12-28T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-28T06:32",
+   "model": "gemini-4-carbon",
+   "seconds": 22,
+   "tokens": {
+    "in": 10681,
+    "out": 2050,
+    "thinking": null
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 7,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The Guardian": 3,
+    "hyvinvointi/The New York Times": 2,
+    "kauneus/Allure": 5,
+    "kauneus/Vogue": 4,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "lifestyle/Condé Nast Traveler": 7,
+    "lifestyle/Monocle": 2,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 6,
+    "tapahtumat/Linked Events": 7,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 9
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Guccin tunnetuimpien laukkujen muotokieli ja historia",
+     "item_title": "The Best Gucci Handbags (and Their Histories) to Shop Right Now, From the Jackie to the Borsetto",
+     "url": "https://www.vogue.com/article/gucci-handbags",
+     "why": "Ainoa tyylijuttu, jossa tarkastellaan muotoilun historiaa ja käsityötä ilman alennusmyyntejä tai julkkishumua.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Samppanjan kuulas sävy vuoden vaihteen kynsissä",
+     "item_title": "Ring In 2027 With A Champagne Manicure",
+     "url": "https://www.vogue.com/article/champagne-manicure",
+     "why": "Tarkka ja esteettinen kauneusidea, joka välttää tuotelistausten myyntipaineen ja keskittyy sävyyn sekä pintaan.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Lasitiilet siivilöivät valoa lontoolaisen rivitalon keittiöön",
+     "item_title": "Glass bricks filter daylight into London house extension by THISS Studio",
+     "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+     "why": "Konkreettinen ja oivaltava arkkitehtuurikohde, jossa materiaalin tuntu ja luonnonvalo ratkaisevat arjen tilatarpeen.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Satavuotias pariisilaisbistro Chez l’Ami Louis säilyi ennallaan",
+     "item_title": "An icon preserved by French hands: Inside Chez l’Ami Louis, the Paris bistro that LVMH has kept open",
+     "url": "https://monocle.com/travel/inside-chez-lami-louis-paris-restaurant/",
+     "why": "Laadukas reportaasi eurooppalaisesta ruoka- ja kaupunkikulttuurista sekä perinteen vaalimisesta.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Arkiset kohtaamiset vahvistavat yhteenkuuluvuutta pyhien aikana",
+     "item_title": "How to Make Connections During the Holidays and Beyond",
+     "url": "https://www.nytimes.com/2026/12/25/well/connect-with-people.html",
+     "why": "Tutkimuspohjainen ja inhimillinen näkökulma ihmissuhteisiin ohuehkosta hyvinvointitarjonnasta.",
+     "considered": 2,
+     "available": 5
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Aistispesifi kylläisyys selittää jouluruokaan kyllästymisen",
+     "item_title": "Ruoka | Miksi jouluruokaan kyllästyy jo parissa päivässä?",
+     "url": "https://www.hs.fi/ruoka/art-2000012485425.html",
+     "why": "Kotimainen, kiinnostava ja ajankohtainen ruokajuttu, joka tarjoaa hyödyllisen näkökulman välipäivien ruokapöytään.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Frank Ocean julkaisi uutta musiikkia vuosien tauon jälkeen",
+     "item_title": "Musiikki | Frank Ocean julkaisi musiikkia ensimmäistä kertaa vuosiin",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012504176.html",
+     "why": "Merkittävä kulttuuriuutinen arvostetulta ja harvoin julkaisevalta artistilta.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Helsingin Tuomiokirkko",
+     "title": "Uudenvuoden konsertti Helsingin tuomiokirkossa torstaina",
+     "item_title": "Uudenvuoden konsertti",
+     "url": "https://www.helsinginfilharmoninenkuoro.fi",
+     "why": "Tapahtumatarjonnan selvästi tyylikkäin, rauhallisin ja arkkitehtonisesti kiinnostavin kokemus.",
+     "considered": 3,
+     "available": 7
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 9,
+    "freshness": 10,
+    "cliches": [
+     "pitävät pintansa",
+     "kestää aikaa"
+    ],
+    "regions": {
+     "finland": 2,
+     "europe": 3,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Tuomiokirkon konsertin viikonpäivä ja päivämäärä kannattaa tarkistaa lähteestä huolellisesti, sillä torstai 31. joulukuuta ei vastaa kuluvan vuoden kalenteria.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
