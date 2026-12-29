@@ -5069,6 +5069,123 @@
     "critique": "Synteesissä mainittua yksityisen luottomarkkinan riitajuristien bonusteemaa ei käsitelty uutisosioissa tai annetuissa lähteissä lainkaan, joten se tulisi joko ankkuroida uutiskappaleisiin tai jättää pois johtopäätöksistä.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 54,
+   "slot": "2026-12-29T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-29T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 156,
+   "tokens": {
+    "in": 6722,
+    "out": 1729,
+    "thinking": 14483
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 6,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 3,
+    "media/The New Yorker": 8,
+    "talous/Bloomberg": 6,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 7,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Hiilen käyttö vähenee Yhdysvalloissa poliittisesta tuesta huolimatta",
+     "item_title": "Trump's attempts to prop up coal aren't working",
+     "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+     "why": "Energiatalouden markkinamekanismin ja poliittisen ohjauksen välinen jännite on rakenteellisesti painavampi kuin yksittäiset tietoturvapoikkeamat tai pelkät otsikkomaininnat.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/The Economist",
+     "source": "The Economist",
+     "title": "Bottiansioluettelot palauttavat rekrytoinnin vanhoihin etsintätapoihin",
+     "item_title": "AI is making recruiters return to old talent-hunting ways",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+     "why": "Tekoälyn aiheuttama digitaalisen rekrytointimarkkinan signaalin mureneminen kuvaa talouden ja organisaatioiden toimintalogiikan muutosta tarkemmin kuin yksittäiset suhdanneluvut.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Indonesia rakentaa vajoavan Jakartan tilalle uutta pääkaupunkia",
+     "item_title": "Step inside Nusantara, slated to become the ambitious new capital of Indonesia",
+     "url": "https://www.wallpaper.com/architecture/nusantara-new-capital-of-indonesia",
+     "why": "Pääkaupungin siirtäminen ja hallintoinfrastruktuurin uudelleenrakentaminen ilmastoriskin vuoksi on rakenteellisesti merkittävämpi hanke kuin yksittäiset pientalo- tai muotoilukohteet.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Suora yleisösuhde ja bottiarviot kaventavat kriitikoiden valtaa",
+     "item_title": "‘Right now, you suck’: celebrities hit back harder against critics in 2026 - but did anyone win?",
+     "url": "https://www.theguardian.com/media/2026/dec/28/2026-celebrity-critic-clashes",
+     "why": "Kritiikki-instituution murros ja bottiarvioiden nousu paljastavat julkisen arvonmuodostuksen rakenteellisen muutoksen toisin kuin muistokirjoitukset tai kirja-arviot.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Ferrari tunnustelee Christian Horneria avoimeen tallipäällikön tehtävään",
+     "item_title": "Horner in the running to be Ferrari team boss",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+     "why": "Formula 1 -tallin ylimmän operatiivisen johdon rekrytointitunnustelu kilpailijaleiristä on organisaation kannalta painavampi kuin yksittäiset ottelutulokset.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "puolustustaistelu"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Syntetisoiva esseeteksti voisi kytkeytyä konkreettisemmin myös F1- ja urheilu-uutiseen eikä vain toistaa kahden erillisen aiheen abstraktia teemaa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

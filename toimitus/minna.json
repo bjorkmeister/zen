@@ -6824,6 +6824,164 @@
     "critique": "Tuomiokirkon konsertin viikonpäivä ja päivämäärä kannattaa tarkistaa lähteestä huolellisesti, sillä torstai 31. joulukuuta ei vastaa kuluvan vuoden kalenteria.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 48,
+   "slot": "2026-12-29T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-29T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 155,
+   "tokens": {
+    "in": 11738,
+    "out": 1968,
+    "thinking": 13157
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 1,
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The Guardian": 4,
+    "hyvinvointi/The New York Times": 3,
+    "kauneus/Allure": 5,
+    "kauneus/Vogue": 6,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 3,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 9,
+    "tapahtumat/Linked Events": 6,
+    "tyyli/AnOther": 1,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Suuret nahkalaukut vakiintuivat osaksi miesten pukeutumista",
+     "item_title": "It Was a Great Year for Men’s Power Bags",
+     "url": "https://www.vogue.com/article/mens-power-bags-trend-hermes-birkin-the-row",
+     "why": "Valitsin tämän, koska se kuvaa todellista muutosta asusteiden mittasuhteissa ja käyttötavoissa ilman ostopainetta tai eilisen laukkuhistorian toistoa.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Lyhyt pixie ja kerrostettu mullet hallitsevat hiuslinjoja",
+     "item_title": "2027 Haircut Trends: 7 Looks That Will Be Everywhere",
+     "url": "https://www.vogue.com/article/2027-haircut-trends",
+     "why": "Aihe tarjoaa ammattilaisten nimeämiä konkreettisia leikkauslinjoja aikana, jolloin muu kauneusaineisto painottui tuotelistoihin ja horoskooppeihin.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Taitettavat puuluukut suojaavat kunnostettua englantilaista vaunuvajaa",
+     "item_title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
+     "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+     "why": "Kohde yhdistää rakennusperinnön kunnioituksen ja harkitun puusepäntyön konkreettisella, asuttavalla tavalla.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Umit Benan rakentaa kashmirvaatteensa kantajan ehdoilla",
+     "item_title": "‘When you wear my clothes, you become yourself’: Umit Benan on creating clothes that reflect the wearer, not the designer",
+     "url": "https://monocle.com/fashion/umit-benan-kind-of-cashmere-interview/",
+     "why": "Haastattelu kiteyttää lehden ydinajatuksen materiaalilähtöisestä ja hiljaisen itsevarmasta pukeutumisesta.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Vuoden ravintotutkimus tarkensi kuvaa sokerista ja hapatetuista ruoista",
+     "item_title": "10 Nutrition Tips for 2027",
+     "url": "https://www.nytimes.com/2026/12/28/well/eat/healthy-eating-tips-2027.html",
+     "why": "Valitsin aineiston ainoan tutkimus- ja tietopohjaisen ravitsemusjutun kevyiden vinkkilistojen sijaan.",
+     "considered": 2,
+     "available": 7
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Helsinginkadun Pilkku yhdistää päiväaamiaisen ja iltakeiton",
+     "item_title": "Pikatesti | Helsinginkadun kahvila-baarissa syödään aamupalaa päivällä ja keittoa illalla, ja se toimii",
+     "url": "https://www.hs.fi/ruoka/art-2000012415147.html",
+     "why": "Paikallinen helsinkiläinen kahvila-baari ja sen selkeä ruokaidea palvelevat lukijaa suoremmin kuin ulkomaiset tähdereseptit.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Lenni-Kalle Taipale jätti televisio-ohjelman säveltääkseen uutta musiikkia",
+     "item_title": "Musiikki | Lenni-Kalle Taipale lopetti Elämäni biisissä, koska tähtää korkealle muusikkona",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012465198.html",
+     "why": "Taipaleen ratkaisu puhuu luovan työn kunnianhimosta ja keskittymisestä ilman poliittisia tai sota-aiheisia painotuksia.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Kulttuuritalo",
+     "title": "Uudenvuoden disko levittäytyy Kulttuuritalon saleihin torstai-iltana",
+     "item_title": "Kultsan uudenvuoden disko",
+     "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-31/kultsan-uudenvuoden-disko-3/",
+     "why": "Kulttuuritalon arkkitehtuuri ja kaupungin klubikulttuurin kokoava ilta sopivat lukijan estetiikkaan paremmin kuin karaoketanssit tai nimeämätön kirjastonäytös.",
+     "considered": 3,
+     "available": 6
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 9,
+    "cliches": [],
+    "regions": {
+     "finland": 3,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Kevyiden lifestyle- ja muotiaiheiden rinnalle kaivataan painavampia yhteiskunnallisia tai tieteellisiä signaaleja tasapainottamaan kokonaisuutta.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
