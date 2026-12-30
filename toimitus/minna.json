@@ -6982,6 +6982,166 @@
     "critique": "Kevyiden lifestyle- ja muotiaiheiden rinnalle kaivataan painavampia yhteiskunnallisia tai tieteellisiä signaaleja tasapainottamaan kokonaisuutta.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 49,
+   "slot": "2026-12-30T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-30T05:51",
+   "model": "gemini-4-carbon",
+   "seconds": 145,
+   "tokens": {
+    "in": 11443,
+    "out": 1986,
+    "thinking": 11561
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 2,
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The Guardian": 4,
+    "hyvinvointi/The New York Times": 5,
+    "kauneus/Allure": 5,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 3,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 1,
+    "ravintolat/The Guardian": 6,
+    "tapahtumat/Linked Events": 5,
+    "tyyli/AnOther": 2,
+    "tyyli/Vogue": 9
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Phoebe Philon aikainen Céline pitää pintansa arkistomuodissa",
+     "item_title": "The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 2027",
+     "url": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
+     "why": "Arkistomuoti ja Philon Célinen leikkaukset edustavat ajatonta pukusuunnittelua ostoslistojen ja julkkistyylien sijaan.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Kosteuttavat meikkivoiteet mukautuvat talven kuivaan ihoon",
+     "item_title": "The Best Foundation for Dry Skin Puts Hydration First",
+     "url": "https://www.vogue.com/article/foundation-for-dry-skin",
+     "why": "Kosteuttava pohjameikkikoostumus on talvella ajankohtainen ja välttää viime numeroiden kynsiaiheiden toiston sekä julkkisjuorut.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Ori Orisun Merhav muovaa lakkahartsista kerroksellisia valaisimia",
+     "item_title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
+     "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+     "why": "Harvinainen luonnonmateriaalin ja käsityömäisen muotoilun yhdistelmä tuo esinemuotoilun vastapainoksi viime päivien arkkitehtuurijutuille.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Mulperipuun taimi palkitsee istuttajansa vuosien kuluttua",
+     "item_title": "The best money I ever spent was on a mulberry sapling. Homegrown fruit tastes like gaming the system",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/30/the-best-money-i-ever-spent-was-on-a-mulberry-sapling-homegrown-fruit-tastes-like-gaming-the-system",
+     "why": "Hiljainen ja maanläheinen essee hitaasta kasvusta erottuu edukseen politiikan, kulutusvinkkien ja matkalistojen joukosta.",
+     "considered": 3,
+     "available": 23
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Kolmen vuosikymmenen jumppatunti opettaa sitoutumisen vaivattomuutta",
+     "item_title": "The relationship that made me: Miriam, my fitness instructor, who taught me the secret of commitment",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-relationship-that-made-me-miriam-my-fitness-instructor-who-taught-me-the-secret-of-commitment",
+     "why": "Konkreettinen kertomus vuosikymmenten liikkumisen ilosta ilman ulkonäköpaineita on aineiston painavin ja lämpimin teksti.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Ilkka Sirén puolustaa proseccon paikkaa uudenvuoden pöydässä",
+     "item_title": "Viinisuositus | Ammattiväen väheksymä viini on hyvä ja edullinen valinta uuteen­vuoteen",
+     "url": "https://www.hs.fi/ruoka/art-2000012454707.html",
+     "why": "Paikallinen ja juuri uudenvuodenaaton alla hyödyllinen viininäkökulma menee ulkomaisten reseptilistojen edelle.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Nuoret ostavat jälleen cd-levyjä digitaalisen ähkyn vastapainoksi",
+     "item_title": "Musiikki | Nuoret ostavat taas cd-levyjä, ja levykauppias epäilee syyksi digiähkyä",
+     "url": "https://www.hs.fi/popkulttuuri/art-2000012504965.html",
+     "why": "Kotimainen havainto fyysisten äänitteiden paluusta kertoo laajemmasta kulttuurisesta kaipuusta keskittymiseen ja esineellisyyteen.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Musiikkitalo",
+     "title": "Thomas Ospital juhlistaa Musiikkitalon urkuja uudenvuodenpäivänä",
+     "item_title": "Uruilla uuteen vuoteen: Thomas Ospital",
+     "url": "https://musiikkitalonurut.fi/tapahtumakalenteri/thomas-ospital/",
+     "why": "Musiikkitalon urkujen juhlakonsertti sopii lukijan esteettiseen makuun huomattavasti paremmin kuin meluisat uudenvuodenbileet.",
+     "considered": 3,
+     "available": 5
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "pitää pintansa",
+     "digitaalisen ähkyn"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 3,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Tarkista viikonpäivä tammikuun ensimmäiselle päivälle, jotta kalenteritieto ei hämmennä lukijaa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

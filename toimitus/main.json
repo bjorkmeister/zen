@@ -5186,6 +5186,121 @@
     "critique": "Syntetisoiva esseeteksti voisi kytkeytyä konkreettisemmin myös F1- ja urheilu-uutiseen eikä vain toistaa kahden erillisen aiheen abstraktia teemaa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 55,
+   "slot": "2026-12-30T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-30T05:49",
+   "model": "gemini-4-carbon",
+   "seconds": 136,
+   "tokens": {
+    "in": 6871,
+    "out": 1749,
+    "thinking": 12207
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 4,
+    "design/Wallpaper*": 7,
+    "huippu_urheilu/BBC Sport": 9,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 3,
+    "media/The New Yorker": 4,
+    "talous/Bloomberg": 6,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 1,
+    "tekniikka/Ars Technica": 6,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Neljännesvuosisadan vanha glibc-virhe avaa pääkäyttäjän oikeudet",
+     "item_title": "A 26-year-old glibc bug that gives you root without a password",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "why": "Kriittisen peruskirjaston neljännesvuosisadan piilossa ollut haavoittuvuus on rakenteellisesti painavampi kuin toimialan muu ohut tai viihdepainotteinen aineisto.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "FBI tutkii Googlen uuden tekoälymallin koodivarkautta",
+     "item_title": "FBI investigates theft of Google’s state of the art AI model",
+     "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+     "why": "Kärkimallin koodivarkaus kyberturvakyvykkyyksineen paljastaa uuden teollisuus- ja turvallisuusriskin selkeämmin kuin vuositason yrityskauppasummat tai yksittäisten maiden polttoainetuet.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Taidesäätiön kampus Mainessa tuottaa kulutustaan enemmän energiaa",
+     "item_title": "Baird Architects creates \"uplifting work spaces\" at artist campus in Maine",
+     "url": "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine/",
+     "why": "Energiaylijäämäinen säätiökampus edustaa rakennetun ympäristön taloudellista ja toiminnallista muutosta toisin kuin vuodenvaihteen listaukset tai yksittäiset keräilyesineet.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Vuodettu kuolintodistusaineisto avasi Venäjän sotatappiot tutkivalle journalismille",
+     "item_title": "‘I wouldn’t have known where to begin’: how our journalists combined skills to investigate Russia’s war deaths",
+     "url": "https://www.theguardian.com/membership/2026/dec/29/combining-different-skills-to-investigate-russias-war-deaths",
+     "why": "Yhdentoista miljoonan asiakirjan vuodon purkaminen data- ja ulkomaantoimituksen yhteistyöllä näyttää tutkivan journalismin menetelmällisen murroksen.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "NFL-johtaja kiitti seuroja voitontavoittelusta varauskannustimia vastaan",
+     "item_title": "Roger Goodell commends teams competing to win despite tanking incentives",
+     "url": "https://www.nytimes.com/athletic/7897141/2026/12/29/roger-goodell-commissioner-tanking-dolphins-chargers/",
+     "why": "Komissaarin kiitos omia sääntökannustimia vastaan toimimisesta paljastaa ammattiurheilun sarjarakenteen kannustinongelman poikkeuksellisen suoraan.",
+     "considered": 3,
+     "available": 19
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Maantieteellistä painotusta tulisi monipuolistaa, sillä nyt kolme viidestä uutisaiheesta keskittyy suoraan Yhdysvaltoihin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
