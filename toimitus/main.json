@@ -5301,6 +5301,123 @@
     "critique": "Maantieteellistä painotusta tulisi monipuolistaa, sillä nyt kolme viidestä uutisaiheesta keskittyy suoraan Yhdysvaltoihin.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 56,
+   "slot": "2026-12-31T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-31T06:34",
+   "model": "gemini-4-carbon",
+   "seconds": 156,
+   "tokens": {
+    "in": 6934,
+    "out": 1796,
+    "thinking": 11191
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 3,
+    "design/Wallpaper*": 4,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 3,
+    "media/The New Yorker": 3,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 10,
+    "talous/The Economist": 5,
+    "tekniikka/Ars Technica": 6,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Ars Technica",
+     "source": "Ars Technica",
+     "title": "Tuomioistuimet luokittelevat urheilun ennustemarkkinat uhkapeliksi",
+     "item_title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+     "why": "Tuomioistuinten linja ennustemarkkinoihin osoittaa konkreettisen rajanvedon rahoitusinnovaation ja rahapelisääntelyn välillä, kun muut aiheet olivat mielipidekirjoituksia tai pelkkiä otsikoita.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Bloomberg",
+     "source": "Bloomberg",
+     "title": "Fed nosti korkoa yksimielisesti ja ennakoi lisäkiristyksiä",
+     "item_title": "Fed Minutes Show All Officials Supported December Rate Hike",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+     "why": "Fedin yksimielinen paluu koronnostoihin ja lisäkiristysten ennakointi ohjaa globaalin pääoman hinnoittelua painavammin kuin yksittäiset tullit tai kuukausitason ostopäällikköluvut.",
+     "considered": 3,
+     "available": 25
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Kuraattori uudistaa arkkitehtuurin esittämistä Espanjan Logroñossa",
+     "item_title": "Meet Javier Peña Ibáñez, the architecture curator shaking up the Spanish city of Logroño",
+     "url": "https://www.wallpaper.com/architecture/curator-javier-pena-ibanez-spain",
+     "why": "Päivän niukasta muotoiluaineistosta julkisen arkkitehtuurikuratoinnin muutos on rakenteellisempi kuin yksittäiset asuntoremontit, hotelliesittelyt tai vuosilistaukset.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Nostalgiatilit ohjaavat brittejä tekoälyvideoilla kohti disinformaatiota",
+     "item_title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+     "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+     "why": "Tekoälyavusteisten nostalgiaverkostojen käyttö poliittisen vaikuttamisen suppilona paljastaa alustojen jakelumekanismin tarkemmin kuin yksittäisen televisiokanavan kolumni tai urapolkureportaasi.",
+     "considered": 3,
+     "available": 6
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "NFL lopetti tähdistökisat mutta säilytti pelaajien tähdistövalinnat",
+     "item_title": "2026 Pro Bowl rosters: Familiar QBs headline list led by 49ers, Bengals",
+     "url": "https://www.nytimes.com/athletic/7899761/2026/12/30/nfl-pro-bowl-picks-2026-nfc-afc/",
+     "why": "Tähdistötapahtuman lakkauttaminen pelkän arvonimen jäädessä voimaan on päivän urheiluaineiston ainoa instituutio- ja formaattitason muutos yksittäisten ottelutulosten joukossa.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 9,
+    "cliches": [
+     "toinen toisensa jälkeen"
+    ],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 3,
+     "elsewhere": 0
+    },
+    "critique": "Kokoava johdantokappale tuntuu nyt hieman raskaalta rinnastaessaan toisiinsa hyvin etäisiä aiheita, joten yhteen teemaan keskittyvämpi synteesi tekisi aloituksesta terävämmän.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

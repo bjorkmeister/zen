@@ -7142,6 +7142,167 @@
     "critique": "Tarkista viikonpäivä tammikuun ensimmäiselle päivälle, jotta kalenteritieto ei hämmennä lukijaa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 50,
+   "slot": "2026-12-31T06:00",
+   "weather": "Open-Meteo",
+   "written": "2026-12-31T06:36",
+   "model": "gemini-4-carbon",
+   "seconds": 110,
+   "tokens": {
+    "in": 12084,
+    "out": 2016,
+    "thinking": 9036
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 2,
+    "design/Dezeen": 8,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 7,
+    "kauneus/Allure": 6,
+    "kauneus/Vogue": 8,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "lifestyle/Condé Nast Traveler": 10,
+    "lifestyle/Monocle": 6,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 2,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 8,
+    "tapahtumat/Linked Events": 3,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 2,
+    "tyyli/Vogue": 9
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/The Guardian",
+     "source": "The Guardian",
+     "title": "Kashmiria ja väljää neulosta välipäivien rauhaan",
+     "item_title": "Jess Cartner-Morley on fashion: embrace the lazy days of Twixmas in style",
+     "url": "https://www.theguardian.com/fashion/2026/dec/30/jess-cartner-morley-on-fashion-embrace-the-lazy-days-of-twixmas-in-style",
+     "why": "Valitsin tämän tekstin ostoslistojen ja julkkiskatsausten sijaan, koska se käsittelee materiaalien tuntua ja välipäivien pukeutumisen hiljaista ajatusta.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Tekstiilien pintarakenteet siirtyvät kynsien koristeluun",
+     "item_title": "Baroque! Jacquard Velvet! Lace! There are the 8 Biggest Nail-Art Trends of 2027",
+     "url": "https://www.vogue.com/article/nail-art-trends-2027",
+     "why": "Katsaus tarjoaa konkreettisen, tekstiilimateriaaleista ammentavan näkökulman pintojen käsittelyyn toisin kuin osaston yleisluontoiset tuotelista-artikkelit.",
+     "considered": 3,
+     "available": 14
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "Tammilaajennus yhdistää ranskalaisen maatilan kivirakennukset",
+     "item_title": "Dusapin & Associés Architectes unites stone farmhouse with oak extension in French countryside",
+     "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/",
+     "why": "Kohde edustaa ajatonta arkkitehtuuria, jossa luonnonkiven ja tammen liitto kunnioittaa vanhaa rakennuskantaa.",
+     "considered": 3,
+     "available": 20
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Monocle",
+     "source": "Monocle",
+     "title": "Arkkitehtuuri herää eloon vasta asukkaidensa kautta",
+     "item_title": "In fulfilling your potential, architecture can only take you so far",
+     "url": "https://monocle.com/design/architecture/in-fulfilling-your-potential-architecture-can-only-take-you-so-far/",
+     "why": "Valitsin Monoclen tiiviin pohdinnan tilan ja ihmisen suhteesta, sillä muu aineisto painottui politiikkaan, meemeihin ja lomakohdelistoihin.",
+     "considered": 3,
+     "available": 26
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Iltapäivän lepo purkaa päällekkäisten vaatimusten painon",
+     "item_title": "Tiny joys: As a working parent, an afternoon nap is not simply catching up on sleep – it’s an act of self-care",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/tiny-joys-working-parent-afternoon-nap-sleep-self-care",
+     "why": "Kirjoitus kuvaa levon fysiologista ja henkistä vaikutusta konkreettisesti ilman kaupallista hyvinvointipuhetta.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Mariankadun ravintola Varjo jää kulissien varaan",
+     "item_title": "Ravintola-arvio | Apeat huokaukset täyttävät illallisen luksus­hotellin ravintolassa, jossa moni asia on pielessä",
+     "url": "https://www.hs.fi/ruoka/art-2000012378533.html",
+     "why": "Paikallinen kriitikon arvio Helsingin hotelliravintolasta palvelee lukijaa paremmin kuin yleiset juhlapöydän reseptilistat.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/Helsingin Sanomat",
+     "source": "Helsingin Sanomat",
+     "title": "Lux Helsinki laajenee ensi kertaa kahdeksanpäiväiseksi",
+     "item_title": "Valotaide | Pidennetyssä Lux Helsingissä ihaillaan revontulia Rautatientorilla ja kasvoja tuomiokirkon seinillä",
+     "url": "https://www.hs.fi/kulttuuri/art-2000012489215.html",
+     "why": "Helsingin keskustan valotaidefestivaalin pidentyminen on lähellä oleva ja sydäntalven arkea valaiseva kulttuuriuutinen.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Kulttuuritehdas Korjaamo",
+     "title": "Uudenvuodentanssit valtaavat Kulttuuritehdas Korjaamon",
+     "item_title": "We Love Helsinki Uudenvuodentanssit 2026",
+     "url": "https://www.welovehelsinki.com",
+     "why": "Korjaamon tanssi-ilta on kolmesta uudenvuodentapahtumasta tunnelmaltaan ja ympäristöltään lukijan makuun sopivin.",
+     "considered": 2,
+     "available": 3
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": -1,
+    "depth": 0,
+    "novelty": -1,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "aloittaa kaikki alusta",
+     "herää eloon"
+    ],
+    "regions": {
+     "finland": 3,
+     "europe": 3,
+     "north_america": 1,
+     "elsewhere": 1
+    },
+    "critique": "Karsimalla toistuvaa kashmirin ja pehmeyden korostamista kokonaisuuteen mahtuisi särmikkäämpiä ja yllättävämpiä signaaleja.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
