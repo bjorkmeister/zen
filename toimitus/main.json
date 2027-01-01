@@ -5418,6 +5418,120 @@
     "critique": "Kokoava johdantokappale tuntuu nyt hieman raskaalta rinnastaessaan toisiinsa hyvin etäisiä aiheita, joten yhteen teemaan keskittyvämpi synteesi tekisi aloituksesta terävämmän.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 57,
+   "slot": "2027-01-01T06:00",
+   "weather": "Open-Meteo",
+   "written": "2027-01-01T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 128,
+   "tokens": {
+    "in": 6848,
+    "out": 1665,
+    "thinking": 10509
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 3,
+    "design/Wallpaper*": 6,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 5,
+    "media/The New Yorker": 3,
+    "talous/Bloomberg": 10,
+    "talous/Financial Times": 9,
+    "tekniikka/Ars Technica": 4,
+    "tekniikka/Hacker News": 7
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Claude Desktop vuoti keskusteluotsikoita ulkopuoliselle petostorjuntayhtiölle",
+     "item_title": "Claude Sift Beacon Evidence",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "why": "Konkreettinen tietovuotohavainto paljastaa tekoälysovellusten taustatelemetrian ja tietosuojan välisen rakenteellisen ristiriidan.",
+     "considered": 3,
+     "available": 11
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Groq kiistää yrityskauppaoikeuden pätevyyden Nvidian miljardijärjestelyssä",
+     "item_title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+     "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+     "why": "Kahdenkymmenen miljardin dollarin lisenssi- ja rekrytointikaupan oikeudellinen arviointi määrittää yrityskauppasääntelyn rajat teknologia-alalla.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Dezeen",
+     "source": "Dezeen",
+     "title": "UNS suunnitteli Bakuun oleskeluun kutsuvan kävelysillan",
+     "item_title": "UNS designs Baku pedestrian bridge to bolster city's \"social life\"",
+     "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+     "why": "Valmistunut kaupunki-infrastruktuurihanke on rakenteellisesti painavampi kuin vuosikatsaukset, asuntomyynti-ilmoitukset tai opiskelijakonsepti.",
+     "considered": 3,
+     "available": 9
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Intian mediaoikeuksien halpeneminen leikkaa krikettiliittojen tuloja",
+     "item_title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+     "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+     "why": "Intian mediaoikeuksien jopa neljänneksen arvonlasku muuttaa lajiliittojen tulopohjaa ja suoratoistoalustojen asemaa urheiluoikeusmarkkinoilla.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/BBC Sport",
+     "source": "BBC Sport",
+     "title": "Real Madrid hankki kuusitoistavuotiaan hyökkääjän Manchester Unitedista",
+     "item_title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+     "why": "Alaikäisen huippulupauksen siirto suurseurasta toiseen kertoo lahjakkuuskilpailun aikaistumisesta paremmin kuin yksittäiset ottelutulokset tai siirtohuhut.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 2,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 8,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Vältä syventävässä kappaleessa lähteistämättömien esimerkkien tuomista mukaan, kuten mainintaa ChatGPT:n työpöytäsovelluksen koodinvuodosta, jota ei käsitellä lähdeaineistossa.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

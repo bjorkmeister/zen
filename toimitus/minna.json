@@ -7303,6 +7303,166 @@
     "critique": "Karsimalla toistuvaa kashmirin ja pehmeyden korostamista kokonaisuuteen mahtuisi särmikkäämpiä ja yllättävämpiä signaaleja.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 51,
+   "slot": "2027-01-01T06:00",
+   "weather": "Open-Meteo",
+   "written": "2027-01-01T06:35",
+   "model": "gemini-4-carbon",
+   "seconds": 89,
+   "tokens": {
+    "in": 12345,
+    "out": 2123,
+    "thinking": 6124
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 2,
+    "design/Dezeen": 7,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The New York Times": 8,
+    "kauneus/Allure": 6,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 9,
+    "kulttuuri/The Guardian": 9,
+    "lifestyle/Condé Nast Traveler": 9,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 9,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 2,
+    "ravintolat/The Guardian": 7,
+    "tapahtumat/Linked Events": 1,
+    "tyyli/AnOther": 4,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/AnOther",
+     "source": "AnOther",
+     "title": "Julie Kegels rakentaa muotoaan muuttavia siluetteja",
+     "item_title": "AnOther Loves: Julie Kegels’ Shape-Shifting Silhouettes",
+     "url": "https://www.anothermag.com/fashion-beauty/17708/another-loves-julie-kegels-lvmh-prize-nominee",
+     "why": "Valitsin käsityöhön ja leikkausten muunneltavuuteen keskittyvän suunnittelijahaastattelun julkkislistojen ja osto-oppaiden sijaan.",
+     "considered": 3,
+     "available": 17
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Vogue",
+     "source": "Vogue",
+     "title": "Hiusväreissä korostuvat pehmeät siirtymät ja murretut sävyt",
+     "item_title": "From Shadow Blonde To Moody Berry: 8 Hair Color Trends Set To Take Over In 2027",
+     "url": "https://www.vogue.com/article/hair-color-trends-2027",
+     "why": "Ammattivärjäreiden näkemys moniulotteisista, pehmeästi kasvavista sävyistä tarjoaa täsmällisintä kauneusasiaa tuotelistojen rinnalla.",
+     "considered": 3,
+     "available": 13
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Carmworks veistää puukalusteisiin ajan ja epätäydellisyyden jälkiä",
+     "item_title": "Colombian studio Carmworks’ wooden furniture pieces are inspired by the beauty in imperfection",
+     "url": "https://www.wallpaper.com/design-interiors/carmworks-camilo-andres-rodriguez-emerging-designer-profile",
+     "why": "Carmworksin puutyö ja suhde materiaalin epätäydellisyyteen on vahvempi muotoiluajatus kuin vuosilistaukset.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/The Guardian",
+     "source": "The Guardian",
+     "title": "Jatkuvan optimoinnin tilalle nousee tietoinen karsiminen",
+     "item_title": "Now that we’ve maxxed out the craze for maxxing, it’s a good time to minimise | André Spicer",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/31/maxxing-maxxed-out-minimise-life-style-declutter",
+     "why": "Tutkimukseen perustuva puheenvuoro karsimisesta sopii vuoden ensimmäiseen aamuun paremmin kuin kevyet matkalistat tai arkikiistat.",
+     "considered": 3,
+     "available": 22
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The New York Times",
+     "source": "The New York Times",
+     "title": "Lähiomaisen nimeäminen lomakkeeseen paljastaa aikakauden yksinäisyyden",
+     "item_title": "When Naming an Emergency Contact Causes a Crisis of Its Own",
+     "url": "https://www.nytimes.com/2026/12/29/well/when-naming-an-emergency-contact-causes-a-crisis-of-its-own.html",
+     "why": "Konkreettinen havainto ihmissuhteiden ohenemisesta on painavampi ja ajatuksia herättävämpi kuin yleiset vinkkilistat.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/The Guardian",
+     "source": "The Guardian",
+     "title": "Rachel Roddyn valkoinen lasagne rakentuu sienibéchamelista",
+     "item_title": "Rachel. Roddy’s recipe for white lasagne | A kitchen in Rome",
+     "url": "https://www.theguardian.com/food/2026/dec/31/white-lasagne-recipe-rachel-roddy",
+     "why": "Paikallisten ravintolauutisten puuttuessa huolellinen historiallinen talviresepti palvelee uudenvuodenpäivää paremmin kuin aaton ohi menneet pikkupurtavat.",
+     "considered": 3,
+     "available": 10
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/The Guardian",
+     "source": "The Guardian",
+     "title": "Philip Glassin toisteinen minimalismi rauhoittaa hälyisää aikaa",
+     "item_title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+     "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+     "why": "Essee Philip Glassin minimalismin vaikutuksesta keskittymiseen ja rauhaan nousee selvästi vuosikatsausten ja keskinkertaisten ensi-ilta-arvioiden yläpuolelle.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "TakeMeHome-Galleria",
+     "title": "Ingrid Biesen silkkiteokset tutkivat saaristotalojen historiaa",
+     "item_title": "Ingrid Biese: Soul - Själ - Sielu",
+     "url": "https://www.instagram.com/takemehomegalleria/",
+     "why": "Ainoa tarjolla oleva tapahtuma on samalla lukijan estetiikkaan luontevasti istuva tekstiili- ja kuvataidenäyttely.",
+     "considered": 0,
+     "available": 1
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 0,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [
+     "kestää katsetta ja käyttöä"
+    ],
+    "regions": {
+     "finland": 1,
+     "europe": 4,
+     "north_america": 2,
+     "elsewhere": 1
+    },
+    "critique": "Päätöskappaleen voisi sitoa rohkeammin myös yhteiskunnallisiin tai konkreettisiin havaintoihin, jotta se ei rakentuisi pelkästään pehmeän tunnelmoinnin ja elämäntapapohdinnan varaan.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
