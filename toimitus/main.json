@@ -5532,6 +5532,120 @@
     "critique": "Vältä syventävässä kappaleessa lähteistämättömien esimerkkien tuomista mukaan, kuten mainintaa ChatGPT:n työpöytäsovelluksen koodinvuodosta, jota ei käsitellä lähdeaineistossa.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 58,
+   "slot": "2027-01-02T06:00",
+   "weather": "Open-Meteo",
+   "written": "2027-01-02T06:33",
+   "model": "gemini-4-carbon",
+   "seconds": 115,
+   "tokens": {
+    "in": 5763,
+    "out": 1670,
+    "thinking": 10428
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Dezeen": 1,
+    "design/Wallpaper*": 4,
+    "huippu_urheilu/BBC Sport": 10,
+    "huippu_urheilu/The Athletic": 10,
+    "media/The Guardian": 1,
+    "media/The New Yorker": 1,
+    "talous/Bloomberg": 4,
+    "talous/Financial Times": 8,
+    "tekniikka/Ars Technica": 6,
+    "tekniikka/Hacker News": 10
+   },
+   "chosen": [
+    {
+     "section": "tekniikka",
+     "label": "Tekniikka",
+     "feed": "tekniikka/Hacker News",
+     "source": "Hacker News",
+     "title": "Kehittäjäpalvelu Travis CI suljetaan heinäkuuhun mennessä",
+     "item_title": "Tell HN: Travis CI shutting down by July 2027",
+     "url": "https://news.ycombinator.com/item?id=51150413",
+     "why": "Konkreettinen ja rakenteellisesti paljastava uutinen kehittäjätyökalujen keskittymisestä päivänä, jolloin muu tekniikka-aineisto koostuu pääosin keskusteluketjuista ja hajanaisista tiedeuutisista.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "talous",
+     "label": "Talous",
+     "feed": "talous/Financial Times",
+     "source": "Financial Times",
+     "title": "Trump käynnisti hyökkäyksen Iraniin kongressin vallanvaihdon kynnyksellä",
+     "item_title": "Trump pins legacy on revival of Iran war",
+     "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+     "why": "Institutionaalisesti ja taloudellisesti merkittävin käänne, joka sitoo suurvallan uuteen sotaan juuri ennen lainsäädäntövallan voimasuhteiden muutosta.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Eunchong Park rakentaa metalliesineitä perinteisten ikkunaristikoiden logiikalla",
+     "item_title": "Eunchong Park creates minimalist metal objects through intersecting structures",
+     "url": "https://www.wallpaper.com/design-interiors/eunchong-park-creates-emerging-designer-profile",
+     "why": "Ohuesta vuodenvaihteen muotoiluaineistosta ainoa kohde, joka käsittelee esineen rakennetta kulutusvinkkien tai jo aiemmin käsiteltyjen kaupunkihankkeiden sijaan.",
+     "considered": 3,
+     "available": 5
+    },
+    {
+     "section": "media",
+     "label": "Media",
+     "feed": "media/The Guardian",
+     "source": "The Guardian",
+     "title": "Kryptomiljardöörien jättilahjoitus kiihdytti Reform UK:n verkkomainontaa",
+     "item_title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+     "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+     "why": "Selkeä rakenteellinen signaali siitä, kuinka keskittynyt kryptovarallisuus muokkaa poliittista mainosmarkkinaa ja puolueorganisaatiota.",
+     "considered": 1,
+     "available": 2
+    },
+    {
+     "section": "huippu_urheilu",
+     "label": "Huippu-urheilu",
+     "feed": "huippu_urheilu/The Athletic",
+     "source": "The Athletic",
+     "title": "NHL:n pelaajayhdistys riitautti Nikita Kucherovin palkattoman hyllytyksen",
+     "item_title": "NHLPA files grievance after Nikita Kucherov's Lightning suspension",
+     "url": "https://www.nytimes.com/athletic/7902898/2027/01/01/nhlpa-files-grievance-lightning-nikita-kucherov-suspension/",
+     "why": "Urheiluaineiston selkein institutionaalinen uutinen, joka koskee työnantajavaltaa, sopimusoikeutta ja ammattiliiton roolia.",
+     "considered": 3,
+     "available": 20
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": -1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 0,
+     "europe": 1,
+     "north_america": 3,
+     "elsewhere": 1
+    },
+    "critique": "Talous-otsikon alla käsitelty aihe koskee ensisijaisesti sotilaspolitiikkaa ja ulkopolitiikkaa, joten osion teema tulisi nimetä osuvammin tai kytkeä vahvemmin talousvaikutuksiin.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }

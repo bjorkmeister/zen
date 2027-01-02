@@ -7463,6 +7463,165 @@
     "critique": "Päätöskappaleen voisi sitoa rohkeammin myös yhteiskunnallisiin tai konkreettisiin havaintoihin, jotta se ei rakentuisi pelkästään pehmeän tunnelmoinnin ja elämäntapapohdinnan varaan.",
     "model": "gemini-3.8-flash"
    }
+  },
+  {
+   "number": 52,
+   "slot": "2027-01-02T06:00",
+   "weather": "Open-Meteo",
+   "written": "2027-01-02T06:35",
+   "model": "gemini-4-carbon",
+   "seconds": 124,
+   "tokens": {
+    "in": 12026,
+    "out": 2051,
+    "thinking": 9847
+   },
+   "knobs": {
+    "tone": 0,
+    "politics": 0,
+    "outlook": 0,
+    "scope": 0,
+    "depth": 0,
+    "novelty": 0
+   },
+   "seen": {
+    "design/Design Milk": 2,
+    "design/Dezeen": 7,
+    "design/Wallpaper*": 10,
+    "hyvinvointi/The Guardian": 2,
+    "hyvinvointi/The New York Times": 5,
+    "kauneus/Allure": 5,
+    "kauneus/Vogue": 7,
+    "kulttuuri/Helsingin Sanomat": 10,
+    "kulttuuri/The Guardian": 8,
+    "lifestyle/Condé Nast Traveler": 7,
+    "lifestyle/Monocle": 4,
+    "lifestyle/The Guardian": 10,
+    "ravintolat/Eater": 1,
+    "ravintolat/Helsingin Sanomat": 3,
+    "ravintolat/The Guardian": 4,
+    "tapahtumat/Linked Events": 3,
+    "tyyli/AnOther": 3,
+    "tyyli/The Guardian": 3,
+    "tyyli/Vogue": 10
+   },
+   "chosen": [
+    {
+     "section": "tyyli",
+     "label": "Tyyli",
+     "feed": "tyyli/Vogue",
+     "source": "Vogue",
+     "title": "Yaser Shaw’n käsinkudottu kashmirhuivi korvaa sesonkilaukun",
+     "item_title": "A Yaser Shaw Scarf Is the Shortcut to Olsen Style",
+     "url": "https://www.vogue.com/article/yaser-shaw-scarf-olsen-style",
+     "why": "Käsityöhön ja materiaalin tuntuun nojaava asuste on kestävämpi tyylihuomio kuin juhlailtojen julkkiskatsaukset tai ostoslistat.",
+     "considered": 3,
+     "available": 16
+    },
+    {
+     "section": "kauneus",
+     "label": "Kauneus",
+     "feed": "kauneus/Allure",
+     "source": "Allure",
+     "title": "Hellävarainen meikkaustekniikka suojaa psoriasikselle altista ihoa",
+     "item_title": "How to Apply Makeup to Skin With Psoriasis — Expert Tips",
+     "url": "https://www.allure.com/story/psoriasis-makeup-tips",
+     "why": "Ihon ärsytystä välttävä meikkaustekniikka on kauneusosion aineistosta ainoa, joka keskittyy osaamiseen ostoslistojen, laihdutuksen ja numerologian sijaan.",
+     "considered": 3,
+     "available": 12
+    },
+    {
+     "section": "design",
+     "label": "Design",
+     "feed": "design/Wallpaper*",
+     "source": "Wallpaper*",
+     "title": "Eunchong Park muovaa perinteisistä ikkunaristikoista metalliesineitä",
+     "item_title": "Eunchong Park creates minimalist metal objects through intersecting structures",
+     "url": "https://www.wallpaper.com/design-interiors/eunchong-park-creates-emerging-designer-profile",
+     "why": "Eunchong Parkin metalliesineissä yhdistyvät käsityöperinteen tuntemus, selkeä rakenne ja arkinen käyttöarvo.",
+     "considered": 3,
+     "available": 19
+    },
+    {
+     "section": "lifestyle",
+     "label": "Lifestyle",
+     "feed": "lifestyle/Condé Nast Traveler",
+     "source": "Condé Nast Traveler",
+     "title": "Hiljaisen kauden lukuloma rakentuu kirjakaupan yläkertaan",
+     "item_title": "A \"Readaway\" in Nantucket's Off-Season",
+     "url": "https://www.cntraveler.com/story/on-a-readaway-in-nantuckets-off-season-i-surrendered-to-books",
+     "why": "Lukemiselle omistettu matka hiljaisena vuodenaikana tarjoaa oivaltavan näkökulman lepoon ilman suorituskeskeisyyttä.",
+     "considered": 3,
+     "available": 21
+    },
+    {
+     "section": "hyvinvointi",
+     "label": "Hyvinvointi",
+     "feed": "hyvinvointi/The Guardian",
+     "source": "The Guardian",
+     "title": "Tutkijat suosittelevat vuodenvaihteeseen maltillisia ja uusia aloituksia",
+     "item_title": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
+     "why": "Tutkijoiden näkemys maltillisista aloituksista on hyvinvointiaineiston punnituin ja vapaa laihdutuspuheesta.",
+     "considered": 3,
+     "available": 7
+    },
+    {
+     "section": "ravintolat",
+     "label": "Ravintolat",
+     "feed": "ravintolat/The Guardian",
+     "source": "The Guardian",
+     "title": "Benjamina Ebuehi raikastaa granolakeksit sitruksen kuorella",
+     "item_title": "Benjamina Ebuehi’s recipe for citrus granola cookies | The sweet spot",
+     "url": "https://www.theguardian.com/food/2027/jan/01/citrus-granola-cookies-recipe-benjamina-ebuehi",
+     "why": "Ebuehin resepti lähestyy tammikuun ruokapöytää maun ja raikkauden kautta, kun taas kotimaisen taco-jutun tiivistelmä jää ilman ravintolan nimeä ohueksi.",
+     "considered": 3,
+     "available": 8
+    },
+    {
+     "section": "kulttuuri",
+     "label": "Kulttuuri",
+     "feed": "kulttuuri/The Guardian",
+     "source": "The Guardian",
+     "title": "Kazuo Ishiguro ja Donald Antrim palaavat kaunokirjallisuuteen",
+     "item_title": "Books to look out for in 2027 – fiction",
+     "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+     "why": "Kansainvälisen kaunokirjallisuuden odotetuimmat teokset tarjoavat lukijalle pitkäkestoista seurattavaa koko talveksi.",
+     "considered": 3,
+     "available": 18
+    },
+    {
+     "section": "tapahtumat",
+     "label": "Tapahtumat",
+     "feed": "tapahtumat/Linked Events",
+     "source": "Saksalainen kirkko",
+     "title": "Meksikolaista 1600-luvun katedraalimusiikkia Saksalaisessa kirkossa",
+     "item_title": "Loppiaisyö Pueblassa",
+     "url": "https://www.utopiachoir.net/concerts/epiphany-night-in-puebla-baroque-music-from-17th-century-mexico/",
+     "why": "Harvinainen barokkiohjelmisto Kamarikuoro Utopian ja Andrew Lawrence-Kingin tulkitsemana intiimissä Saksalaisessa kirkossa sopii lukijan makuun paremmin kuin suuret viihdekonsertit.",
+     "considered": 2,
+     "available": 3
+    }
+   ],
+   "critique": {
+    "tone": 1,
+    "politics": 0,
+    "outlook": 1,
+    "scope": 1,
+    "depth": 1,
+    "novelty": 0,
+    "factuality": 10,
+    "freshness": 10,
+    "cliches": [],
+    "regions": {
+     "finland": 1,
+     "europe": 2,
+     "north_america": 2,
+     "elsewhere": 3
+    },
+    "critique": "Tuoksujen ja kädessä lämpenevien kuppien kaltaista aistifiilistelyä voisi karsia loppukappaleesta napakamman ja ytimekkäämmän kokonaisvaikutelman saavuttamiseksi.",
+    "model": "gemini-3.8-flash"
+   }
   }
  ]
 }
